@@ -1,0 +1,70 @@
+{
+  "country": "ES",
+  "contentType": "series-tv",
+  "style": "concept-c",
+  "official": false,
+  "ages": [
+    {
+      "id": "tp",
+      "svg": "edades/tp.svg",
+      "png": "edades/tp.png"
+    },
+    {
+      "id": "7",
+      "svg": "edades/7.svg",
+      "png": "edades/7.png"
+    },
+    {
+      "id": "12",
+      "svg": "edades/12.svg",
+      "png": "edades/12.png"
+    },
+    {
+      "id": "16",
+      "svg": "edades/16.svg",
+      "png": "edades/16.png"
+    },
+    {
+      "id": "18",
+      "svg": "edades/18.svg",
+      "png": "edades/18.png"
+    }
+  ],
+  "descriptors": [
+    {
+      "id": "violencia",
+      "svg": "descriptores/violencia.svg",
+      "png": "descriptores/violencia.png"
+    },
+    {
+      "id": "sexo",
+      "svg": "descriptores/sexo.svg",
+      "png": "descriptores/sexo.png"
+    },
+    {
+      "id": "miedo-o-angustia",
+      "svg": "descriptores/miedo-o-angustia.svg",
+      "png": "descriptores/miedo-o-angustia.png"
+    },
+    {
+      "id": "lenguaje",
+      "svg": "descriptores/lenguaje.svg",
+      "png": "descriptores/lenguaje.png"
+    },
+    {
+      "id": "drogas-y-sustancias-toxicas",
+      "svg": "descriptores/drogas-y-sustancias-toxicas.svg",
+      "png": "descriptores/drogas-y-sustancias-toxicas.png"
+    },
+    {
+      "id": "discriminacion",
+      "svg": "descriptores/discriminacion.svg",
+      "png": "descriptores/discriminacion.png"
+    },
+    {
+      "id": "conductas-imitables",
+      "svg": "descriptores/conductas-imitables.svg",
+      "png": "descriptores/conductas-imitables.png"
+    }
+  ]
+}

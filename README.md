@@ -2,7 +2,7 @@
 
 Recursos gráficos para One.tv.
 
-- `clasificaciones/es/series-tv/`: concepto C, adaptaciones gráficas no oficiales.
-- `clasificaciones/es/peliculas/`: pendiente.
+- `clasificaciones/es/series-tv/`: televisión y series, distintivo de televisor.
+- `clasificaciones/es/peliculas/`: cine, distintivo de claqueta; estrella para recomendaciones infantiles.
 
-SVG editables. PNG pendientes de exportación.
+Concepto C. Adaptaciones gráficas no oficiales. SVG editables; PNG pendientes de exportación.

@@ -1,0 +1,55 @@
+{
+  "country": "ES",
+  "contentType": "peliculas",
+  "style": "concept-c",
+  "official": false,
+  "distinction": "claqueta",
+  "ages": [
+    {
+      "id": "A",
+      "svg": "edades/A.svg",
+      "childRecommendation": false
+    },
+    {
+      "id": "Ai",
+      "svg": "edades/Ai.svg",
+      "childRecommendation": true
+    },
+    {
+      "id": "7",
+      "svg": "edades/7.svg",
+      "childRecommendation": false
+    },
+    {
+      "id": "7i",
+      "svg": "edades/7i.svg",
+      "childRecommendation": true
+    },
+    {
+      "id": "12",
+      "svg": "edades/12.svg",
+      "childRecommendation": false
+    },
+    {
+      "id": "16",
+      "svg": "edades/16.svg",
+      "childRecommendation": false
+    },
+    {
+      "id": "18",
+      "svg": "edades/18.svg",
+      "childRecommendation": false
+    },
+    {
+      "id": "X",
+      "svg": "edades/X.svg",
+      "childRecommendation": false
+    }
+  ],
+  "additionalDistinctions": [
+    {
+      "id": "igualdad",
+      "svg": "edades/igualdad.svg"
+    }
+  ]
+}

@@ -3,68 +3,57 @@
   "contentType": "series-tv",
   "style": "concept-c",
   "official": false,
+  "distinction": "televisor",
   "ages": [
     {
       "id": "tp",
-      "svg": "edades/tp.svg",
-      "png": "edades/tp.png"
+      "svg": "edades/tp.svg"
     },
     {
       "id": "7",
-      "svg": "edades/7.svg",
-      "png": "edades/7.png"
+      "svg": "edades/7.svg"
     },
     {
       "id": "12",
-      "svg": "edades/12.svg",
-      "png": "edades/12.png"
+      "svg": "edades/12.svg"
     },
     {
       "id": "16",
-      "svg": "edades/16.svg",
-      "png": "edades/16.png"
+      "svg": "edades/16.svg"
     },
     {
       "id": "18",
-      "svg": "edades/18.svg",
-      "png": "edades/18.png"
+      "svg": "edades/18.svg"
     }
   ],
   "descriptors": [
     {
       "id": "violencia",
-      "svg": "descriptores/violencia.svg",
-      "png": "descriptores/violencia.png"
+      "svg": "descriptores/violencia.svg"
     },
     {
       "id": "sexo",
-      "svg": "descriptores/sexo.svg",
-      "png": "descriptores/sexo.png"
+      "svg": "descriptores/sexo.svg"
     },
     {
       "id": "miedo-o-angustia",
-      "svg": "descriptores/miedo-o-angustia.svg",
-      "png": "descriptores/miedo-o-angustia.png"
+      "svg": "descriptores/miedo-o-angustia.svg"
     },
     {
       "id": "lenguaje",
-      "svg": "descriptores/lenguaje.svg",
-      "png": "descriptores/lenguaje.png"
+      "svg": "descriptores/lenguaje.svg"
     },
     {
       "id": "drogas-y-sustancias-toxicas",
-      "svg": "descriptores/drogas-y-sustancias-toxicas.svg",
-      "png": "descriptores/drogas-y-sustancias-toxicas.png"
+      "svg": "descriptores/drogas-y-sustancias-toxicas.svg"
     },
     {
       "id": "discriminacion",
-      "svg": "descriptores/discriminacion.svg",
-      "png": "descriptores/discriminacion.png"
+      "svg": "descriptores/discriminacion.svg"
     },
     {
       "id": "conductas-imitables",
-      "svg": "descriptores/conductas-imitables.svg",
-      "png": "descriptores/conductas-imitables.png"
+      "svg": "descriptores/conductas-imitables.svg"
     }
   ]
 }

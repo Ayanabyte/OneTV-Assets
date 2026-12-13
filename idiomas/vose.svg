@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 162 44" width="162" height="44" role="img" aria-label="VOSE - Versión Original Subtitulada en Español">
+  <defs>
+    <linearGradient id="neon-bg-vose" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#24180D"/>
+      <stop offset="100%" stop-color="#0B0E1B"/>
+    </linearGradient>
+    <linearGradient id="neon-stroke-vose" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFD000"/>
+      <stop offset="100%" stop-color="#FF5E00"/>
+    </linearGradient>
+    <filter id="glow-vose" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="1.8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect x="2" y="2" width="158" height="40" rx="10" fill="url(#neon-bg-vose)" stroke="url(#neon-stroke-vose)" stroke-width="2"/>
+  <rect x="5" y="5" width="152" height="34" rx="7.5" fill="none" stroke="#FFD000" stroke-opacity="0.18" stroke-width="1"/>
+  <rect x="15" y="14" width="18" height="16" rx="3" fill="none" stroke="#FFD000" stroke-width="1.8"/>
+  <line x1="18.5" y1="22.5" x2="24.5" y2="22.5" stroke="#FFD000" stroke-width="2" stroke-linecap="round"/>
+  <line x1="27" y1="22.5" x2="29.5" y2="22.5" stroke="#FFD000" stroke-width="2" stroke-linecap="round"/>
+  <line x1="18.5" y1="26" x2="29.5" y2="26" stroke="#FF5E00" stroke-width="2" stroke-linecap="round"/>
+  <text x="98" y="28.5" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="900" letter-spacing="2.5" filter="url(#glow-vose)">VOSE</text>
+</svg>

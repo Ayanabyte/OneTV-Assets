@@ -1,0 +1,5384 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "path": "canales/es/general/10-cbm.svg",
+      "source": "espana_canales_svg.zip:10_CBM.svg",
+      "sha256": "70b4f1fb2b6414c4e77fcc412a5b29065ad2074831a862c9d1058881ff7bf932",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "10-cbm",
+      "aliases": [
+        "10 cbm"
+      ]
+    },
+    {
+      "path": "canales/es/general/13-tv.svg",
+      "source": "espana_canales_svg.zip:13_TV.svg",
+      "sha256": "8675e90a2a7db5011e2901e54643216b8896002aba3b443c93c5c5860c0f8f93",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "13-tv",
+      "aliases": [
+        "13 tv"
+      ]
+    },
+    {
+      "path": "canales/es/general/1er-logo-tve.svg",
+      "source": "espana_canales_svg.zip:1er_logo_TVE.svg",
+      "sha256": "ffa51d94d7615dd56458b5770d5f221b4a3e828f5652cf07c5a8213ace11c239",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "1er-logo-tve",
+      "aliases": [
+        "1er logo tve"
+      ]
+    },
+    {
+      "path": "canales/es/general/24h-2026.svg",
+      "source": "espana_canales_svg.zip:24h_2026.svg",
+      "sha256": "05522a7aec42484e7a0e0bcb9c5ac7b40c7d1eb01d940b86d8a2b352f06602f7",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "24h-2026",
+      "aliases": [
+        "24h 2026"
+      ]
+    },
+    {
+      "path": "canales/es/general/40-latino.svg",
+      "source": "espana_canales_svg.zip:40_Latino.svg",
+      "sha256": "832543a46695845bf3938c7684069f77b7ca011d644ac0dbf1f346e84d220bdc",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "40-latino",
+      "aliases": [
+        "40 latino"
+      ]
+    },
+    {
+      "path": "canales/es/general/7nn-tv.svg",
+      "source": "espana_canales_svg.zip:7NN_TV.svg",
+      "sha256": "2d7d26e694f8e5a752b0fd00e916581c02c615ec2f4d4ccf4f99dea3d9a569eb",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "7nn-tv",
+      "aliases": [
+        "7nn tv"
+      ]
+    },
+    {
+      "path": "canales/es/general/7tvrm.svg",
+      "source": "espana_canales_svg.zip:7TVRM.svg",
+      "sha256": "0b1d3165a48041449a888e68171cab02f695206fbb7c3b5c0b7754fcabb5ddff",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "7tvrm",
+      "aliases": [
+        "7tvrm"
+      ]
+    },
+    {
+      "path": "canales/es/general/9kiss-tv.svg",
+      "source": "espana_canales_svg.zip:9KISS_TV.svg",
+      "sha256": "76e0be4b50425486a473b69dc12b7f0666e11aa21ffbf2093d7dd07d4e1173e9",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "9kiss-tv",
+      "aliases": [
+        "9kiss tv"
+      ]
+    },
+    {
+      "path": "canales/es/general/amc-break.svg",
+      "source": "espana_canales_svg.zip:AMC_Break.svg",
+      "sha256": "b38ad63f708176d380182b0490a14cd9b80f7350cef94545727f6458b520f0e5",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "amc-break",
+      "aliases": [
+        "amc break"
+      ]
+    },
+    {
+      "path": "canales/es/general/amc-crime.svg",
+      "source": "espana_canales_svg.zip:AMC_Crime.svg",
+      "sha256": "475ee575a1ebddb21c4717fade32fa2706bed7fa494a572ca22ca192f303386d",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "amc-crime",
+      "aliases": [
+        "amc crime"
+      ]
+    },
+    {
+      "path": "canales/es/general/amc-living.svg",
+      "source": "espana_canales_svg.zip:AMC_Living.svg",
+      "sha256": "1dbe228c877b8ef0bf8fbbc960a306efe1ddc97786c38b3a70816aa324bda0ed",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "amc-living",
+      "aliases": [
+        "amc living"
+      ]
+    },
+    {
+      "path": "canales/es/general/accion-por-movistar-plus+-2022-logo.svg",
+      "source": "espana_canales_svg.zip:Acción_por_Movistar_Plus+_2022_logo.svg",
+      "sha256": "ee5315db164357c0a48dc2e26480633c7ab04afece8f6ca0a04e3498d6f6a761",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "accion-por-movistar-plus+-2022-logo",
+      "aliases": [
+        "accion por movistar plus+ 2022 logo"
+      ]
+    },
+    {
+      "path": "canales/es/general/andalucia-television-logo.svg",
+      "source": "espana_canales_svg.zip:Andalucia-Television-Logo.svg",
+      "sha256": "7db69cbe2b10d8507ef084edce7b443a37069fc2a89adb7c37c68e78faefc943",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "andalucia-television-logo",
+      "aliases": [
+        "andalucia television logo"
+      ]
+    },
+    {
+      "path": "canales/es/general/andalucia-television.svg",
+      "source": "espana_canales_svg.zip:Andalucía_Televisión.svg",
+      "sha256": "f2012dd71a1ff49e08d85fc71391d80f67c0ca64652635f49e0a0f8b12f0290d",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "andalucia-television",
+      "aliases": [
+        "andalucia television"
+      ]
+    },
+    {
+      "path": "canales/es/general/antena3old.svg",
+      "source": "espana_canales_svg.zip:Antena3Old.svg",
+      "sha256": "144c7835601b5bd7ee077e9d0766737f09f0532ec6627d708d48043a2ce900e0",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "antena3old",
+      "aliases": [
+        "antena3old"
+      ]
+    },
+    {
+      "path": "canales/es/general/antena-3.svg",
+      "source": "espana_canales_svg.zip:Antena_3.svg",
+      "sha256": "57451364fd562457999fca4e0e51e44c7c7f8b78d726f83d0b8c81a1b44a305b",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "antena-3",
+      "aliases": [
+        "antena 3"
+      ]
+    },
+    {
+      "path": "canales/es/general/antena-3-2025-sin-wordmark.svg",
+      "source": "espana_canales_svg.zip:Antena_3_2025_(sin_wordmark).svg",
+      "sha256": "dcd4717ba694dc4af37f8610de5a684fe579995b83e4dfea95dccaa0127ec668",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "antena-3-2025-sin-wordmark",
+      "aliases": [
+        "antena 3 2025 sin wordmark"
+      ]
+    },
+    {
+      "path": "canales/es/general/antena-3-internacional-2025.svg",
+      "source": "espana_canales_svg.zip:Antena_3_Internacional_2025.svg",
+      "sha256": "02998e05f3c74f57b9f1c746d5f44631e48ab52a452fb7d8e4ab8af10353d873",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "antena-3-internacional-2025",
+      "aliases": [
+        "antena 3 internacional 2025"
+      ]
+    },
+    {
+      "path": "canales/es/general/antena-3-television.svg",
+      "source": "espana_canales_svg.zip:Antena_3_Television.svg",
+      "sha256": "2108c5af0134c182a9a626e2b118ac038e9b64de950e072cb3cef2360a5d9bf3",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "antena-3-television",
+      "aliases": [
+        "antena 3 television"
+      ]
+    },
+    {
+      "path": "canales/es/general/antena-3-new.svg",
+      "source": "espana_canales_svg.zip:Antena_3_new.svg",
+      "sha256": "be1a35e6600c587c929a84ebad0950a8b52d3569f1d20455e3cdad22ecdce8bc",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "antena-3-new",
+      "aliases": [
+        "antena 3 new"
+      ]
+    },
+    {
+      "path": "canales/es/general/aragontv.svg",
+      "source": "espana_canales_svg.zip:AragónTV.svg",
+      "sha256": "e499f6f4e7bda689562c777af55f25657e750258a5e7c375a0ad6d3a77a1446d",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "aragontv",
+      "aliases": [
+        "aragontv"
+      ]
+    },
+    {
+      "path": "canales/es/general/aragontv-2026.svg",
+      "source": "espana_canales_svg.zip:AragónTV_2026.svg",
+      "sha256": "a1d7daf0cf41d08b0990ee31c4bb10b4b09cf46673cb9e9b46feca88ee34efec",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "aragontv-2026",
+      "aliases": [
+        "aragontv 2026"
+      ]
+    },
+    {
+      "path": "canales/es/general/aragon-tv-2026.svg",
+      "source": "espana_canales_svg.zip:Aragón_TV_2026.svg",
+      "sha256": "449c92f8d15cdb08052ef9598e06ff1ff596cccfae089a79ecdf483690784958",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "aragon-tv-2026",
+      "aliases": [
+        "aragon tv 2026"
+      ]
+    },
+    {
+      "path": "canales/es/general/atreserieslogo.svg",
+      "source": "espana_canales_svg.zip:AtreseriesLogo.svg",
+      "sha256": "7da4c55e85864bf403330dcb080209edbc33bc7c6d5db95a31f7e9850f6e80ac",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "atreserieslogo",
+      "aliases": [
+        "atreserieslogo"
+      ]
+    },
+    {
+      "path": "canales/es/general/bemad-2022-logo.svg",
+      "source": "espana_canales_svg.zip:BeMad_2022_Logo.svg",
+      "sha256": "86d613c963b54db8d64b046273b7a4358994181b15abbd8995c42e7d40682173",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "bemad-2022-logo",
+      "aliases": [
+        "bemad 2022 logo"
+      ]
+    },
+    {
+      "path": "canales/es/general/bemad-icon.svg",
+      "source": "espana_canales_svg.zip:BeMad_Icon.svg",
+      "sha256": "44fcffbccc6c73247d19ba0ad76defd273ab786ad768dea8991c6559b6c07140",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "bemad-icon",
+      "aliases": [
+        "bemad icon"
+      ]
+    },
+    {
+      "path": "canales/es/general/be-mad-tv.svg",
+      "source": "espana_canales_svg.zip:Be_Mad_TV.svg",
+      "sha256": "c46d066b6d9f515759322c27a9d5ff3971a122bdc1b599d1095c9ac32e4c6772",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "be-mad-tv",
+      "aliases": [
+        "be mad tv"
+      ]
+    },
+    {
+      "path": "canales/es/general/blip-logo-blip.tv.svg",
+      "source": "espana_canales_svg.zip:Blip_Logo_(blip.tv).svg",
+      "sha256": "37f75351d5cb1bb22a9c3d370c76265ae8631c0c4564e02b7a7d9e0931405f1a",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "blip-logo-blip.tv",
+      "aliases": [
+        "blip logo blip.tv"
+      ]
+    },
+    {
+      "path": "canales/es/general/cacvsa-2025.svg",
+      "source": "espana_canales_svg.zip:CACVSA_2025.svg",
+      "sha256": "cd58e8ebfc9e9387d58e2642debeb9d9e29f272ec52682f536f3fe9f5345242a",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "cacvsa-2025",
+      "aliases": [
+        "cacvsa 2025"
+      ]
+    },
+    {
+      "path": "canales/es/general/calle13-logo.svg",
+      "source": "espana_canales_svg.zip:Calle13_logo.svg",
+      "sha256": "7e8ae7ac242f342d74f515d6a56333ecc15b10600e3f2fd606aad471c18a6a29",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "calle13-logo",
+      "aliases": [
+        "calle13 logo"
+      ]
+    },
+    {
+      "path": "canales/es/general/canal+-liga.svg",
+      "source": "espana_canales_svg.zip:Canal+_Liga.svg",
+      "sha256": "50c9002d8fe474c4c25ccb9fc42de95cc4c1ef91ed6363382385ecf0bf29a5fb",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "canal+-liga",
+      "aliases": [
+        "canal+ liga"
+      ]
+    },
+    {
+      "path": "canales/es/general/canalsur4k.svg",
+      "source": "espana_canales_svg.zip:CanalSur4K.svg",
+      "sha256": "b050cc585ffe5e9c5b77dbbfdee23dea558a6d29b677ee6158ce69cfddf1e4a5",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "canalsur4k",
+      "aliases": [
+        "canalsur4k"
+      ]
+    },
+    {
+      "path": "canales/es/general/canal-10-espana.svg",
+      "source": "espana_canales_svg.zip:Canal_10_(España).svg",
+      "sha256": "c3063d8becf6de7652e689310fe73764e0b4b7dab67370773d96e898e1f3e855",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "canal-10-espana",
+      "aliases": [
+        "canal 10 espana"
+      ]
+    },
+    {
+      "path": "canales/es/general/canal-decasa-logo.svg",
+      "source": "espana_canales_svg.zip:Canal_Decasa_logo.svg",
+      "sha256": "0fbd41435dc39b080619e246630ad39734391bcc5aba813c9f961f748cc73fbf",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "canal-decasa-logo",
+      "aliases": [
+        "canal decasa logo"
+      ]
+    },
+    {
+      "path": "canales/es/general/canal-hollywood-2026.svg",
+      "source": "espana_canales_svg.zip:Canal_Hollywood_2026.svg",
+      "sha256": "a949cbe4ec287d0ff291becbf9eeae0e52f53e8aa85ad8c627edeb9eeec2bb5d",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "canal-hollywood-2026",
+      "aliases": [
+        "canal hollywood 2026"
+      ]
+    },
+    {
+      "path": "canales/es/general/canal-taronja-logo.svg",
+      "source": "espana_canales_svg.zip:Canal_Taronja_logo.svg",
+      "sha256": "5840d99e5b24fd24cc63f1eba5d3002673c253b2d1787eb35af50dde7dd88dc2",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "canal-taronja-logo",
+      "aliases": [
+        "canal taronja logo"
+      ]
+    },
+    {
+      "path": "canales/es/general/canal-vasco-spain.svg",
+      "source": "espana_canales_svg.zip:Canal_vasco_Spain.svg",
+      "sha256": "06966f7ed0aab029208ef98df93e411f4f88bb4eb2e04a59b69e381190d724f7",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "canal-vasco-spain",
+      "aliases": [
+        "canal vasco spain"
+      ]
+    },
+    {
+      "path": "canales/es/general/cine-espanol-por-movistar-plus+-2022-logo.svg",
+      "source": "espana_canales_svg.zip:Cine_Español_por_Movistar_Plus+_2022_logo.svg",
+      "sha256": "37e7de8f8ff0a6271bbb461078c046668bc46827e6a06fbffd4a70aa50789022",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "cine-espanol-por-movistar-plus+-2022-logo",
+      "aliases": [
+        "cine espanol por movistar plus+ 2022 logo"
+      ]
+    },
+    {
+      "path": "canales/es/general/clan-2026.svg",
+      "source": "espana_canales_svg.zip:Clan_2026.svg",
+      "sha256": "adcd13d9a535e1007f239736b61a2cb3f6db37090dcfe28c5a0f38793db0e0cb",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "clan-2026",
+      "aliases": [
+        "clan 2026"
+      ]
+    },
+    {
+      "path": "canales/es/general/cosmo-tv-logo.svg",
+      "source": "espana_canales_svg.zip:Cosmo_TV_logo.svg",
+      "sha256": "c3ad79cac0ac548230079ac4ba51522b1e886ce87b7b1983ecd6e4b849af60cd",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "cosmo-tv-logo",
+      "aliases": [
+        "cosmo tv logo"
+      ]
+    },
+    {
+      "path": "canales/es/general/cuatro.svg",
+      "source": "espana_canales_svg.zip:Cuatro.svg",
+      "sha256": "47a44c26bac3d88040343d90cb2f76f9bd1423a45ef181efabe8c0098554cddd",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "cuatro",
+      "aliases": [
+        "cuatro"
+      ]
+    },
+    {
+      "path": "canales/es/general/cuatrohd.svg",
+      "source": "espana_canales_svg.zip:CuatroHD.svg",
+      "sha256": "85f0b023fa6f7d63df57d8182947500c96d0b1c4f6d66a3acd1487a752bfd2f7",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "cuatrohd",
+      "aliases": [
+        "cuatrohd"
+      ]
+    },
+    {
+      "path": "canales/es/general/cuatro-circulo.svg",
+      "source": "espana_canales_svg.zip:Cuatro_círculo.svg",
+      "sha256": "eaf77b712d9bacf2ae721b3982be25da62033c59bb28a9c77007622c61df6cd6",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "cuatro-circulo",
+      "aliases": [
+        "cuatro circulo"
+      ]
+    },
+    {
+      "path": "canales/es/general/cuatro-icon.svg",
+      "source": "espana_canales_svg.zip:Cuatro_icon.svg",
+      "sha256": "f7cf03c401720decfeb51b07a1f42ac8520110abdf2742f256d0b9001784e1ca",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "cuatro-icon",
+      "aliases": [
+        "cuatro icon"
+      ]
+    },
+    {
+      "path": "canales/es/general/cuatro-logo.svg",
+      "source": "espana_canales_svg.zip:Cuatro_logo.svg",
+      "sha256": "58b7a28f65d009fa12b81d1a522bd95696b388b88320b078a93ed6269870f2ab",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "cuatro-logo",
+      "aliases": [
+        "cuatro logo"
+      ]
+    },
+    {
+      "path": "canales/es/general/dkiss.svg",
+      "source": "espana_canales_svg.zip:DKiss.svg",
+      "sha256": "bcff0bf2f71c2d6b768b2650dbbb8222cf9f6c101f7f674e9d37a2f2bbce61c2",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "dkiss",
+      "aliases": [
+        "dkiss"
+      ]
+    },
+    {
+      "path": "canales/es/general/dmax-black.svg",
+      "source": "espana_canales_svg.zip:DMAX_BLACK.svg",
+      "sha256": "07e21ac3bd85461d69e6850d9a1b11e5e2cb314612ec1e689da41bd76ee21c3d",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "dmax-black",
+      "aliases": [
+        "dmax black"
+      ]
+    },
+    {
+      "path": "canales/es/general/dmax-spain-2023-logo.svg",
+      "source": "espana_canales_svg.zip:DMAX_Spain_2023_Logo.svg",
+      "sha256": "39021843a1e6efad5c99b32fcfb8ba8366dde5ed816b5fc65930852009c7267e",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "dmax-spain-2023-logo",
+      "aliases": [
+        "dmax spain 2023 logo"
+      ]
+    },
+    {
+      "path": "canales/es/general/dm-logo-rgb.svg",
+      "source": "espana_canales_svg.zip:DM_LOGO_RGB.svg",
+      "sha256": "93af680effd10817b1e130e710b5e9f8e202ab8d4a1849aea0d91f322e9e4dc0",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "dm-logo-rgb",
+      "aliases": [
+        "dm logo rgb"
+      ]
+    },
+    {
+      "path": "canales/es/general/dmax-espana.svg",
+      "source": "espana_canales_svg.zip:DMax_España.svg",
+      "sha256": "aaf11da98ee3ddedceb053e51bf28df938ac86ac1c4686db1ff5ad3347312683",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "dmax-espana",
+      "aliases": [
+        "dmax espana"
+      ]
+    },
+    {
+      "path": "canales/es/general/diario-red-logo.svg",
+      "source": "espana_canales_svg.zip:Diario_RED_logo.svg",
+      "sha256": "4f2a7851f96df1d6e31c56a82cd9d21e80a3cbc0f495f443ea10b339e911baf7",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "diario-red-logo",
+      "aliases": [
+        "diario red logo"
+      ]
+    },
+    {
+      "path": "canales/es/general/divinity.svg",
+      "source": "espana_canales_svg.zip:Divinity.svg",
+      "sha256": "4517a0f3fa010fe2a8a3f6db5d5f6b37ad34646698c174f47ee9a94124957267",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "divinity",
+      "aliases": [
+        "divinity"
+      ]
+    },
+    {
+      "path": "canales/es/general/divinity-circulo.svg",
+      "source": "espana_canales_svg.zip:Divinity_círculo.svg",
+      "sha256": "dff0a16bb01f92f97949ff0fa621f49bce01b6333920964f37d7c163d9a9a918",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "divinity-circulo",
+      "aliases": [
+        "divinity circulo"
+      ]
+    },
+    {
+      "path": "canales/es/general/eitb-musika-spain.svg",
+      "source": "espana_canales_svg.zip:EITB_musika_Spain.svg",
+      "sha256": "e281a377adaec60356297afe5fe1f5a71819b6cfd37d7fc10eb72ffb932fbda4",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "eitb-musika-spain",
+      "aliases": [
+        "eitb musika spain"
+      ]
+    },
+    {
+      "path": "canales/es/general/etb1-2022-logo.svg",
+      "source": "espana_canales_svg.zip:ETB1_2022_logo.svg",
+      "sha256": "159800e9a230b70015e325a1c2c2210d9024ff41cb8095d1dc0f37d2322f697c",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "etb1-2022-logo",
+      "aliases": [
+        "etb1 2022 logo"
+      ]
+    },
+    {
+      "path": "canales/es/general/etb1-spain.svg",
+      "source": "espana_canales_svg.zip:ETB1_Spain.svg",
+      "sha256": "a6c6a27d71525053743263bfc0ce850fe81f7327a0512d54cfb71d05bb7c9cec",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "etb1-spain",
+      "aliases": [
+        "etb1 spain"
+      ]
+    },
+    {
+      "path": "canales/es/general/etb2-2022-logo.svg",
+      "source": "espana_canales_svg.zip:ETB2_2022_logo.svg",
+      "sha256": "9926f4cebd97e8410c4798a4b4e5cf2c3301e1b43da4b5449199269f276fb61f",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "etb2-2022-logo",
+      "aliases": [
+        "etb2 2022 logo"
+      ]
+    },
+    {
+      "path": "canales/es/general/etb2-spain.svg",
+      "source": "espana_canales_svg.zip:ETB2_Spain.svg",
+      "sha256": "453ef119f627b455e3f37d80500ed6a14e9338a1207de0fccb8b26b58392c706",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "etb2-spain",
+      "aliases": [
+        "etb2 spain"
+      ]
+    },
+    {
+      "path": "canales/es/general/etb3-2022-logo.svg",
+      "source": "espana_canales_svg.zip:ETB3_2022_logo.svg",
+      "sha256": "fbde590dd92c16a2647b37c280f2db485f7d92129e7cf7cb6fbf63f876c98318",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "etb3-2022-logo",
+      "aliases": [
+        "etb3 2022 logo"
+      ]
+    },
+    {
+      "path": "canales/es/general/etb3-spain.svg",
+      "source": "espana_canales_svg.zip:ETB3_Spain.svg",
+      "sha256": "295c288d35d957725b27f313ea2082459c6ccdab3740ee6b57f6f50d3afbc422",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "etb3-spain",
+      "aliases": [
+        "etb3 spain"
+      ]
+    },
+    {
+      "path": "canales/es/general/etb4-2022-logo.svg",
+      "source": "espana_canales_svg.zip:ETB4_2022_logo.svg",
+      "sha256": "05b9cc8f6470cade5a6317c755733698997b7fc85c4987587aae94ab39cff73e",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "etb4-2022-logo",
+      "aliases": [
+        "etb4 2022 logo"
+      ]
+    },
+    {
+      "path": "canales/es/general/etb4-spain.svg",
+      "source": "espana_canales_svg.zip:ETB4_Spain.svg",
+      "sha256": "e7e49dd707b7c78e519523c846249efa130a699a850909b9d0863beb13f87554",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "etb4-spain",
+      "aliases": [
+        "etb4 spain"
+      ]
+    },
+    {
+      "path": "canales/es/general/etbsat-spain.svg",
+      "source": "espana_canales_svg.zip:ETBSat_Spain.svg",
+      "sha256": "ed10dc57f4c33294a55588837a855c3bab01642987d006b9fbcca0d31e5db091",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "etbsat-spain",
+      "aliases": [
+        "etbsat spain"
+      ]
+    },
+    {
+      "path": "canales/es/general/etb-basque-2022-logo.svg",
+      "source": "espana_canales_svg.zip:ETB_Basque_2022_logo.svg",
+      "sha256": "988cf6cc78fb49bffbe948c138bd0c32b80e7432628c8982987fed8b76469cfa",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "etb-basque-2022-logo",
+      "aliases": [
+        "etb basque 2022 logo"
+      ]
+    },
+    {
+      "path": "canales/es/general/energy.svg",
+      "source": "espana_canales_svg.zip:Energy.svg",
+      "sha256": "7b136804b4dad58e8e28fe4b1117e8e025b26762837a3f8c71e5a29566c1f229",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "energy",
+      "aliases": [
+        "energy"
+      ]
+    },
+    {
+      "path": "canales/es/general/euskadi-irratia-spain.svg",
+      "source": "espana_canales_svg.zip:Euskadi_irratia_Spain.svg",
+      "sha256": "6c299fd2fdea10559dcef473cc04042edb7614f3d1c02e04dd36833840550cb5",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "euskadi-irratia-spain",
+      "aliases": [
+        "euskadi irratia spain"
+      ]
+    },
+    {
+      "path": "canales/es/general/factoria-de-ficcion.svg",
+      "source": "espana_canales_svg.zip:Factoria_de_Ficcion.svg",
+      "sha256": "b370caeefc936d630a065117d638fdfe8546baab99fb5318ec151bd4bd9f371d",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "factoria-de-ficcion",
+      "aliases": [
+        "factoria de ficcion"
+      ]
+    },
+    {
+      "path": "canales/es/general/factoria-de-ficcion-5eec423b.svg",
+      "source": "espana_canales_svg.zip:Factoría_de_Ficción.svg",
+      "sha256": "5eec423bdeda01ba85951a665f121acb3029e545ed525116aeb0ac248647ac4d",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "factoria-de-ficcion-5eec423b",
+      "aliases": [
+        "factoria de ficcion 5eec423b"
+      ]
+    },
+    {
+      "path": "canales/es/general/flooxer-logo.svg",
+      "source": "espana_canales_svg.zip:Flooxer_logo.svg",
+      "sha256": "ce1426c4a1597058c52d115324bafa07fbd16df5073dbd9df840d8e380c33cd5",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "flooxer-logo",
+      "aliases": [
+        "flooxer logo"
+      ]
+    },
+    {
+      "path": "canales/es/general/futbolreplay.svg",
+      "source": "espana_canales_svg.zip:FutbolReplay.svg",
+      "sha256": "a72c9e6cc170fda4987900119ac1aefa9f667c500e1c23dd2e528d3fe4bae3f2",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "futbolreplay",
+      "aliases": [
+        "futbolreplay"
+      ]
+    },
+    {
+      "path": "canales/es/general/gol-play.svg",
+      "source": "espana_canales_svg.zip:GOL_PLAY.svg",
+      "sha256": "a47d7f07be3465dc88d9db523f116fb7eaea54ccff3d76b9a7c57b57b03157ae",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "gol-play",
+      "aliases": [
+        "gol play"
+      ]
+    },
+    {
+      "path": "canales/es/general/hit-tv-logo.svg",
+      "source": "espana_canales_svg.zip:HIT_TV_logo.svg",
+      "sha256": "a4182822e8c4bc1331bb60c0749d747d4630998c9302633bf62b811cad838eb6",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "hit-tv-logo",
+      "aliases": [
+        "hit tv logo"
+      ]
+    },
+    {
+      "path": "canales/es/general/hwd-hd-logo.svg",
+      "source": "espana_canales_svg.zip:HWD_HD_logo.svg",
+      "sha256": "2b99dae330a7ae980daddce32415521330edb4f663fe238fb7a0e93e0c35f95b",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "hwd-hd-logo",
+      "aliases": [
+        "hwd hd logo"
+      ]
+    },
+    {
+      "path": "canales/es/general/hwd-logo.svg",
+      "source": "espana_canales_svg.zip:HWD_logo.svg",
+      "sha256": "c7890dd024e538423ca53d1cee1fe016df722f5076d61fe1412ea6a1bf487e6f",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "hwd-logo",
+      "aliases": [
+        "hwd logo"
+      ]
+    },
+    {
+      "path": "canales/es/general/herqles-logo.svg",
+      "source": "espana_canales_svg.zip:Herqles_logo.svg",
+      "sha256": "0feae66d2b556f617671bb4dd3a90c6df1690ffef33aa09f808d1bd5c98288e4",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "herqles-logo",
+      "aliases": [
+        "herqles logo"
+      ]
+    },
+    {
+      "path": "canales/es/general/ib3.svg",
+      "source": "espana_canales_svg.zip:IB3.svg",
+      "sha256": "fb5417b2ab572d046b8612e6b8dec97edc68446b99516c92baf7495bd96180b6",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "ib3",
+      "aliases": [
+        "ib3"
+      ]
+    },
+    {
+      "path": "canales/es/general/kiss.svg",
+      "source": "espana_canales_svg.zip:KISS.svg",
+      "sha256": "b8417e273f97025ba4fc8c2091721870d33365cef577cb774d59bb2fa9e0e65f",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "kiss",
+      "aliases": [
+        "kiss"
+      ]
+    },
+    {
+      "path": "canales/es/general/lasexta3.svg",
+      "source": "espana_canales_svg.zip:LaSexta3.svg",
+      "sha256": "1bef6fded06aea73626393d5b9dba29828fa412e8fe3d4f8e97c57cdfef7f22a",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "lasexta3",
+      "aliases": [
+        "lasexta3"
+      ]
+    },
+    {
+      "path": "canales/es/general/lasexta-8-m.svg",
+      "source": "espana_canales_svg.zip:LaSexta_8-M.svg",
+      "sha256": "60a007cb5cbcadf03da3f01547e8a28f21bb0ededc96926e0b91cdfdf970e77e",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "lasexta-8-m",
+      "aliases": [
+        "lasexta 8 m"
+      ]
+    },
+    {
+      "path": "canales/es/general/lasexta-orgullo.svg",
+      "source": "espana_canales_svg.zip:LaSexta_Orgullo.svg",
+      "sha256": "29c05777f83b671ea1836f7fe47b63f22579a4bff6098eb409539668d4f059d1",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "lasexta-orgullo",
+      "aliases": [
+        "lasexta orgullo"
+      ]
+    },
+    {
+      "path": "canales/es/general/la-1-2026.svg",
+      "source": "espana_canales_svg.zip:La_1_2026.svg",
+      "sha256": "ed365a20408d10ce8ad65c1e33172d5252500e0269046bde543d45da524f7538",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "la-1-2026",
+      "aliases": [
+        "la 1 2026"
+      ]
+    },
+    {
+      "path": "canales/es/general/la-1-uhd-logo-2026.svg",
+      "source": "espana_canales_svg.zip:La_1_UHD_Logo_2026.svg",
+      "sha256": "90de77330bde7d050f6a7cb4d76d9cb84b3a085e08b67794516c4a50c4d98b92",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "la-1-uhd-logo-2026",
+      "aliases": [
+        "la 1 uhd logo 2026"
+      ]
+    },
+    {
+      "path": "canales/es/general/la-2-2026.svg",
+      "source": "espana_canales_svg.zip:La_2_2026.svg",
+      "sha256": "8307f44b8ebba26354b236cf44e99173e302127ca3cf45831b16f9ce10a7c9a5",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "la-2-2026",
+      "aliases": [
+        "la 2 2026"
+      ]
+    },
+    {
+      "path": "canales/es/general/la-sexta.svg",
+      "source": "espana_canales_svg.zip:La_Sexta.svg",
+      "sha256": "d92e7656291f1e2e768ab266c7f73547c22239c813e6c07e22b059d37eff6b4a",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "la-sexta",
+      "aliases": [
+        "la sexta"
+      ]
+    },
+    {
+      "path": "canales/es/general/la-sexta-a3m.svg",
+      "source": "espana_canales_svg.zip:La_Sexta_(A3M).svg",
+      "sha256": "eb7d712cc9ea82be5ef485f97fc5a5823d2e5f2820ba2cd344ef4cca8f2547bc",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "la-sexta-a3m",
+      "aliases": [
+        "la sexta a3m"
+      ]
+    },
+    {
+      "path": "canales/es/general/la-septima.svg",
+      "source": "espana_canales_svg.zip:La_Séptima.svg",
+      "sha256": "9c92d953aa0b46f80b389333e348febbf8e6600d213eece9f3139516033f5a86",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "la-septima",
+      "aliases": [
+        "la septima"
+      ]
+    },
+    {
+      "path": "canales/es/general/log-7rm-tv.svg",
+      "source": "espana_canales_svg.zip:Log_7RM_TV.svg",
+      "sha256": "15c34a91705964780f8b3593c02bbdf4e8ac80f8442667cb650ee883a2a1dbf6",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "log-7rm-tv",
+      "aliases": [
+        "log 7rm tv"
+      ]
+    },
+    {
+      "path": "canales/es/general/logo+tvg.svg",
+      "source": "espana_canales_svg.zip:Logo+TVG.svg",
+      "sha256": "da52e8268030ec7fd100f62e4b9f14fc23030c16df2abf54d685c143181ffe88",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "logo+tvg",
+      "aliases": [
+        "logo+tvg"
+      ]
+    },
+    {
+      "path": "canales/es/general/logo-bom.svg",
+      "source": "espana_canales_svg.zip:Logo-bom.svg",
+      "sha256": "572f80bf27f9b2eaad4e69ed0f9d2c1aabea1ccce5e255c80166c93bb2c1922c",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "logo-bom",
+      "aliases": [
+        "logo bom"
+      ]
+    },
+    {
+      "path": "canales/es/general/logo-canal-red.svg",
+      "source": "espana_canales_svg.zip:Logo-canal-red.svg",
+      "sha256": "772a7db85fe2e674803aece12cc92a0a8ab18e5eb5274745ad742c977a56a82e",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "logo-canal-red",
+      "aliases": [
+        "logo canal red"
+      ]
+    },
+    {
+      "path": "canales/es/general/logo-squirreltv.svg",
+      "source": "espana_canales_svg.zip:Logo-squirreltv.svg",
+      "sha256": "fd9d9a27e44a5dae31f872e0f17d382ee900e9a6fd08d2b98af43e9d66c51ee9",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "logo-squirreltv",
+      "aliases": [
+        "logo squirreltv"
+      ]
+    },
+    {
+      "path": "canales/es/general/logo-antena-3-2025-blanco.svg",
+      "source": "espana_canales_svg.zip:Logo_Antena_3_2025_(Blanco).svg",
+      "sha256": "749d2282941e1cf37e3c6919baa363c3e4a0aabc80f584d902127bca54e0a46f",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "logo-antena-3-2025-blanco",
+      "aliases": [
+        "logo antena 3 2025 blanco"
+      ]
+    },
+    {
+      "path": "canales/es/general/logo-antena-3-2025-naranja.svg",
+      "source": "espana_canales_svg.zip:Logo_Antena_3_2025_(Naranja).svg",
+      "sha256": "cea2038ba2b90399a34949fa27da17902ad374c83d092a1e53a7b9cf486df02b",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "logo-antena-3-2025-naranja",
+      "aliases": [
+        "logo antena 3 2025 naranja"
+      ]
+    },
+    {
+      "path": "canales/es/general/logo-antena-3-2025-blanco-sin-wordmark.svg",
+      "source": "espana_canales_svg.zip:Logo_Antena_3_2025_Blanco_(sin_wordmark).svg",
+      "sha256": "f89754315d76a98a2cd7305ec023041482a23b316205d25698c78c55426acd81",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "logo-antena-3-2025-blanco-sin-wordmark",
+      "aliases": [
+        "logo antena 3 2025 blanco sin wordmark"
+      ]
+    },
+    {
+      "path": "canales/es/general/logo-boomerangtv.svg",
+      "source": "espana_canales_svg.zip:Logo_BoomerangTV.svg",
+      "sha256": "0664bb1e7c527daba2472609d8ff936eb1ae4478d5372e9b9063a4e369b114f0",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "logo-boomerangtv",
+      "aliases": [
+        "logo boomerangtv"
+      ]
+    },
+    {
+      "path": "canales/es/general/logo-cyl7.svg",
+      "source": "espana_canales_svg.zip:Logo_CYL7.svg",
+      "sha256": "30f90f6d5836b5d3e97f4c77669411722d51071c250f0a84ec386f315095f97d",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "logo-cyl7",
+      "aliases": [
+        "logo cyl7"
+      ]
+    },
+    {
+      "path": "canales/es/general/logo-cyl8.svg",
+      "source": "espana_canales_svg.zip:Logo_CYL8.svg",
+      "sha256": "9c3bd5b33de0bef022ed05efc069c8966512301952ac02a860ff191bdda2c974",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "logo-cyl8",
+      "aliases": [
+        "logo cyl8"
+      ]
+    },
+    {
+      "path": "canales/es/general/logo-cyltv.svg",
+      "source": "espana_canales_svg.zip:Logo_CYLTV.svg",
+      "sha256": "37afa101e51a6198de7ef4acd2aecd69f088404be7b890ee1f0e79d0c2c7877b",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "logo-cyltv",
+      "aliases": [
+        "logo cyltv"
+      ]
+    },
+    {
+      "path": "canales/es/general/logo-canal-extremadura-2026-completo.svg",
+      "source": "espana_canales_svg.zip:Logo_Canal_Extremadura_2026_completo.svg",
+      "sha256": "e4b6d0fc8ae81c0e3df89debad584c093f5ddb0ad38acece0042d917488e49dd",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "logo-canal-extremadura-2026-completo",
+      "aliases": [
+        "logo canal extremadura 2026 completo"
+      ]
+    },
+    {
+      "path": "canales/es/general/logo-canal-red-3606247b.svg",
+      "source": "espana_canales_svg.zip:Logo_Canal_RED.svg",
+      "sha256": "3606247b850d3e895677a221ca24e1118df823d4f0a83961b4caa5672baa4787",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "logo-canal-red-3606247b",
+      "aliases": [
+        "logo canal red 3606247b"
+      ]
+    },
+    {
+      "path": "canales/es/general/logo-circuit-catala-tve.svg",
+      "source": "espana_canales_svg.zip:Logo_Circuit_Català_TVE.svg",
+      "sha256": "9dbf2c1fcd49dd4c54665bbdd12ccf86dcb1733d12177c56213c79841cd92f98",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "logo-circuit-catala-tve",
+      "aliases": [
+        "logo circuit catala tve"
+      ]
+    },
+    {
+      "path": "canales/es/general/logo-grupo-castilla-y-leon-television.svg",
+      "source": "espana_canales_svg.zip:Logo_Grupo_Castilla_y_León_Televisión.svg",
+      "sha256": "cb30132907cefca52bac17aa66fe6ec094272da149f2ee34006a6672b29c1bcb",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "logo-grupo-castilla-y-leon-television",
+      "aliases": [
+        "logo grupo castilla y leon television"
+      ]
+    },
+    {
+      "path": "canales/es/general/logo-la-1.svg",
+      "source": "espana_canales_svg.zip:Logo_La_1.svg",
+      "sha256": "1275803877cd31fe235c73fd8519dfcb34fb447d82a02ec3cf5a3137e555cce5",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "logo-la-1",
+      "aliases": [
+        "logo la 1"
+      ]
+    },
+    {
+      "path": "canales/es/general/logo-la-2.svg",
+      "source": "espana_canales_svg.zip:Logo_La_2.svg",
+      "sha256": "01f417811a1c39fe9c4390c31f3b555919fe11443d84e2d6b79bceca20848e8b",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "logo-la-2",
+      "aliases": [
+        "logo la 2"
+      ]
+    },
+    {
+      "path": "canales/es/general/logo-la-8.svg",
+      "source": "espana_canales_svg.zip:Logo_La_8.svg",
+      "sha256": "a3a16ecc41f03c62b58e9718a8d998ac5124f60be472767c090af0f4b9965f20",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "logo-la-8",
+      "aliases": [
+        "logo la 8"
+      ]
+    },
+    {
+      "path": "canales/es/general/logo-rtvcyl.svg",
+      "source": "espana_canales_svg.zip:Logo_RTVCYL.svg",
+      "sha256": "730dff765b8474fce8343e98caa316f4f1b845f69aa4fd8719b404461af5570f",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "logo-rtvcyl",
+      "aliases": [
+        "logo rtvcyl"
+      ]
+    },
+    {
+      "path": "canales/es/general/logo-rtve.svg",
+      "source": "espana_canales_svg.zip:Logo_RTVE.svg",
+      "sha256": "4cf72167eb3148a9b0af97e291251566510eb0efa76b45cd47c1d980e431c0af",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "logo-rtve",
+      "aliases": [
+        "logo rtve"
+      ]
+    },
+    {
+      "path": "canales/es/general/logo-tve-4k.svg",
+      "source": "espana_canales_svg.zip:Logo_TVE-4K.svg",
+      "sha256": "d962058db47d9b4a88c6348b2fd3ed44a51fc13daae97af7e523808456b9a376",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "logo-tve-4k",
+      "aliases": [
+        "logo tve 4k"
+      ]
+    },
+    {
+      "path": "canales/es/general/logo-tve-internacional.svg",
+      "source": "espana_canales_svg.zip:Logo_TVE-Internacional.svg",
+      "sha256": "24a77cea247cab8bd61c1b62ea35b9194c2a5711efca74776f6c9be095e4e3fb",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "logo-tve-internacional",
+      "aliases": [
+        "logo tve internacional"
+      ]
+    },
+    {
+      "path": "canales/es/general/logo-telecinco.svg",
+      "source": "espana_canales_svg.zip:Logo_Telecinco.svg",
+      "sha256": "36013613457acdafbaede6548feb5f6b662ec9010d728e159942e1127a8f4931",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "logo-telecinco",
+      "aliases": [
+        "logo telecinco"
+      ]
+    },
+    {
+      "path": "canales/es/general/logo-de-television-canaria.svg",
+      "source": "espana_canales_svg.zip:Logo_de_Televisión_Canaria.svg",
+      "sha256": "0ed3bf0b3cbcc21451c08c87005056899ffb8357ff80a04a825636616b448daf",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "logo-de-television-canaria",
+      "aliases": [
+        "logo de television canaria"
+      ]
+    },
+    {
+      "path": "canales/es/general/logo-del-ente-publico-radio-television-canaria.svg",
+      "source": "espana_canales_svg.zip:Logo_del_Ente_Público_Radio_Televisión_Canaria.svg",
+      "sha256": "c964c776964dd77c6418c441b4f9f19075fd03c4ad82026452f36e5790ebccd0",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "logo-del-ente-publico-radio-television-canaria",
+      "aliases": [
+        "logo del ente publico radio television canaria"
+      ]
+    },
+    {
+      "path": "canales/es/general/logotipo-etb1.svg",
+      "source": "espana_canales_svg.zip:Logotipo_ETB1.svg",
+      "sha256": "5eb4b0653b6ef83322e850f22d781c32caf644542e880dba3c2892dd7bc8d15d",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "logotipo-etb1",
+      "aliases": [
+        "logotipo etb1"
+      ]
+    },
+    {
+      "path": "canales/es/general/logotipo-etb2.svg",
+      "source": "espana_canales_svg.zip:Logotipo_ETB2.svg",
+      "sha256": "cf04e92169dd170c0ec94854b9727488cef86a04374db4d0b87fc47c415fafd7",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "logotipo-etb2",
+      "aliases": [
+        "logotipo etb2"
+      ]
+    },
+    {
+      "path": "canales/es/general/logotipo-etb3.svg",
+      "source": "espana_canales_svg.zip:Logotipo_ETB3.svg",
+      "sha256": "a21a4e33df0a2972b28707e4c961aba6d86fe38346b956a25da1f765a3f5e825",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "logotipo-etb3",
+      "aliases": [
+        "logotipo etb3"
+      ]
+    },
+    {
+      "path": "canales/es/general/logotipo-de-canal-4-navarra.svg",
+      "source": "espana_canales_svg.zip:Logotipo_de_Canal_4_Navarra.svg",
+      "sha256": "b136219dd833197b45e6dc7edb5a18f18409e891d8e30e59a99f93b702fbde7e",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "logotipo-de-canal-4-navarra",
+      "aliases": [
+        "logotipo de canal 4 navarra"
+      ]
+    },
+    {
+      "path": "canales/es/general/logotipo-de-cuatro.svg",
+      "source": "espana_canales_svg.zip:Logotipo_de_Cuatro.svg",
+      "sha256": "92fb89271515c32bf5d9af9d766d28e5a1ac2e986266776a5d5fa1f89e18d4fc",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "logotipo-de-cuatro",
+      "aliases": [
+        "logotipo de cuatro"
+      ]
+    },
+    {
+      "path": "canales/es/general/mega.svg",
+      "source": "espana_canales_svg.zip:MEGA.svg",
+      "sha256": "7d304daf38ab746cfeddbf85e2de4a3004220509a040b81039091fb32741ea5d",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "mega",
+      "aliases": [
+        "mega"
+      ]
+    },
+    {
+      "path": "canales/es/general/marca-tv.svg",
+      "source": "espana_canales_svg.zip:Marca_TV.svg",
+      "sha256": "b4010e433512fb25320845e329fe00849218a8934690ded93f053da08b1ae7ed",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "marca-tv",
+      "aliases": [
+        "marca tv"
+      ]
+    },
+    {
+      "path": "canales/es/general/navarra-television-logo.svg",
+      "source": "espana_canales_svg.zip:Navarra_Televisión_logo.svg",
+      "sha256": "265c59ef3bcfa05304c04ce8ceba176c43264a10d6f1e860a4d58879cbfab7e3",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "navarra-television-logo",
+      "aliases": [
+        "navarra television logo"
+      ]
+    },
+    {
+      "path": "canales/es/general/neox.svg",
+      "source": "espana_canales_svg.zip:Neox.svg",
+      "sha256": "73e312d48ebda272084d233d14cd1c333a2ead476ab8f95360266e72727922d5",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "neox",
+      "aliases": [
+        "neox"
+      ]
+    },
+    {
+      "path": "canales/es/general/neox-2023-logo.svg",
+      "source": "espana_canales_svg.zip:Neox_2023_logo.svg",
+      "sha256": "b6e120de8934aca7cac11773bfd1558b08b937e94289a7191ac9a001db29edf9",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "neox-2023-logo",
+      "aliases": [
+        "neox 2023 logo"
+      ]
+    },
+    {
+      "path": "canales/es/general/nou-24.svg",
+      "source": "espana_canales_svg.zip:Nou_24.svg",
+      "sha256": "649b0b1c49c67b189920d477a42d37797538a2fdc09c5ac6b008c12b8772c345",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "nou-24",
+      "aliases": [
+        "nou 24"
+      ]
+    },
+    {
+      "path": "canales/es/general/nou-hd.svg",
+      "source": "espana_canales_svg.zip:Nou_HD.svg",
+      "sha256": "05d209f35feaed289a28735a02c77282cbe1f602c6a9947914e204479e5b9136",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "nou-hd",
+      "aliases": [
+        "nou hd"
+      ]
+    },
+    {
+      "path": "canales/es/general/nou-televisio.svg",
+      "source": "espana_canales_svg.zip:Nou_Televisió.svg",
+      "sha256": "dac5f5634adf3d618ee9a7b41e9e5eabf631de6355c73947af8a5f2c32ec8fec",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "nou-televisio",
+      "aliases": [
+        "nou televisio"
+      ]
+    },
+    {
+      "path": "canales/es/general/nova.svg",
+      "source": "espana_canales_svg.zip:Nova.svg",
+      "sha256": "7c41644496b460a5c9cfdfb7f435ab129ba27bcd565ac3dfeb26c6f738a7f6a1",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "nova",
+      "aliases": [
+        "nova"
+      ]
+    },
+    {
+      "path": "canales/es/general/nuevo-logo-de-antena-3-internacional-en-2025.svg",
+      "source": "espana_canales_svg.zip:Nuevo_Logo_de_Antena_3_Internacional_en_2025.svg",
+      "sha256": "e29f0a80dcc58c7561da32c8e45c25a290a64b5740d004c2058cf13779f564fb",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "nuevo-logo-de-antena-3-internacional-en-2025",
+      "aliases": [
+        "nuevo logo de antena 3 internacional en 2025"
+      ]
+    },
+    {
+      "path": "canales/es/general/nuevo-logo-de-antena-3-uhd-en-2026.svg",
+      "source": "espana_canales_svg.zip:Nuevo_Logo_de_Antena_3_UHD_en_2026.svg",
+      "sha256": "08a55594128cb46efe3f15769dfa107ad3288ab07deea136dc2cb037c47a1cbd",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "nuevo-logo-de-antena-3-uhd-en-2026",
+      "aliases": [
+        "nuevo logo de antena 3 uhd en 2026"
+      ]
+    },
+    {
+      "path": "canales/es/general/nuevo-logo-de-la-sexta-uhd-en-2026.svg",
+      "source": "espana_canales_svg.zip:Nuevo_Logo_de_La_Sexta_UHD_en_2026.svg",
+      "sha256": "dbd5f0b06b16f6452d0023bea455235436f890d681e718337edca939671bb474",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "nuevo-logo-de-la-sexta-uhd-en-2026",
+      "aliases": [
+        "nuevo logo de la sexta uhd en 2026"
+      ]
+    },
+    {
+      "path": "canales/es/general/nuevo-logo-de-squirrel-2-en-2026.svg",
+      "source": "espana_canales_svg.zip:Nuevo_Logo_de_Squirrel_2_en_2026.svg",
+      "sha256": "cc3e4e7d6c4421a90cf3ff254d0441adb6bd235c7a0a8165579a8a34fe9ce8e8",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "nuevo-logo-de-squirrel-2-en-2026",
+      "aliases": [
+        "nuevo logo de squirrel 2 en 2026"
+      ]
+    },
+    {
+      "path": "canales/es/general/nuevo-logo-de-tdp-tve-uhd-en-2026.svg",
+      "source": "espana_canales_svg.zip:Nuevo_Logo_de_Tdp_TVE_UHD_en_2026.svg",
+      "sha256": "0fcbca00d0b7c99428cd78444a972db5de975523f8d1b98c6b253a51a8945c37",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "nuevo-logo-de-tdp-tve-uhd-en-2026",
+      "aliases": [
+        "nuevo logo de tdp tve uhd en 2026"
+      ]
+    },
+    {
+      "path": "canales/es/general/nuevo-logo-de-telecinco-uhd-en-2026.svg",
+      "source": "espana_canales_svg.zip:Nuevo_Logo_de_Telecinco_UHD_en_2026.svg",
+      "sha256": "eed256c81521f99e69864b0cc4d3081afd8dd18f2c4a201949889a80012c1753",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "nuevo-logo-de-telecinco-uhd-en-2026",
+      "aliases": [
+        "nuevo logo de telecinco uhd en 2026"
+      ]
+    },
+    {
+      "path": "canales/es/general/punt2.svg",
+      "source": "espana_canales_svg.zip:Punt2.svg",
+      "sha256": "7308f988afbc34c82db966d5956e4bb2ccb1b8ec1c988b1de52235e7dc0bbbba",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "punt2",
+      "aliases": [
+        "punt2"
+      ]
+    },
+    {
+      "path": "canales/es/general/radio-television-madrid.svg",
+      "source": "espana_canales_svg.zip:Radio_Televisión_Madrid.svg",
+      "sha256": "59d94eaf56cb3d3e36ebaae2c19222118da5d537782ccfd4161cc1ea55604005",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "radio-television-madrid",
+      "aliases": [
+        "radio television madrid"
+      ]
+    },
+    {
+      "path": "canales/es/general/rtvceuta.svg",
+      "source": "espana_canales_svg.zip:RtvCeuta.svg",
+      "sha256": "7f8253703bb6eae2177d622d5b9c444406a27fe7d6d91de4c0bc67ba6f0b1ac8",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "rtvceuta",
+      "aliases": [
+        "rtvceuta"
+      ]
+    },
+    {
+      "path": "canales/es/general/siete.svg",
+      "source": "espana_canales_svg.zip:Siete.svg",
+      "sha256": "d4404977eb8e725dd80a946270aba021780c8547ec28638be56f506a5e23053b",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "siete",
+      "aliases": [
+        "siete"
+      ]
+    },
+    {
+      "path": "canales/es/general/sociedad-gestora-de-television-net-tv.svg",
+      "source": "espana_canales_svg.zip:Sociedad_Gestora_de_Televisión_Net_TV.svg",
+      "sha256": "0038184b1adfaa956c385c2fc70dcfac879377846bd12c0df02c955c0c6d1550",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "sociedad-gestora-de-television-net-tv",
+      "aliases": [
+        "sociedad gestora de television net tv"
+      ]
+    },
+    {
+      "path": "canales/es/general/squirel-media-logo.svg",
+      "source": "espana_canales_svg.zip:Squirel_Media_logo.svg",
+      "sha256": "6bf2669bc32310c91541df9a09579bc9e19f69ae4f6088b99da991951db31c6d",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "squirel-media-logo",
+      "aliases": [
+        "squirel media logo"
+      ]
+    },
+    {
+      "path": "canales/es/general/squirrel-capital-logo.svg",
+      "source": "espana_canales_svg.zip:Squirrel_Capital_logo.svg",
+      "sha256": "2caedeef49bc7e35943b5abf62f44a50add6d420d747b71262ac65c6f4cc0bec",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "squirrel-capital-logo",
+      "aliases": [
+        "squirrel capital logo"
+      ]
+    },
+    {
+      "path": "canales/es/general/squirrel-tv-logo.svg",
+      "source": "espana_canales_svg.zip:Squirrel_TV_logo.svg",
+      "sha256": "63da5ec96453e166f3153b8ae7c192b2ad84d5fc009fbd980f2af9622f83fe83",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "squirrel-tv-logo",
+      "aliases": [
+        "squirrel tv logo"
+      ]
+    },
+    {
+      "path": "canales/es/general/tdp-2026.svg",
+      "source": "espana_canales_svg.zip:TDP_2026.svg",
+      "sha256": "7d3249ab9b37c1434441e515c3cad9cf7cc2369b6c6f7490af8b0f68146827f7",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "tdp-2026",
+      "aliases": [
+        "tdp 2026"
+      ]
+    },
+    {
+      "path": "canales/es/general/ten-2024-logo.svg",
+      "source": "espana_canales_svg.zip:TEN_2024_Logo.svg",
+      "sha256": "bffae9b668afa5a2e06ad1760261ed511f964ccd19f8bef236c74b5224aeb74a",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "ten-2024-logo",
+      "aliases": [
+        "ten 2024 logo"
+      ]
+    },
+    {
+      "path": "canales/es/general/tve.svg",
+      "source": "espana_canales_svg.zip:TVE.svg",
+      "sha256": "8231a0be3ea95ee6a0e3597870325b9fb59c838f6fd3eba9e9803f20c09fd9c1",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "tve",
+      "aliases": [
+        "tve"
+      ]
+    },
+    {
+      "path": "canales/es/general/tve1-logo.svg",
+      "source": "espana_canales_svg.zip:TVE1_logo.svg",
+      "sha256": "d60b3c21dc3d42cce568d47f42ebb3a488994820de9f951bf2274ce85036d5c4",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "tve1-logo",
+      "aliases": [
+        "tve1 logo"
+      ]
+    },
+    {
+      "path": "canales/es/general/tve-hd-logo.svg",
+      "source": "espana_canales_svg.zip:TVE_HD_Logo.svg",
+      "sha256": "eb5bcaee44c322d7f511d90d69a76cf6e5299719193e1422b9ac96065ef70c93",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "tve-hd-logo",
+      "aliases": [
+        "tve hd logo"
+      ]
+    },
+    {
+      "path": "canales/es/general/tve-hd-alt-logo.svg",
+      "source": "espana_canales_svg.zip:TVE_HD_alt_Logo.svg",
+      "sha256": "d23a600a1c8d3c27c5e0c3ef3233c9c16df6785a4cdec90fd383ec15e784ef37",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "tve-hd-alt-logo",
+      "aliases": [
+        "tve hd alt logo"
+      ]
+    },
+    {
+      "path": "canales/es/general/tve-internacional-2026.svg",
+      "source": "espana_canales_svg.zip:TVE_Internacional_2026.svg",
+      "sha256": "d0684af7db663ffeccb809f5c8a3ad7ca18535c735b0082276dc6e937a9033d8",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "tve-internacional-2026",
+      "aliases": [
+        "tve internacional 2026"
+      ]
+    },
+    {
+      "path": "canales/es/general/tv-ripolles-logo.svg",
+      "source": "espana_canales_svg.zip:TV_Ripollès_logo.svg",
+      "sha256": "4cdddb90d737256813be3eb5c9e246b4034e06f0ca1feb1317494bb8f922c53a",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "tv-ripolles-logo",
+      "aliases": [
+        "tv ripolles logo"
+      ]
+    },
+    {
+      "path": "canales/es/general/tac-12-logo.svg",
+      "source": "espana_canales_svg.zip:Tac_12_logo.svg",
+      "sha256": "e150561c61d92f4960c461baebf37b4b08fed7008f462fc367e0f296a396c696",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "tac-12-logo",
+      "aliases": [
+        "tac 12 logo"
+      ]
+    },
+    {
+      "path": "canales/es/general/telemadrid.svg",
+      "source": "espana_canales_svg.zip:TeleMadrid.svg",
+      "sha256": "385ced33227e21a7b9ac8903ed5497a8a5b45541c3b1d9f35d0ad337307fc109",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "telemadrid",
+      "aliases": [
+        "telemadrid"
+      ]
+    },
+    {
+      "path": "canales/es/general/telecinco.svg",
+      "source": "espana_canales_svg.zip:Telecinco.svg",
+      "sha256": "81785118d6045e240d54a676c4e0ce7a286bf1e4e94e5aaeb9f91407f4a417b8",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "telecinco",
+      "aliases": [
+        "telecinco"
+      ]
+    },
+    {
+      "path": "canales/es/general/telecinco2.svg",
+      "source": "espana_canales_svg.zip:Telecinco2.svg",
+      "sha256": "78dc1eb9453b9dd0d236540bb93c8b3dbf90cf16480cbe65a9315c6fcd53a929",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "telecinco2",
+      "aliases": [
+        "telecinco2"
+      ]
+    },
+    {
+      "path": "canales/es/general/telecinco-2.svg",
+      "source": "espana_canales_svg.zip:Telecinco_2.svg",
+      "sha256": "453bdeb58923b8c6ee108e2a5d4ce60e63e6bda8da25e354d53db0b3b382b0e4",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "telecinco-2",
+      "aliases": [
+        "telecinco 2"
+      ]
+    },
+    {
+      "path": "canales/es/general/telecinco-2024-logo.svg",
+      "source": "espana_canales_svg.zip:Telecinco_2024_Logo.svg",
+      "sha256": "2da80e502149f5943de876606a55b1585e6df26b10e371dd9f3df7730d944969",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "telecinco-2024-logo",
+      "aliases": [
+        "telecinco 2024 logo"
+      ]
+    },
+    {
+      "path": "canales/es/general/telemadrid-logo.svg",
+      "source": "espana_canales_svg.zip:Telemadrid-Logo.svg",
+      "sha256": "d03c0df511ee83c54806d833bbb0e4ad5c937a2224f6e893f797ab2ebb8327df",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "telemadrid-logo",
+      "aliases": [
+        "telemadrid logo"
+      ]
+    },
+    {
+      "path": "canales/es/general/television-melilla.svg",
+      "source": "espana_canales_svg.zip:Televisión_Melilla.svg",
+      "sha256": "2e3f8a9bce888c0b82b4bab5039107ef6ece2cacd942df2dc86ea1b8df429166",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "television-melilla",
+      "aliases": [
+        "television melilla"
+      ]
+    },
+    {
+      "path": "canales/es/general/television-de-galicia-logo.svg",
+      "source": "espana_canales_svg.zip:Televisión_de_Galicia_Logo.svg",
+      "sha256": "81ceb66fda2472523a92a9f5b9b2b6b831eaf9ee0c9c92c834eac464ce86db63",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "television-de-galicia-logo",
+      "aliases": [
+        "television de galicia logo"
+      ]
+    },
+    {
+      "path": "canales/es/general/ten.svg",
+      "source": "espana_canales_svg.zip:Ten.svg",
+      "sha256": "7183453c5badbcee07e1f87dac9c68a8fb946724d0781aed63e02c9c7f539731",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "ten",
+      "aliases": [
+        "ten"
+      ]
+    },
+    {
+      "path": "canales/es/general/trece.svg",
+      "source": "espana_canales_svg.zip:Trece.svg",
+      "sha256": "616712a548a91b5aab1d86a18b215f3fc37d84c19c26085918b640eac14fe62e",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "trece",
+      "aliases": [
+        "trece"
+      ]
+    },
+    {
+      "path": "canales/es/general/veo7-2025.svg",
+      "source": "espana_canales_svg.zip:Veo7_2025.svg",
+      "sha256": "3b8931437e6fdfa0b777ac5f27b94ca6137f299d7996896f1e1673433e49dd78",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "veo7-2025",
+      "aliases": [
+        "veo7 2025"
+      ]
+    },
+    {
+      "path": "canales/es/general/veo-television.svg",
+      "source": "espana_canales_svg.zip:Veo_Televisión.svg",
+      "sha256": "f8fd2f60bc8b55482a63b5125e6544c66a44bfa5636ce787d0e836529a277553",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "veo-television",
+      "aliases": [
+        "veo television"
+      ]
+    },
+    {
+      "path": "canales/es/general/vintv-logo.svg",
+      "source": "espana_canales_svg.zip:VinTV_logo.svg",
+      "sha256": "133d5d0029cfe877f88ee711f0bde2eed164bf491d3f3f40c91c539ee2844b19",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "vintv-logo",
+      "aliases": [
+        "vintv logo"
+      ]
+    },
+    {
+      "path": "canales/es/general/vertice-360-logo.svg",
+      "source": "espana_canales_svg.zip:Vértice_360_logo.svg",
+      "sha256": "615a482518be6b3e19f2257752874bdb968399e318d13a57ec0f9adf40e9bd3a",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "vertice-360-logo",
+      "aliases": [
+        "vertice 360 logo"
+      ]
+    },
+    {
+      "path": "canales/es/movistar/0-movistar+.svg",
+      "source": "movistar_svg.zip:0_Movistar+.svg",
+      "sha256": "4ab6e897631dca2a040648952cd1048fdff2aa2f4aaaca71e2f0f8686dfa34fa",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "0-movistar+",
+      "aliases": [
+        "0 movistar+"
+      ]
+    },
+    {
+      "path": "canales/es/movistar/0-por-movistar-plus+-2022-logo.svg",
+      "source": "movistar_svg.zip:0_por_Movistar_Plus+_2022_logo.svg",
+      "sha256": "11bfed9f207197bf2e6eaf2c51311f635e126e615564093b8a4e625d5657e925",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "0-por-movistar-plus+-2022-logo",
+      "aliases": [
+        "0 por movistar plus+ 2022 logo"
+      ]
+    },
+    {
+      "path": "canales/es/movistar/accion-por-movistar-plus+-2022-logo.svg",
+      "source": "movistar_svg.zip:Acción_por_Movistar_Plus+_2022_logo.svg",
+      "sha256": "ee5315db164357c0a48dc2e26480633c7ab04afece8f6ca0a04e3498d6f6a761",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "accion-por-movistar-plus+-2022-logo",
+      "aliases": [
+        "accion por movistar plus+ 2022 logo"
+      ]
+    },
+    {
+      "path": "canales/es/movistar/accion-por-movistar-plus+-2023-logo.svg",
+      "source": "movistar_svg.zip:Acción_por_Movistar_Plus+_2023_Logo.svg",
+      "sha256": "e1c2c35b6ae572ede047a12910b0eed22d82b31fc616da11eb077d3ae2244104",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "accion-por-movistar-plus+-2023-logo",
+      "aliases": [
+        "accion por movistar plus+ 2023 logo"
+      ]
+    },
+    {
+      "path": "canales/es/movistar/cine-espanol-por-movistar-plus+-2022-logo.svg",
+      "source": "movistar_svg.zip:Cine_Español_por_Movistar_Plus+_2022_logo.svg",
+      "sha256": "37e7de8f8ff0a6271bbb461078c046668bc46827e6a06fbffd4a70aa50789022",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "cine-espanol-por-movistar-plus+-2022-logo",
+      "aliases": [
+        "cine espanol por movistar plus+ 2022 logo"
+      ]
+    },
+    {
+      "path": "canales/es/movistar/cine-espanol-por-movistar-plus+-2023-logo.svg",
+      "source": "movistar_svg.zip:Cine_Español_por_Movistar_Plus+_2023_Logo.svg",
+      "sha256": "6819477967197dc57d15acf5822a6763d28f16cc385a59f034147df4dbcb575c",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "cine-espanol-por-movistar-plus+-2023-logo",
+      "aliases": [
+        "cine espanol por movistar plus+ 2023 logo"
+      ]
+    },
+    {
+      "path": "canales/es/movistar/cine-por-movistar-plus+-2023-logo.svg",
+      "source": "movistar_svg.zip:Cine_por_Movistar_Plus+_2023_Logo.svg",
+      "sha256": "67c6637f1c3061278e754948f1743019a55656f12c5ef6dc909280bb1617343d",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "cine-por-movistar-plus+-2023-logo",
+      "aliases": [
+        "cine por movistar plus+ 2023 logo"
+      ]
+    },
+    {
+      "path": "canales/es/movistar/clasicos-por-movistar-plus+-2022-logo.svg",
+      "source": "movistar_svg.zip:Clásicos_por_Movistar_Plus+_2022_logo.svg",
+      "sha256": "dea27d12bcc53f873741723072151fe19a2c3eeb93756350c7456f10bed7cf8e",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "clasicos-por-movistar-plus+-2022-logo",
+      "aliases": [
+        "clasicos por movistar plus+ 2022 logo"
+      ]
+    },
+    {
+      "path": "canales/es/movistar/clasicos-por-movistar-plus+-2023-logo.svg",
+      "source": "movistar_svg.zip:Clásicos_por_Movistar_Plus+_2023_Logo.svg",
+      "sha256": "a4d25e448abe5513199e6f254780e314c58e6d777cbc5221797528bcde4b50ec",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "clasicos-por-movistar-plus+-2023-logo",
+      "aliases": [
+        "clasicos por movistar plus+ 2023 logo"
+      ]
+    },
+    {
+      "path": "canales/es/movistar/comedia-por-movistar-plus+-2022-logo.svg",
+      "source": "movistar_svg.zip:Comedia_por_Movistar_Plus+_2022_logo.svg",
+      "sha256": "8456874cd6e5299cd31a75164fbb302f8069f5da57879f3c27b127f07131262b",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "comedia-por-movistar-plus+-2022-logo",
+      "aliases": [
+        "comedia por movistar plus+ 2022 logo"
+      ]
+    },
+    {
+      "path": "canales/es/movistar/comedia-por-movistar-plus+-2023-logo.svg",
+      "source": "movistar_svg.zip:Comedia_por_Movistar_Plus+_2023_Logo.svg",
+      "sha256": "3b7734260306373e46c86d46a511ec4cfd943325775a258beba2dd7022ad3a6b",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "comedia-por-movistar-plus+-2023-logo",
+      "aliases": [
+        "comedia por movistar plus+ 2023 logo"
+      ]
+    },
+    {
+      "path": "canales/es/movistar/documentales-por-movistar-plus+-2023-logo.svg",
+      "source": "movistar_svg.zip:Documentales_por_Movistar_Plus+_2023_Logo.svg",
+      "sha256": "f4745f922a399a83fd3d210c883fd6e3293b4575cfb6c5a08c12179e2745e193",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "documentales-por-movistar-plus+-2023-logo",
+      "aliases": [
+        "documentales por movistar plus+ 2023 logo"
+      ]
+    },
+    {
+      "path": "canales/es/movistar/drama-por-movistar-plus+-2022-logo.svg",
+      "source": "movistar_svg.zip:Drama_por_Movistar_Plus+_2022_logo.svg",
+      "sha256": "4a0e96ef3f8bf65596aa453d6c6c172069839b4c0268b0c468ccd25069de519f",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "drama-por-movistar-plus+-2022-logo",
+      "aliases": [
+        "drama por movistar plus+ 2022 logo"
+      ]
+    },
+    {
+      "path": "canales/es/movistar/drama-por-movistar-plus+-2023-logo.svg",
+      "source": "movistar_svg.zip:Drama_por_Movistar_Plus+_2023_Logo.svg",
+      "sha256": "5b8d24d0c8e650e9d742137f90d8804b78ca1193f9211fec6078a7149cb0b7eb",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "drama-por-movistar-plus+-2023-logo",
+      "aliases": [
+        "drama por movistar plus+ 2023 logo"
+      ]
+    },
+    {
+      "path": "canales/es/movistar/ellas-v-por-movistar-plus+.svg",
+      "source": "movistar_svg.zip:Ellas_V_por_Movistar_Plus+.svg",
+      "sha256": "00c698683661f226dde9fc174ea1c416fef84606fb61a4d2a85cc9dc7f48284f",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "ellas-v-por-movistar-plus+",
+      "aliases": [
+        "ellas v por movistar plus+"
+      ]
+    },
+    {
+      "path": "canales/es/movistar/estrenos-2-por-movistar-plus+-2022-logo.svg",
+      "source": "movistar_svg.zip:Estrenos_2_por_Movistar_Plus+_2022_logo.svg",
+      "sha256": "6095f4e67795f65e1e67136385317c2aead799a2cd6175676f698a0be3ec6fe1",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "estrenos-2-por-movistar-plus+-2022-logo",
+      "aliases": [
+        "estrenos 2 por movistar plus+ 2022 logo"
+      ]
+    },
+    {
+      "path": "canales/es/movistar/estrenos-por-movistar-plus+-2022-logo.svg",
+      "source": "movistar_svg.zip:Estrenos_por_Movistar_Plus+_2022_logo.svg",
+      "sha256": "680c96e63c225b5c6c54108b11f66050c398ca3f821b8537ade0f61a8cdd4954",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "estrenos-por-movistar-plus+-2022-logo",
+      "aliases": [
+        "estrenos por movistar plus+ 2022 logo"
+      ]
+    },
+    {
+      "path": "canales/es/movistar/estrenos-por-movistar-plus+-2025-logo.svg",
+      "source": "movistar_svg.zip:Estrenos_por_Movistar_Plus+_2025_Logo.svg",
+      "sha256": "8d4f0ba9278afc176eb416bf1e369453a951b8796741eb499f28f9bce32fdee4",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "estrenos-por-movistar-plus+-2025-logo",
+      "aliases": [
+        "estrenos por movistar plus+ 2025 logo"
+      ]
+    },
+    {
+      "path": "canales/es/movistar/fest-por-movistar-plus+-2022-logo.svg",
+      "source": "movistar_svg.zip:Fest_por_Movistar_Plus+_2022_logo.svg",
+      "sha256": "ae3f574145b036f2bff8d7c1a6b1290aac36be6cc2ae066acd3527779a099561",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "fest-por-movistar-plus+-2022-logo",
+      "aliases": [
+        "fest por movistar plus+ 2022 logo"
+      ]
+    },
+    {
+      "path": "canales/es/movistar/hits-por-movistar-plus+-2025-logo.svg",
+      "source": "movistar_svg.zip:Hits_por_Movistar_Plus+_2025_Logo.svg",
+      "sha256": "efd2c8892cc00696514ac3d59b6c7673f435c882ced9c59c8670ef8114c8804a",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "hits-por-movistar-plus+-2025-logo",
+      "aliases": [
+        "hits por movistar plus+ 2025 logo"
+      ]
+    },
+    {
+      "path": "canales/es/movistar/indie-por-movistar-plus+-2023-logo.svg",
+      "source": "movistar_svg.zip:Indie_por_Movistar_Plus+_2023_Logo.svg",
+      "sha256": "a34d7189ef90e9eb947b6f3a6016ca68ff3b5285e1b4d4a48a870a07a38f1fff",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "indie-por-movistar-plus+-2023-logo",
+      "aliases": [
+        "indie por movistar plus+ 2023 logo"
+      ]
+    },
+    {
+      "path": "canales/es/movistar/movistar+.svg",
+      "source": "movistar_svg.zip:Movistar+.svg",
+      "sha256": "28efd4ef7ac6fa11c0f3a1d6feeb5ed0451f937dd2524c654684810e9ad95230",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "movistar+",
+      "aliases": [
+        "movistar+"
+      ]
+    },
+    {
+      "path": "canales/es/movistar/movistar+-2.svg",
+      "source": "movistar_svg.zip:Movistar+_(2).svg",
+      "sha256": "7d418c2851dcb0eaccf54a6e4927379372c94166865e6a5e8e45b9139656ee8a",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "movistar+-2",
+      "aliases": [
+        "movistar+ 2"
+      ]
+    },
+    {
+      "path": "canales/es/movistar/movistar+-3.svg",
+      "source": "movistar_svg.zip:Movistar+_(3).svg",
+      "sha256": "7079e43ebb4e659fec5a49486f5a40aa0a40c3c9afa7270d7535948bd3b2067f",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "movistar+-3",
+      "aliases": [
+        "movistar+ 3"
+      ]
+    },
+    {
+      "path": "canales/es/movistar/movistar+-4.svg",
+      "source": "movistar_svg.zip:Movistar+_(4).svg",
+      "sha256": "4466a18f15a736628ccaecd97e840b1ea5848a21c95a579531cfa93a851baf98",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "movistar+-4",
+      "aliases": [
+        "movistar+ 4"
+      ]
+    },
+    {
+      "path": "canales/es/movistar/movistar-accion.svg",
+      "source": "movistar_svg.zip:Movistar_Acción.svg",
+      "sha256": "c3b408ecd4e9ff9530c44797a784db8f8b7b0a2e2abf472b5485fa7ce3219c3a",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "movistar-accion",
+      "aliases": [
+        "movistar accion"
+      ]
+    },
+    {
+      "path": "canales/es/movistar/movistar-clasicos.svg",
+      "source": "movistar_svg.zip:Movistar_Clásicos.svg",
+      "sha256": "2e23a3414788c845a2a0761d9a3372e0ba76b96d4f6e86125d636eeb290b1e46",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "movistar-clasicos",
+      "aliases": [
+        "movistar clasicos"
+      ]
+    },
+    {
+      "path": "canales/es/movistar/movistar-comedia.svg",
+      "source": "movistar_svg.zip:Movistar_Comedia.svg",
+      "sha256": "299686cf948a8c3d129b5495b73dadca54ccb0c9951c625c73ecb54c39908114",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "movistar-comedia",
+      "aliases": [
+        "movistar comedia"
+      ]
+    },
+    {
+      "path": "canales/es/movistar/movistar-dcine.svg",
+      "source": "movistar_svg.zip:Movistar_DCine.svg",
+      "sha256": "ce99e58fcc7f67fb984ee3be6abd5e43c9268453de9675dbe3edf51bd7ec484e",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "movistar-dcine",
+      "aliases": [
+        "movistar dcine"
+      ]
+    },
+    {
+      "path": "canales/es/movistar/movistar-estrenos.svg",
+      "source": "movistar_svg.zip:Movistar_Estrenos.svg",
+      "sha256": "0b171f838e5035f1725e31e6b67f8c48869b76e49f061c90a67a74a837691ca6",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "movistar-estrenos",
+      "aliases": [
+        "movistar estrenos"
+      ]
+    },
+    {
+      "path": "canales/es/movistar/movistar-estrenos-2.svg",
+      "source": "movistar_svg.zip:Movistar_Estrenos_2.svg",
+      "sha256": "d317f42dac50dcebdc53c6087a055052f3f73fe7391713101dc840c06cb907ae",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "movistar-estrenos-2",
+      "aliases": [
+        "movistar estrenos 2"
+      ]
+    },
+    {
+      "path": "canales/es/movistar/movistar-plus+-2022-logo.svg",
+      "source": "movistar_svg.zip:Movistar_Plus+_2022_logo.svg",
+      "sha256": "f8b775c43d273a9e1d97b539c22356392146271c89a9f2a9fb851863ea0600a8",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "movistar-plus+-2022-logo",
+      "aliases": [
+        "movistar plus+ 2022 logo"
+      ]
+    },
+    {
+      "path": "canales/es/movistar/movistar-series.svg",
+      "source": "movistar_svg.zip:Movistar_Series.svg",
+      "sha256": "69308b5fa017d149d4408bf671645d344938c3e52eaf86dff3eaaf8e50e2afc5",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "movistar-series",
+      "aliases": [
+        "movistar series"
+      ]
+    },
+    {
+      "path": "canales/es/movistar/movistar-series-2.svg",
+      "source": "movistar_svg.zip:Movistar_Series_2.svg",
+      "sha256": "9e9e3849fd010871d022527113f1522473fafdeed22f791a2200c326a4e4622a",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "movistar-series-2",
+      "aliases": [
+        "movistar series 2"
+      ]
+    },
+    {
+      "path": "canales/es/movistar/movistar-xtra.svg",
+      "source": "movistar_svg.zip:Movistar_Xtra.svg",
+      "sha256": "f02f6965ceea28931a79a4e329b9f6891308f4111bcb1b8d2890c0fd290630b1",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "movistar-xtra",
+      "aliases": [
+        "movistar xtra"
+      ]
+    },
+    {
+      "path": "canales/es/movistar/musica-por-movistar-plus+-2023-logo.svg",
+      "source": "movistar_svg.zip:Música_por_Movistar_Plus+_2023_Logo.svg",
+      "sha256": "56954bf1a77ed272de0c06fe0aceaa88c9be0d02eefe2845f26b2fdb42a80a16",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "musica-por-movistar-plus+-2023-logo",
+      "aliases": [
+        "musica por movistar plus+ 2023 logo"
+      ]
+    },
+    {
+      "path": "canales/es/movistar/originales-por-movistar-plus+-2023-logo.svg",
+      "source": "movistar_svg.zip:Originales_por_Movistar_Plus+_2023_Logo.svg",
+      "sha256": "a63635de395008086b4aecb873ad51213bbf3dd147e8f0dad9dbf6de4c600ea8",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "originales-por-movistar-plus+-2023-logo",
+      "aliases": [
+        "originales por movistar plus+ 2023 logo"
+      ]
+    },
+    {
+      "path": "canales/es/movistar/series-2-por-movistar-plus+-2022-logo.svg",
+      "source": "movistar_svg.zip:Series_2_por_Movistar_Plus+_2022_logo.svg",
+      "sha256": "211604e69506ffd33d51ced57b87b4264ba9a15ff3f79efec50e234291d4b601",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "series-2-por-movistar-plus+-2022-logo",
+      "aliases": [
+        "series 2 por movistar plus+ 2022 logo"
+      ]
+    },
+    {
+      "path": "canales/es/movistar/series-por-movistar-plus+-2022-logo.svg",
+      "source": "movistar_svg.zip:Series_por_Movistar_Plus+_2022_logo.svg",
+      "sha256": "53cd4cf0e0f37420b2fde027293f1dbe7e99668828f3ac56d6bec0bd408a7b84",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "series-por-movistar-plus+-2022-logo",
+      "aliases": [
+        "series por movistar plus+ 2022 logo"
+      ]
+    },
+    {
+      "path": "canales/es/movistar/series-por-movistar-plus+-2023-logo.svg",
+      "source": "movistar_svg.zip:Series_por_Movistar_Plus+_2023_Logo.svg",
+      "sha256": "7ff0a42a81c563275bf6c1a07a5562797513a4367a82012a1c844bf8795e9bf6",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "series-por-movistar-plus+-2023-logo",
+      "aliases": [
+        "series por movistar plus+ 2023 logo"
+      ]
+    },
+    {
+      "path": "canales/es/movistar/suspense-por-movistar-plus+-2023-logo.svg",
+      "source": "movistar_svg.zip:Suspense_por_Movistar_Plus+_2023_Logo.svg",
+      "sha256": "4fa506100b9554ed6eff23793a9c5705297d40e4492d73dc9cd4c8dbf70b0a7b",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "suspense-por-movistar-plus+-2023-logo",
+      "aliases": [
+        "suspense por movistar plus+ 2023 logo"
+      ]
+    },
+    {
+      "path": "canales/es/movistar/vamos.svg",
+      "source": "movistar_svg.zip:Vamos.svg",
+      "sha256": "c06bfb7cfd05a7dc9245eceea3936338b4ce10825cf9fc161ca2ecfeff01c403",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "vamos",
+      "aliases": [
+        "vamos"
+      ]
+    },
+    {
+      "path": "canales/es/movistar/vamos-por-movistar-plus+-2022-logo.svg",
+      "source": "movistar_svg.zip:Vamos_por_Movistar_Plus+_2022_logo.svg",
+      "sha256": "a45cb863eac9ff2d1297f5c3b5583cc3bd78235890f4a2ce848469179ab3e1f4",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "vamos-por-movistar-plus+-2022-logo",
+      "aliases": [
+        "vamos por movistar plus+ 2022 logo"
+      ]
+    },
+    {
+      "path": "canales/es/movistar/vamos-por-movistar-plus+-2023-logo.svg",
+      "source": "movistar_svg.zip:Vamos_por_Movistar_Plus+_2023_Logo.svg",
+      "sha256": "7f83470b152569710cf9648c218b4f2ebebe239c1dd88f404d9eb121a9f58941",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "vamos-por-movistar-plus+-2023-logo",
+      "aliases": [
+        "vamos por movistar plus+ 2023 logo"
+      ]
+    },
+    {
+      "path": "canales/es/catalunya/324-ccma-logo.svg",
+      "source": "catalunya_svg.zip:324_(CCMA)_logo.svg",
+      "sha256": "a2feb70a28bc668b31db61d2d6fca2c70e976fd1daaaf39653b412201272517c",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "324-ccma-logo",
+      "aliases": [
+        "324 ccma logo"
+      ]
+    },
+    {
+      "path": "canales/es/catalunya/33-ccma.svg",
+      "source": "catalunya_svg.zip:33_(CCMA).svg",
+      "sha256": "27dc74dd9c49b52e1a9bfbde583e821bc7251ccb29ef50b12307679bdaf8e676",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "33-ccma",
+      "aliases": [
+        "33 ccma"
+      ]
+    },
+    {
+      "path": "canales/es/catalunya/3catinfo-logo.svg",
+      "source": "catalunya_svg.zip:3CatInfo_logo.svg",
+      "sha256": "f33b2473c73dfcee39b056e996212e1f054fc9fe5b1be9956fd5968fc29d012d",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "3catinfo-logo",
+      "aliases": [
+        "3catinfo logo"
+      ]
+    },
+    {
+      "path": "canales/es/catalunya/3xl-logo.svg",
+      "source": "catalunya_svg.zip:3XL_logo.svg",
+      "sha256": "a4853e824f812b60bccd45b5fc523a5bdc700100f5d4094738e603abceb63719",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "3xl-logo",
+      "aliases": [
+        "3xl logo"
+      ]
+    },
+    {
+      "path": "canales/es/catalunya/3cat24.cat-logo.svg",
+      "source": "catalunya_svg.zip:3cat24.cat_logo.svg",
+      "sha256": "2b015e32ba768b408b55f55caf2686070a27040d98d04ee21a4c1af2a3a2edc6",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "3cat24.cat-logo",
+      "aliases": [
+        "3cat24.cat logo"
+      ]
+    },
+    {
+      "path": "canales/es/catalunya/8tv-logo-2021.svg",
+      "source": "catalunya_svg.zip:8tv_logo_2021.svg",
+      "sha256": "c25f8a2c0954789604cdadda60cbe7ff720c2f3b00c80648c44b00528d696b9a",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "8tv-logo-2021",
+      "aliases": [
+        "8tv logo 2021"
+      ]
+    },
+    {
+      "path": "canales/es/catalunya/canal-reus-logo.svg",
+      "source": "catalunya_svg.zip:Canal_Reus_logo.svg",
+      "sha256": "1688951f4accbb4f6737a2b58b12d5faeb8adf3d13c9df548b50fd4d15e0e803",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "canal-reus-logo",
+      "aliases": [
+        "canal reus logo"
+      ]
+    },
+    {
+      "path": "canales/es/catalunya/canal-terrassa-logo.svg",
+      "source": "catalunya_svg.zip:Canal_Terrassa_logo.svg",
+      "sha256": "1d48d639b11d875cb71ac245a6da303a48491b79ea73bd2e62fcf33956af9632",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "canal-terrassa-logo",
+      "aliases": [
+        "canal terrassa logo"
+      ]
+    },
+    {
+      "path": "canales/es/catalunya/esport3.svg",
+      "source": "catalunya_svg.zip:Esport3.svg",
+      "sha256": "1e0fd19c4703538fe891f94d1e8af9a49b6eacac17a824912c3c52105feb387d",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "esport3",
+      "aliases": [
+        "esport3"
+      ]
+    },
+    {
+      "path": "canales/es/catalunya/k3-logo.svg",
+      "source": "catalunya_svg.zip:K3_logo.svg",
+      "sha256": "2b2c8a736551d6c173687dac2d8c1e9d02b12df985a87c1c873c0ab16067912b",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "k3-logo",
+      "aliases": [
+        "k3 logo"
+      ]
+    },
+    {
+      "path": "canales/es/catalunya/logotip-tv-l-h.svg",
+      "source": "catalunya_svg.zip:Logotip_TV_L'H.svg",
+      "sha256": "534e7882a28db2a64b9d33a2d0f049bdb6cab0fea5e9f3b01d8343558547b0d5",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "logotip-tv-l-h",
+      "aliases": [
+        "logotip tv l h"
+      ]
+    },
+    {
+      "path": "canales/es/catalunya/logotip-beteve.svg",
+      "source": "catalunya_svg.zip:Logotip_betevé.svg",
+      "sha256": "e616584acdc4fb7034686df94a4389ea6cb1d4f0f64dfeae43de327ae1ebbfa7",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "logotip-beteve",
+      "aliases": [
+        "logotip beteve"
+      ]
+    },
+    {
+      "path": "canales/es/catalunya/rac105.svg",
+      "source": "catalunya_svg.zip:RAC105.svg",
+      "sha256": "c26dccf531bb1cb7a33622129f769263ddefb6b1fcc1e38a6fd22424b3a70a92",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "rac105",
+      "aliases": [
+        "rac105"
+      ]
+    },
+    {
+      "path": "canales/es/catalunya/sx3-s3-logo-blanc.svg",
+      "source": "catalunya_svg.zip:SX3_S3_Logo_blanc.svg",
+      "sha256": "773cb8081c711e310f26cd43214f01ab29113ae159d26c10817dc4a046feb7a6",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "sx3-s3-logo-blanc",
+      "aliases": [
+        "sx3 s3 logo blanc"
+      ]
+    },
+    {
+      "path": "canales/es/catalunya/sx3-logo.svg",
+      "source": "catalunya_svg.zip:SX3_logo.svg",
+      "sha256": "2beb816da00a0797f018fac16599a48e97675f5faebb2b43877e1cfab6654ebe",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "sx3-logo",
+      "aliases": [
+        "sx3 logo"
+      ]
+    },
+    {
+      "path": "canales/es/catalunya/tv3.svg",
+      "source": "catalunya_svg.zip:TV3.svg",
+      "sha256": "3f5bda3c504e62e6fc669be341bf660f765352733047b9c8c436ef4dd07dfa1e",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "tv3",
+      "aliases": [
+        "tv3"
+      ]
+    },
+    {
+      "path": "canales/es/catalunya/tv3cat.svg",
+      "source": "catalunya_svg.zip:TV3CAT.svg",
+      "sha256": "8a17a6f0c12d0f3dad8b6d8b33c02c983b26124e1be0c996cc78558a51e8377f",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "tv3cat",
+      "aliases": [
+        "tv3cat"
+      ]
+    },
+    {
+      "path": "canales/es/catalunya/tv3hd.svg",
+      "source": "catalunya_svg.zip:TV3HD.svg",
+      "sha256": "3d3790e8cda99bcb29cf28c91676939423ce82aa5abbc7ff323c8343a9b38382",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "tv3hd",
+      "aliases": [
+        "tv3hd"
+      ]
+    },
+    {
+      "path": "canales/es/catalunya/tv3-logo.svg",
+      "source": "catalunya_svg.zip:TV3_logo.svg",
+      "sha256": "8f0597dc984589b8d0c98f4490270dacc1246311c7db7a3dd0640266a5120bb4",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "tv3-logo",
+      "aliases": [
+        "tv3 logo"
+      ]
+    },
+    {
+      "path": "canales/es/catalunya/tvc.svg",
+      "source": "catalunya_svg.zip:TVC.svg",
+      "sha256": "d5ab8ae25fdda048f5d1cdbc2ab0422db7c4be07bd71061e59767c20d4e0b939",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "tvc",
+      "aliases": [
+        "tvc"
+      ]
+    },
+    {
+      "path": "clasificaciones/us/peliculas/bloque/mpaa-x-rating-block.svg",
+      "source": "cine_bloque_svg.zip:MPAA_X_RATING_(block).svg",
+      "sha256": "38880c75013f1746539a4e47d0d353806496b7560871cdeb218f1a17205a9bb8",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "mpaa-x-rating-block",
+      "aliases": [
+        "mpaa x rating block"
+      ]
+    },
+    {
+      "path": "clasificaciones/us/peliculas/bloque/mpa-g-rating-block.svg",
+      "source": "cine_bloque_svg.zip:MPA_G_RATING_(block).svg",
+      "sha256": "7d28746bd0fba5543e8d3612bf40ca323feb40527a75dbd0bb73784944541510",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "mpa-g-rating-block",
+      "aliases": [
+        "mpa g rating block"
+      ]
+    },
+    {
+      "path": "clasificaciones/us/peliculas/bloque/mpa-nc-17-rating-block.svg",
+      "source": "cine_bloque_svg.zip:MPA_NC-17_RATING_(block).svg",
+      "sha256": "3ae2a8bf65bdbdcae4cf1ccea98aa2673dc642578ad9a08d6045b2b13577091a",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "mpa-nc-17-rating-block",
+      "aliases": [
+        "mpa nc 17 rating block"
+      ]
+    },
+    {
+      "path": "clasificaciones/us/peliculas/bloque/mpa-pg-13-rating-block.svg",
+      "source": "cine_bloque_svg.zip:MPA_PG-13_RATING_(block).svg",
+      "sha256": "2fe5bab001df368d3191c7f79822ba77ae8cec06a987ee46b6f91ade043277b7",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "mpa-pg-13-rating-block",
+      "aliases": [
+        "mpa pg 13 rating block"
+      ]
+    },
+    {
+      "path": "clasificaciones/us/peliculas/bloque/mpa-pg-rating-block.svg",
+      "source": "cine_bloque_svg.zip:MPA_PG_RATING_(block).svg",
+      "sha256": "9311f34f3fd972b554a7f564b609157e56a1b1d650cb74b9fb4a2de604c2fc60",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "mpa-pg-rating-block",
+      "aliases": [
+        "mpa pg rating block"
+      ]
+    },
+    {
+      "path": "clasificaciones/us/peliculas/bloque/mpa-r-rating-block.svg",
+      "source": "cine_bloque_svg.zip:MPA_R_RATING_(block).svg",
+      "sha256": "cd3832388d823ed277006c6ba554a8cd3aff6a1b490c2a13bf1c11452a5eae5f",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "mpa-r-rating-block",
+      "aliases": [
+        "mpa r rating block"
+      ]
+    },
+    {
+      "path": "clasificaciones/us/peliculas/compacta/mpaa-x-rating.svg",
+      "source": "cine_compacta_svg.zip:MPAA_X_RATING.svg",
+      "sha256": "033f45ee019fe7c35394e4b9988c01144def70b20599385f72ad7b35aa24d425",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "mpaa-x-rating",
+      "aliases": [
+        "mpaa x rating"
+      ]
+    },
+    {
+      "path": "clasificaciones/us/peliculas/compacta/mpa-g-rating.svg",
+      "source": "cine_compacta_svg.zip:MPA_G_RATING.svg",
+      "sha256": "f612399f282196191667b0e1ba9b11ab0ad9bb89df0bb8d9757c0c2e52361974",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "mpa-g-rating",
+      "aliases": [
+        "mpa g rating"
+      ]
+    },
+    {
+      "path": "clasificaciones/us/peliculas/compacta/mpa-nc-17-rating.svg",
+      "source": "cine_compacta_svg.zip:MPA_NC-17_RATING.svg",
+      "sha256": "ba7367e08a8631ef9d3b74d8a755353b172ff8d1beed22f2bf7d5c7cccd64388",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "mpa-nc-17-rating",
+      "aliases": [
+        "mpa nc 17 rating"
+      ]
+    },
+    {
+      "path": "clasificaciones/us/peliculas/compacta/mpa-pg-13-rating.svg",
+      "source": "cine_compacta_svg.zip:MPA_PG-13_RATING.svg",
+      "sha256": "14947ad9cedc4f6592e63ef53b370f4617207f58a8b3f70b5b766df4327e6331",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "mpa-pg-13-rating",
+      "aliases": [
+        "mpa pg 13 rating"
+      ]
+    },
+    {
+      "path": "clasificaciones/us/peliculas/compacta/mpa-pg-rating.svg",
+      "source": "cine_compacta_svg.zip:MPA_PG_RATING.svg",
+      "sha256": "78dde51d77bc30b7ff960a35aaec264d148e220e417fc8b418616d471d491fdb",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "mpa-pg-rating",
+      "aliases": [
+        "mpa pg rating"
+      ]
+    },
+    {
+      "path": "clasificaciones/us/peliculas/compacta/mpa-r-rating.svg",
+      "source": "cine_compacta_svg.zip:MPA_R_RATING.svg",
+      "sha256": "c18834f0d924656c0e9a10b58a4f720324bfc1e1204a16044ef75cd7bb5b34a5",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "mpa-r-rating",
+      "aliases": [
+        "mpa r rating"
+      ]
+    },
+    {
+      "path": "clasificaciones/us/series-tv/originales/tv-ma-dlsv-icon.svg",
+      "source": "tv_ratings_svg.zip:TV-MA-DLSV_icon.svg",
+      "sha256": "1a7f02511b46059b27737a558f2f4ed3ce45f5015eb34032bb0f75f4eadd3105",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "tv-ma-dlsv-icon",
+      "aliases": [
+        "tv ma dlsv icon"
+      ]
+    },
+    {
+      "path": "clasificaciones/us/series-tv/originales/tv-ma-dls-icon.svg",
+      "source": "tv_ratings_svg.zip:TV-MA-DLS_icon.svg",
+      "sha256": "a4c90c942866e56ff97ff3bf4be2836c2689bd0ec9dff97c8303a66afff0c38b",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "tv-ma-dls-icon",
+      "aliases": [
+        "tv ma dls icon"
+      ]
+    },
+    {
+      "path": "clasificaciones/us/series-tv/originales/tv-ma-dlv-icon.svg",
+      "source": "tv_ratings_svg.zip:TV-MA-DLV_icon.svg",
+      "sha256": "0f9e783f97aa2025c866c0dc5e970af6f6280bfcc78cc5ea55c32703d68fe83d",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "tv-ma-dlv-icon",
+      "aliases": [
+        "tv ma dlv icon"
+      ]
+    },
+    {
+      "path": "clasificaciones/us/series-tv/originales/tv-ma-dsv-icon.svg",
+      "source": "tv_ratings_svg.zip:TV-MA-DSV_icon.svg",
+      "sha256": "9599955bb7a22980dc373406581ad07d504ecc8ede4a4c860a79214be1b9fb77",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "tv-ma-dsv-icon",
+      "aliases": [
+        "tv ma dsv icon"
+      ]
+    },
+    {
+      "path": "clasificaciones/us/series-tv/originales/tv-ma-ds-icon.svg",
+      "source": "tv_ratings_svg.zip:TV-MA-DS_icon.svg",
+      "sha256": "90dbc0d7da86a731413a0d20188ac4e212274079c11fd89c967223fc437d022c",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "tv-ma-ds-icon",
+      "aliases": [
+        "tv ma ds icon"
+      ]
+    },
+    {
+      "path": "clasificaciones/us/series-tv/originales/tv-ma-d-icon.svg",
+      "source": "tv_ratings_svg.zip:TV-MA-D_icon.svg",
+      "sha256": "b3207aa990f590cde4d90677a48b6f66d1a10c34f71cdea23ac6a5c96b4cf42c",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "tv-ma-d-icon",
+      "aliases": [
+        "tv ma d icon"
+      ]
+    },
+    {
+      "path": "clasificaciones/us/series-tv/originales/tv-y-icon.svg",
+      "source": "tv_ratings_svg.zip:TV-Y_icon.svg",
+      "sha256": "6d4d666b96050314efc364f26c6e3bc0eeef2ef06c57d09a181041a18a175742",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "tv-y-icon",
+      "aliases": [
+        "tv y icon"
+      ]
+    },
+    {
+      "path": "idiomas/vo.svg",
+      "source": "logos_audio_subtitulos_svg.zip:vo.svg",
+      "sha256": "bb827501ad7b3f07fdd6d2c93a0b7d6e3ecdcca73e1de32740ebfdd5d60a44b4",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "vo",
+      "aliases": [
+        "vo"
+      ]
+    },
+    {
+      "path": "idiomas/vos.svg",
+      "source": "logos_audio_subtitulos_svg.zip:vos.svg",
+      "sha256": "b0897f25aa6dd753867810725d61894136d1e8a7435e086f03ea2caf89a2b68d",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "vos",
+      "aliases": [
+        "vos"
+      ]
+    },
+    {
+      "path": "idiomas/vose.svg",
+      "source": "logos_audio_subtitulos_svg.zip:vose.svg",
+      "sha256": "d7fdf231506be7e1ddb8a0753dec6544eb04f333aecb12979e25971611e66241",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "vose",
+      "aliases": [
+        "vose"
+      ]
+    },
+    {
+      "path": "idiomas/audio-dual.svg",
+      "source": "logos_audio_subtitulos_svg.zip:audio_dual.svg",
+      "sha256": "d7470b676cac9565e247b0297637a4a1f70970b0dd2bb605c7f77a2c8d76db93",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "audio-dual",
+      "aliases": [
+        "audio dual"
+      ]
+    },
+    {
+      "path": "radio/es/cadena-dial.svg",
+      "source": "radios_espana_svg.zip:Cadena_Dial.svg",
+      "sha256": "a06570cd2e1a953c4dc9794e316bef553bda45aa56214edc14cc0fe7aba0c576",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "cadena-dial",
+      "aliases": [
+        "cadena dial"
+      ]
+    },
+    {
+      "path": "radio/es/cadena-ser-spain.svg",
+      "source": "radios_espana_svg.zip:Cadena_SER_Spain.svg",
+      "sha256": "dad66dccb7c07c68f2c9114e5181b6b2797adb9c994150ee7f64332ea6c020ca",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "cadena-ser-spain",
+      "aliases": [
+        "cadena ser spain"
+      ]
+    },
+    {
+      "path": "radio/es/cadena-ser-logo-2.svg",
+      "source": "radios_espana_svg.zip:Cadena_Ser_logo-2.svg",
+      "sha256": "cad3fb67d579d07dfe3aa0cbb68841f377646958f4ba5fbf23f451e70dee354b",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "cadena-ser-logo-2",
+      "aliases": [
+        "cadena ser logo 2"
+      ]
+    },
+    {
+      "path": "radio/es/cadena-ser-logo.svg",
+      "source": "radios_espana_svg.zip:Cadena_Ser_logo.svg",
+      "sha256": "8a30fd9b9252ae89655ad6c591523949c22167dbcfc6f7d4a0bd3957d80cc827",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "cadena-ser-logo",
+      "aliases": [
+        "cadena ser logo"
+      ]
+    },
+    {
+      "path": "radio/es/catalunya-informacio.svg",
+      "source": "radios_espana_svg.zip:Catalunya_Informació.svg",
+      "sha256": "4c3bafe715b6a83e2f746249393e175ef96ac5855e031026da0022e2f71c1dea",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "catalunya-informacio",
+      "aliases": [
+        "catalunya informacio"
+      ]
+    },
+    {
+      "path": "radio/es/catalunya-radio.svg",
+      "source": "radios_espana_svg.zip:Catalunya_Ràdio.svg",
+      "sha256": "8962cc3a10c2492a07ebff43c342f76d54b4771e9d74b03eb35101ef664c3e82",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "catalunya-radio",
+      "aliases": [
+        "catalunya radio"
+      ]
+    },
+    {
+      "path": "radio/es/catalunya-radio-2023-logo.svg",
+      "source": "radios_espana_svg.zip:Catalunya_Ràdio_2023_Logo.svg",
+      "sha256": "7e9fa9824c9909d002a41be3eb93f50f546018aff89edca82000805896f57982",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "catalunya-radio-2023-logo",
+      "aliases": [
+        "catalunya radio 2023 logo"
+      ]
+    },
+    {
+      "path": "radio/es/esradio-castilla-y-leon-logo.svg",
+      "source": "radios_espana_svg.zip:EsRadio_Castilla_y_Leon_logo.svg",
+      "sha256": "bf4d2470af135079e8d2c67e4c93dd7871a74dc8bf4e8a7e2b1bcceeed77e95b",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "esradio-castilla-y-leon-logo",
+      "aliases": [
+        "esradio castilla y leon logo"
+      ]
+    },
+    {
+      "path": "radio/es/esradio-logo.svg",
+      "source": "radios_espana_svg.zip:EsRadio_logo.svg",
+      "sha256": "e5f84e57251b39028f9f2e579ddbbe41bb7a9ce2bc9e42516c4471c9cad4a182",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "esradio-logo",
+      "aliases": [
+        "esradio logo"
+      ]
+    },
+    {
+      "path": "radio/es/europafm-logo.svg",
+      "source": "radios_espana_svg.zip:EuropaFM_logo.svg",
+      "sha256": "a9af82be6cd29495d5ab7a7b050ef6bad0367957560c695be03a61ee1f7fb80e",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "europafm-logo",
+      "aliases": [
+        "europafm logo"
+      ]
+    },
+    {
+      "path": "radio/es/europa-fm-2022-logo.svg",
+      "source": "radios_espana_svg.zip:Europa_FM_2022_logo.svg",
+      "sha256": "04fa35a29bc9161a5edf740e7ab85268cea31ff96926f1916481cb501130f2b3",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "europa-fm-2022-logo",
+      "aliases": [
+        "europa fm 2022 logo"
+      ]
+    },
+    {
+      "path": "radio/es/euskadi-irratia-spain.svg",
+      "source": "radios_espana_svg.zip:Euskadi_irratia_Spain.svg",
+      "sha256": "6c299fd2fdea10559dcef473cc04042edb7614f3d1c02e04dd36833840550cb5",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "euskadi-irratia-spain",
+      "aliases": [
+        "euskadi irratia spain"
+      ]
+    },
+    {
+      "path": "radio/es/flaix-fm.svg",
+      "source": "radios_espana_svg.zip:Flaix_FM.svg",
+      "sha256": "6b20eefbe89c13b8cfa1b8fffb9dd7406a53188fb2c3d9542057b889b68cd18c",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "flaix-fm",
+      "aliases": [
+        "flaix fm"
+      ]
+    },
+    {
+      "path": "radio/es/gaztea-spain.svg",
+      "source": "radios_espana_svg.zip:Gaztea_Spain.svg",
+      "sha256": "433b68e6b446373638b1eb7dad707a28b2e70a56c132a74cf2d764d4656556a3",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "gaztea-spain",
+      "aliases": [
+        "gaztea spain"
+      ]
+    },
+    {
+      "path": "radio/es/hit-fm-2020-logo.svg",
+      "source": "radios_espana_svg.zip:HIT_FM_2020_logo.svg",
+      "sha256": "59ff55cfb5e242a0dac01c95b20b83e5b070849e9407c6eadc462405e2b1c80b",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "hit-fm-2020-logo",
+      "aliases": [
+        "hit fm 2020 logo"
+      ]
+    },
+    {
+      "path": "radio/es/kiss-fm-logo-2025.svg",
+      "source": "radios_espana_svg.zip:Kiss_FM_Logo_2025.svg",
+      "sha256": "f68c1f112ff7da12fa310ad9222621f0b5349163387038ae9f0eeb8952b69c21",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "kiss-fm-logo-2025",
+      "aliases": [
+        "kiss fm logo 2025"
+      ]
+    },
+    {
+      "path": "radio/es/los40-classic.svg",
+      "source": "radios_espana_svg.zip:LOS40_Classic.svg",
+      "sha256": "2c56219a71b4484b35273b39a9ef32403e65c88b914bd42252742104e60b0d91",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "los40-classic",
+      "aliases": [
+        "los40 classic"
+      ]
+    },
+    {
+      "path": "radio/es/los40-dance.svg",
+      "source": "radios_espana_svg.zip:LOS40_Dance.svg",
+      "sha256": "1450808041fd752c7a0c8efcae86eeb89236b4b90110ae6a45e98eae5d8db64f",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "los40-dance",
+      "aliases": [
+        "los40 dance"
+      ]
+    },
+    {
+      "path": "radio/es/los40-urban.svg",
+      "source": "radios_espana_svg.zip:LOS40_Urban.svg",
+      "sha256": "fb4fca4190758b3d9787e7e6ac47a7eaf1e40c76934dc278dec59b90a7cd7355",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "los40-urban",
+      "aliases": [
+        "los40 urban"
+      ]
+    },
+    {
+      "path": "radio/es/logo-rne.svg",
+      "source": "radios_espana_svg.zip:Logo_RNE.svg",
+      "sha256": "ded09035fe35197515538bf4fac554e1cf764b035ea3df073eb816ab431c0c11",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "logo-rne",
+      "aliases": [
+        "logo rne"
+      ]
+    },
+    {
+      "path": "radio/es/logotip-de-rac-1.svg",
+      "source": "radios_espana_svg.zip:Logotip_de_RAC_1.svg",
+      "sha256": "f04703e3a5cf86fa8fa92b23fcae7260d5145f9d87d929a3620cc2474ef390d2",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "logotip-de-rac-1",
+      "aliases": [
+        "logotip de rac 1"
+      ]
+    },
+    {
+      "path": "radio/es/megastarfm.svg",
+      "source": "radios_espana_svg.zip:MegaStarFM.svg",
+      "sha256": "e03045f84171b41f2c21adb0e04ddae2948866d6176984ef68a9835feee0f152",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "megastarfm",
+      "aliases": [
+        "megastarfm"
+      ]
+    },
+    {
+      "path": "radio/es/megastarfm2024.svg",
+      "source": "radios_espana_svg.zip:MegaStarFM2024.svg",
+      "sha256": "7407a080b36a19693d9898fc18cbf42b3e9787f8e86985c61db0b3f1a2a57ca9",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "megastarfm2024",
+      "aliases": [
+        "megastarfm2024"
+      ]
+    },
+    {
+      "path": "radio/es/melodiafm-logo.svg",
+      "source": "radios_espana_svg.zip:MelodiaFM_logo.svg",
+      "sha256": "a01b5d5ec7784501b4b797f87bdda09877d3e024fdd9f481190fe988e953cc27",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "melodiafm-logo",
+      "aliases": [
+        "melodiafm logo"
+      ]
+    },
+    {
+      "path": "radio/es/onda-cero-logo.svg",
+      "source": "radios_espana_svg.zip:Onda_Cero_logo.svg",
+      "sha256": "7a29ada59cf53a2cc7f50d68bbfc9fce17db8e53ec7d64eeb0ef7a1fa9006a90",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "onda-cero-logo",
+      "aliases": [
+        "onda cero logo"
+      ]
+    },
+    {
+      "path": "radio/es/rac105.svg",
+      "source": "radios_espana_svg.zip:RAC105.svg",
+      "sha256": "c26dccf531bb1cb7a33622129f769263ddefb6b1fcc1e38a6fd22424b3a70a92",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "rac105",
+      "aliases": [
+        "rac105"
+      ]
+    },
+    {
+      "path": "radio/es/rne-2026.svg",
+      "source": "radios_espana_svg.zip:RNE_2026.svg",
+      "sha256": "ede14d133d837d89ac57fe3ab3ce4ff832bef063008d01f05c0f1fd323d46867",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "rne-2026",
+      "aliases": [
+        "rne 2026"
+      ]
+    },
+    {
+      "path": "radio/es/rne-radio-3-2026.svg",
+      "source": "radios_espana_svg.zip:RNE_Radio_3_2026.svg",
+      "sha256": "6b5817e71afe699270ae24ab5811ed4ead2b1bab0a01edf35a984ad7924f5546",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "rne-radio-3-2026",
+      "aliases": [
+        "rne radio 3 2026"
+      ]
+    },
+    {
+      "path": "radio/es/rne-radio-5-2026.svg",
+      "source": "radios_espana_svg.zip:RNE_Radio_5_2026.svg",
+      "sha256": "b6e2105d579004b7941d67c68095055fe6d35488dca957a1705f74ac319db056",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "rne-radio-5-2026",
+      "aliases": [
+        "rne radio 5 2026"
+      ]
+    },
+    {
+      "path": "radio/es/radio-clasica-2026.svg",
+      "source": "radios_espana_svg.zip:Radio_Clásica_2026.svg",
+      "sha256": "565d4a6d00730e860a9f9047b45fff28f32c65d4a222344306c92ddacfb3ac90",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "radio-clasica-2026",
+      "aliases": [
+        "radio clasica 2026"
+      ]
+    },
+    {
+      "path": "radio/es/radio-exterior-2026.svg",
+      "source": "radios_espana_svg.zip:Radio_Exterior_2026.svg",
+      "sha256": "7ac4c774e4cebae316c1ea658ae9dc079852cad2215b999512988cb4bec1367b",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "radio-exterior-2026",
+      "aliases": [
+        "radio exterior 2026"
+      ]
+    },
+    {
+      "path": "radio/es/radio-euskadi-spain.svg",
+      "source": "radios_espana_svg.zip:Radio_euskadi_Spain.svg",
+      "sha256": "be946dd33079e8de508e8f76da24f6cb8a3fd2f7fa8ee542317a24efc96c97b4",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "radio-euskadi-spain",
+      "aliases": [
+        "radio euskadi spain"
+      ]
+    },
+    {
+      "path": "radio/es/rock-fm-logo-2024.svg",
+      "source": "radios_espana_svg.zip:Rock_FM_Logo_2024.svg",
+      "sha256": "51d2d670e403e6f0abb5cb1de08f1fc236e94cd17e36033df08e10a030cce258",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "rock-fm-logo-2024",
+      "aliases": [
+        "rock fm logo 2024"
+      ]
+    },
+    {
+      "path": "radio/es/radio-flaixbac.svg",
+      "source": "radios_espana_svg.zip:Ràdio_Flaixbac.svg",
+      "sha256": "e5fb696a0e0ff7907a117d5b732536cf707720495c155695014ad4b3fbba56f8",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "radio-flaixbac",
+      "aliases": [
+        "radio flaixbac"
+      ]
+    },
+    {
+      "path": "canales/es/general/2024-disney-jr.-logo-second-version.svg",
+      "source": "streaming_svg.zip:2024_Disney_Jr._Logo_Second_Version.svg",
+      "sha256": "ef7eef4e51d1fc28f9f661ebb14de3349115ee13ca2d6b51c4cb191518afacfd",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "2024-disney-jr.-logo-second-version",
+      "aliases": [
+        "2024 disney jr. logo second version"
+      ]
+    },
+    {
+      "path": "plataformas/amazon-prime-video-logo-2022.svg",
+      "source": "streaming_svg.zip:Amazon_Prime_Video_logo_(2022).svg",
+      "sha256": "6c2c387f9e5aa8cc3bef7cd19db869826f618b6f8fe4aa1885b3d9e00c9c489d",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "amazon-prime-video-logo-2022",
+      "aliases": [
+        "amazon prime video logo 2022"
+      ]
+    },
+    {
+      "path": "plataformas/amazon-prime-video-logo-2024.svg",
+      "source": "streaming_svg.zip:Amazon_Prime_Video_logo_(2024).svg",
+      "sha256": "4492f403c3ca05f7c1dec7324c6bdc06df02ec70387e8b956f7e9912432a26bc",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "amazon-prime-video-logo-2024",
+      "aliases": [
+        "amazon prime video logo 2024"
+      ]
+    },
+    {
+      "path": "plataformas/apple-tv-plus-logo.svg",
+      "source": "streaming_svg.zip:Apple_TV_Plus_Logo.svg",
+      "sha256": "1a2e952209a4c849244ffca064209873d74b94fd2b504c6a26a13d2699830a5c",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "apple-tv-plus-logo",
+      "aliases": [
+        "apple tv plus logo"
+      ]
+    },
+    {
+      "path": "plataformas/apple-tv-logo.svg",
+      "source": "streaming_svg.zip:Apple_TV_logo.svg",
+      "sha256": "b1cc562c1cd4423d064dfb2c6bf30c001eab1712f6d330ab46320b6a31055d74",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "apple-tv-logo",
+      "aliases": [
+        "apple tv logo"
+      ]
+    },
+    {
+      "path": "plataformas/atresplayer-2023-logo.svg",
+      "source": "streaming_svg.zip:Atresplayer_2023_Logo.svg",
+      "sha256": "38d0c52aec2a3d9b6ebe3974e35bcc53f0535e6c66582e23e127b9ef76780d84",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "atresplayer-2023-logo",
+      "aliases": [
+        "atresplayer 2023 logo"
+      ]
+    },
+    {
+      "path": "plataformas/crunchyroll-icon-white.svg",
+      "source": "streaming_svg.zip:Crunchyroll-Icon-White.svg",
+      "sha256": "0a0b70c7b4d465eb78422cd101196566dc7f85cf9bfc0c36d8564a33181000f3",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "crunchyroll-icon-white",
+      "aliases": [
+        "crunchyroll icon white"
+      ]
+    },
+    {
+      "path": "plataformas/hbo-max-2025.svg",
+      "source": "streaming_svg.zip:HBO_Max_(2025).svg",
+      "sha256": "c8728242f74e388ef3a507745875335528a4980123f2c4cae9f08d666fbda63b",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "hbo-max-2025",
+      "aliases": [
+        "hbo max 2025"
+      ]
+    },
+    {
+      "path": "plataformas/hbo-max-logo.svg",
+      "source": "streaming_svg.zip:HBO_Max_Logo.svg",
+      "sha256": "578ec7c39428ca496ddd9aab257059423e57d359cbd3d71a1f8a0b2fd214f8e8",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "hbo-max-logo",
+      "aliases": [
+        "hbo max logo"
+      ]
+    },
+    {
+      "path": "plataformas/hbo-max-may-2025-horizontal.svg",
+      "source": "streaming_svg.zip:HBO_Max_May_2025_(Horizontal).svg",
+      "sha256": "bb7bd106b8eab3e2d4a99f1fb543409763ca64a0dad57cdd7a60cb77e3b3cd2f",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "hbo-max-may-2025-horizontal",
+      "aliases": [
+        "hbo max may 2025 horizontal"
+      ]
+    },
+    {
+      "path": "plataformas/hbo-max-with-background.svg",
+      "source": "streaming_svg.zip:HBO_Max_with_background.svg",
+      "sha256": "1a8ec694e9f7e01dd1c660d0411bf473b0e223b90d35a798dabcff411a537b3a",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "hbo-max-with-background",
+      "aliases": [
+        "hbo max with background"
+      ]
+    },
+    {
+      "path": "plataformas/hulu-on-disney+-logo.svg",
+      "source": "streaming_svg.zip:Hulu_on_Disney+_logo.svg",
+      "sha256": "7c2f050144ea3f473b5f5cbaf46cbba44c41f5924dddc01719bc288ee365417e",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "hulu-on-disney+-logo",
+      "aliases": [
+        "hulu on disney+ logo"
+      ]
+    },
+    {
+      "path": "plataformas/max-2025-logo.svg",
+      "source": "streaming_svg.zip:Max_2025_logo.svg",
+      "sha256": "3b51ef0c783f8017275bfcec53b9672fb68d4bc4bedd327fb0f582fc78174b66",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "max-2025-logo",
+      "aliases": [
+        "max 2025 logo"
+      ]
+    },
+    {
+      "path": "plataformas/max-logo.svg",
+      "source": "streaming_svg.zip:Max_logo.svg",
+      "sha256": "930e98e7a6fa3e5b36c201398619db23aa217e49d67f460ae96f0ef897d00f3b",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "max-logo",
+      "aliases": [
+        "max logo"
+      ]
+    },
+    {
+      "path": "grupos-audiovisuales/us/nbc-logo-2022.svg",
+      "source": "streaming_svg.zip:NBC_logo_2022.svg",
+      "sha256": "48435fdebbb1613cdd10017f9f80892b50d26f3cada9e41848fd7f6e82c925ff",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "nbc-logo-2022",
+      "aliases": [
+        "nbc logo 2022"
+      ]
+    },
+    {
+      "path": "plataformas/netflix-first-logo.svg",
+      "source": "streaming_svg.zip:Netflix_first_logo.svg",
+      "sha256": "acf82e0fa23e164dadefd5c9825c2d4fb1ce7498ba2b0f779adedc2600b7ce73",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "netflix-first-logo",
+      "aliases": [
+        "netflix first logo"
+      ]
+    },
+    {
+      "path": "plataformas/netflix-logo.svg",
+      "source": "streaming_svg.zip:Netflix_logo.svg",
+      "sha256": "d293cafce612cf3d4e84c5ac1f5ebeb166e76731846c96cecf2cb8343e5b324c",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "netflix-logo",
+      "aliases": [
+        "netflix logo"
+      ]
+    },
+    {
+      "path": "plataformas/nuevo-logo-de-rtve-play-en-2023-+-2024.svg",
+      "source": "streaming_svg.zip:Nuevo_Logo_de_RTVE_Play_en_2023_+_2024.svg",
+      "sha256": "c5ee574f8e82363814f9ff6c6b07c6c1b5fc2ff6b96260812d7051df166abae4",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "nuevo-logo-de-rtve-play-en-2023-+-2024",
+      "aliases": [
+        "nuevo logo de rtve play en 2023 + 2024"
+      ]
+    },
+    {
+      "path": "plataformas/nuevo-logo-de-tdp-play-en-2026.svg",
+      "source": "streaming_svg.zip:Nuevo_Logo_de_Tdp_Play_en_2026.svg",
+      "sha256": "5657b98883ed53124ddf87a008863245dc14b7e011da4291ff83a615b6c2663c",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "nuevo-logo-de-tdp-play-en-2026",
+      "aliases": [
+        "nuevo logo de tdp play en 2026"
+      ]
+    },
+    {
+      "path": "plataformas/paramount+-logo.svg",
+      "source": "streaming_svg.zip:Paramount+_logo.svg",
+      "sha256": "cb081e7f3bcfcad3dcaf445eccd3c73a52c8b227c654e700ccc691099d43980a",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "paramount+-logo",
+      "aliases": [
+        "paramount+ logo"
+      ]
+    },
+    {
+      "path": "productoras/paramount-pictures-corporation-logo.svg",
+      "source": "streaming_svg.zip:Paramount_Pictures_Corporation_logo.svg",
+      "sha256": "bb7cb387398eb78dab518c62ae8c4da43630a483fb1246be1f8914f651c26736",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "paramount-pictures-corporation-logo",
+      "aliases": [
+        "paramount pictures corporation logo"
+      ]
+    },
+    {
+      "path": "plataformas/pluto-tv-logo.svg",
+      "source": "streaming_svg.zip:Pluto_TV_logo.svg",
+      "sha256": "8dad91af3d0394e84716242e39b31b6ce05f60faba9067d3eb4907321eb8de10",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "pluto-tv-logo",
+      "aliases": [
+        "pluto tv logo"
+      ]
+    },
+    {
+      "path": "plataformas/pluto-tv-logo-2020.svg",
+      "source": "streaming_svg.zip:Pluto_TV_logo_2020.svg",
+      "sha256": "947ec3ecd4037342d2472855d01263d6d6aa2c8f3eb92733aac6c8f9c41a7f96",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "pluto-tv-logo-2020",
+      "aliases": [
+        "pluto tv logo 2020"
+      ]
+    },
+    {
+      "path": "plataformas/pluto-tv-logo-2024.svg",
+      "source": "streaming_svg.zip:Pluto_TV_logo_2024.svg",
+      "sha256": "90ecc7452806c03e395b7d4266cba1d60c2d614b7b73cd6cfefaafcfc3750eba",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "pluto-tv-logo-2024",
+      "aliases": [
+        "pluto tv logo 2024"
+      ]
+    },
+    {
+      "path": "plataformas/pluto-tv-logo-2024-black.svg",
+      "source": "streaming_svg.zip:Pluto_TV_logo_2024_black.svg",
+      "sha256": "83466b718e9e5894901c7cdfec38bb7f795135bc54f9b89cdee4c94ee03b99b1",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "pluto-tv-logo-2024-black",
+      "aliases": [
+        "pluto tv logo 2024 black"
+      ]
+    },
+    {
+      "path": "plataformas/prime-video-logo-2024.svg",
+      "source": "streaming_svg.zip:Prime_Video_logo_(2024).svg",
+      "sha256": "eaf50f81d01788ae66eed2440f5887e2b5a7b62484c5cc550e760030b120cf96",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "prime-video-logo-2024",
+      "aliases": [
+        "prime video logo 2024"
+      ]
+    },
+    {
+      "path": "plataformas/rtve-play-logo.svg",
+      "source": "streaming_svg.zip:RTVE_Play_logo.svg",
+      "sha256": "2f13a4b183b45b9372d4036e47bdf04292a7b04f1ac8ee2963521044cab34fe3",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "rtve-play-logo",
+      "aliases": [
+        "rtve play logo"
+      ]
+    },
+    {
+      "path": "plataformas/rakuten-tv-logo.svg",
+      "source": "streaming_svg.zip:Rakuten_TV_logo.svg",
+      "sha256": "43b83db4948b04a3072ce264265452e59a65a4ccc4e32c710c73044ebf49ae86",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "rakuten-tv-logo",
+      "aliases": [
+        "rakuten tv logo"
+      ]
+    },
+    {
+      "path": "plataformas/skyshowtime-logo.svg",
+      "source": "streaming_svg.zip:SkyShowtime_Logo.svg",
+      "sha256": "da31ab32038e050cb759335057243054034556117552fa88d4e14457503daa92",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "skyshowtime-logo",
+      "aliases": [
+        "skyshowtime logo"
+      ]
+    },
+    {
+      "path": "canales/es/general/tve-cat-color.svg",
+      "source": "streaming_svg.zip:Tve-cat-color.svg",
+      "sha256": "9f51809524f1114c888cc0d1d8653989a57efecde33d312686baf7c04d309883",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "tve-cat-color",
+      "aliases": [
+        "tve cat color"
+      ]
+    },
+    {
+      "path": "productoras/walt-disney-wordmark.svg",
+      "source": "streaming_svg.zip:Walt_Disney_wordmark.svg",
+      "sha256": "3c9c188e0231e7292b95944a765f1155df79ab7147fa18dca51045aa4519d072",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "walt-disney-wordmark",
+      "aliases": [
+        "walt disney wordmark"
+      ]
+    },
+    {
+      "path": "tecnicos/minimalista/resolucion/1080i.svg",
+      "source": "especificaciones_tecnicas_svg.zip:01_resolucion_video/1080i.svg",
+      "sha256": "9adccb0382c89ac9468419aa38bc24c4eb7a9852e6ca1bf54826189819c874f0",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "1080i",
+      "aliases": [
+        "1080i"
+      ]
+    },
+    {
+      "path": "tecnicos/minimalista/resolucion/1080p.svg",
+      "source": "especificaciones_tecnicas_svg.zip:01_resolucion_video/1080p.svg",
+      "sha256": "ad15d026b951b02df45f975cd95a63353bea64edd904341207db577a40fe54a5",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "1080p",
+      "aliases": [
+        "1080p"
+      ]
+    },
+    {
+      "path": "tecnicos/minimalista/resolucion/2k.svg",
+      "source": "especificaciones_tecnicas_svg.zip:01_resolucion_video/2k.svg",
+      "sha256": "0ea9a8675fb74878e25ee885fad93aecfeb05bcf6a9271fa13026cca90b0d082",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "2k",
+      "aliases": [
+        "2k"
+      ]
+    },
+    {
+      "path": "tecnicos/minimalista/resolucion/4k.svg",
+      "source": "especificaciones_tecnicas_svg.zip:01_resolucion_video/4k.svg",
+      "sha256": "09f07c91f5765a0b8082ed83b5e8d186d513d32137680470b96953be31465a32",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "4k",
+      "aliases": [
+        "4k"
+      ]
+    },
+    {
+      "path": "tecnicos/minimalista/resolucion/720p.svg",
+      "source": "especificaciones_tecnicas_svg.zip:01_resolucion_video/720p.svg",
+      "sha256": "26206585875996057b17310b694492b85a77d13e1122d8e4fc96d0660313e253",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "720p",
+      "aliases": [
+        "720p"
+      ]
+    },
+    {
+      "path": "tecnicos/minimalista/resolucion/8k.svg",
+      "source": "especificaciones_tecnicas_svg.zip:01_resolucion_video/8k.svg",
+      "sha256": "7380c2231cd9bf271ff424baf79845993abf26857c8af58ff826159cfbba24a0",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "8k",
+      "aliases": [
+        "8k"
+      ]
+    },
+    {
+      "path": "tecnicos/minimalista/resolucion/full-hd.svg",
+      "source": "especificaciones_tecnicas_svg.zip:01_resolucion_video/full-hd.svg",
+      "sha256": "734625dd217050cd3695a99c9e448aaf3ce09d346a9b155e39ca4cf66516e5cb",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "full-hd",
+      "aliases": [
+        "full hd"
+      ]
+    },
+    {
+      "path": "tecnicos/minimalista/resolucion/hd.svg",
+      "source": "especificaciones_tecnicas_svg.zip:01_resolucion_video/hd.svg",
+      "sha256": "f88d59f2e036aaa082caf73e48f53bba682e716f2f4f8f3995b98abecba12b60",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "hd",
+      "aliases": [
+        "hd"
+      ]
+    },
+    {
+      "path": "tecnicos/minimalista/resolucion/sd.svg",
+      "source": "especificaciones_tecnicas_svg.zip:01_resolucion_video/sd.svg",
+      "sha256": "6d39c4716889de50a15fc6ce2db2054165ad6ba7577fdd476f38b8dfceac2803",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "sd",
+      "aliases": [
+        "sd"
+      ]
+    },
+    {
+      "path": "tecnicos/minimalista/resolucion/uhd.svg",
+      "source": "especificaciones_tecnicas_svg.zip:01_resolucion_video/uhd.svg",
+      "sha256": "1f458610638a3de3509e53ca9225424795c2eb8d1c02a36871451f4961c4edce",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "uhd",
+      "aliases": [
+        "uhd"
+      ]
+    },
+    {
+      "path": "tecnicos/minimalista/hdr/3d.svg",
+      "source": "especificaciones_tecnicas_svg.zip:02_rango_dinamico_imagen/3d.svg",
+      "sha256": "a8bd4913e6ba637bacd8d7e7aa27ccb7f5a394d58690a163ee7400895b38c16e",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "3d",
+      "aliases": [
+        "3d"
+      ]
+    },
+    {
+      "path": "tecnicos/minimalista/hdr/dolby-vision.svg",
+      "source": "especificaciones_tecnicas_svg.zip:02_rango_dinamico_imagen/dolby-vision.svg",
+      "sha256": "783b768262666bebeccdf801c34a9d1655f79cc43293c5ae11414457adb67bc0",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "dolby-vision",
+      "aliases": [
+        "dolby vision"
+      ]
+    },
+    {
+      "path": "tecnicos/minimalista/hdr/hdr.svg",
+      "source": "especificaciones_tecnicas_svg.zip:02_rango_dinamico_imagen/hdr.svg",
+      "sha256": "e7acdfe24b1611bc4b1d3a8041aa1cf1decd5e3ca6bfe389e99f1b02452ec1f9",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "hdr",
+      "aliases": [
+        "hdr"
+      ]
+    },
+    {
+      "path": "tecnicos/minimalista/hdr/hdr10-plus.svg",
+      "source": "especificaciones_tecnicas_svg.zip:02_rango_dinamico_imagen/hdr10-plus.svg",
+      "sha256": "a92cf39f66e3cb35d3ab18663962682973437467f0f7e7f074d6f9c488a46710",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "hdr10-plus",
+      "aliases": [
+        "hdr10 plus"
+      ]
+    },
+    {
+      "path": "tecnicos/minimalista/hdr/hdr10.svg",
+      "source": "especificaciones_tecnicas_svg.zip:02_rango_dinamico_imagen/hdr10.svg",
+      "sha256": "1efe11165722f130b1c0aba740bbabd218683b897e550836580e821dd9f872e5",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "hdr10",
+      "aliases": [
+        "hdr10"
+      ]
+    },
+    {
+      "path": "tecnicos/minimalista/hdr/hlg.svg",
+      "source": "especificaciones_tecnicas_svg.zip:02_rango_dinamico_imagen/hlg.svg",
+      "sha256": "526a8bf3eb2b35c3822db4ca263060d7bbeef9ee846c213e36d131fb866ee068",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "hlg",
+      "aliases": [
+        "hlg"
+      ]
+    },
+    {
+      "path": "tecnicos/minimalista/hdr/imax-enhanced.svg",
+      "source": "especificaciones_tecnicas_svg.zip:02_rango_dinamico_imagen/imax-enhanced.svg",
+      "sha256": "a217b7146ef4b9bb1af158784ca0b456deccac9f2f54a4d33a1402b9de831e6b",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "imax-enhanced",
+      "aliases": [
+        "imax enhanced"
+      ]
+    },
+    {
+      "path": "tecnicos/minimalista/hdr/sdr.svg",
+      "source": "especificaciones_tecnicas_svg.zip:02_rango_dinamico_imagen/sdr.svg",
+      "sha256": "f211801dc228d9ed920f88081c6fb644e7986f4a37ca14513d8f092271415fbe",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "sdr",
+      "aliases": [
+        "sdr"
+      ]
+    },
+    {
+      "path": "tecnicos/minimalista/audio/aac.svg",
+      "source": "especificaciones_tecnicas_svg.zip:03_formatos_audio/aac.svg",
+      "sha256": "a59648b1f93536dff1a264ad509cd1d433ed4ab0bfc296424af8b11d161139c5",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "aac",
+      "aliases": [
+        "aac"
+      ]
+    },
+    {
+      "path": "tecnicos/minimalista/audio/ac-4.svg",
+      "source": "especificaciones_tecnicas_svg.zip:03_formatos_audio/ac-4.svg",
+      "sha256": "2222528116a6084f5b3d674ce639615cd754cc5312751150ca1d1765ab9df8f2",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "ac-4",
+      "aliases": [
+        "ac 4"
+      ]
+    },
+    {
+      "path": "tecnicos/minimalista/audio/dolby-atmos.svg",
+      "source": "especificaciones_tecnicas_svg.zip:03_formatos_audio/dolby-atmos.svg",
+      "sha256": "1adce101755d5de30ac5589f8237b20d4c2029fe9040d019ca07ee78745662fa",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "dolby-atmos",
+      "aliases": [
+        "dolby atmos"
+      ]
+    },
+    {
+      "path": "tecnicos/minimalista/audio/dolby-audio.svg",
+      "source": "especificaciones_tecnicas_svg.zip:03_formatos_audio/dolby-audio.svg",
+      "sha256": "383d32ca400dad154c71283ee4423f51f34b3a7530ed441f812aab3081f2ef79",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "dolby-audio",
+      "aliases": [
+        "dolby audio"
+      ]
+    },
+    {
+      "path": "tecnicos/minimalista/audio/dolby-digital-plus.svg",
+      "source": "especificaciones_tecnicas_svg.zip:03_formatos_audio/dolby-digital-plus.svg",
+      "sha256": "1022aec12191acd4bce1b59398ba52db888e65caa9d2d0edb88995ff86993ae4",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "dolby-digital-plus",
+      "aliases": [
+        "dolby digital plus"
+      ]
+    },
+    {
+      "path": "tecnicos/minimalista/audio/dolby-digital.svg",
+      "source": "especificaciones_tecnicas_svg.zip:03_formatos_audio/dolby-digital.svg",
+      "sha256": "d1f9af3634c6e6b751db01ee30e52be61100d38e1c08ea9cc08a46e364fe79fe",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "dolby-digital",
+      "aliases": [
+        "dolby digital"
+      ]
+    },
+    {
+      "path": "tecnicos/minimalista/audio/dolby-truehd.svg",
+      "source": "especificaciones_tecnicas_svg.zip:03_formatos_audio/dolby-truehd.svg",
+      "sha256": "06875f87b27b7ed5c5af26bb219d55d39c34b8acd647ba4eee207cdb3447a702",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "dolby-truehd",
+      "aliases": [
+        "dolby truehd"
+      ]
+    },
+    {
+      "path": "tecnicos/minimalista/audio/dts-hd-ma.svg",
+      "source": "especificaciones_tecnicas_svg.zip:03_formatos_audio/dts-hd-ma.svg",
+      "sha256": "98447d4e26bee9f8555585b39bd6d0e34e6eaab29435b35fea0e9fd3fc28b9e0",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "dts-hd-ma",
+      "aliases": [
+        "dts hd ma"
+      ]
+    },
+    {
+      "path": "tecnicos/minimalista/audio/dts-x.svg",
+      "source": "especificaciones_tecnicas_svg.zip:03_formatos_audio/dts-x.svg",
+      "sha256": "26036c3a1ba20ab73f1d8b5f7a88fe4994632b3412c4fca2921b315d2ba08b80",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "dts-x",
+      "aliases": [
+        "dts x"
+      ]
+    },
+    {
+      "path": "tecnicos/minimalista/audio/dts.svg",
+      "source": "especificaciones_tecnicas_svg.zip:03_formatos_audio/dts.svg",
+      "sha256": "03d5a29a680de390b9ed3dfc19f190a3bdf7190d6e06c856e770560c0ba6628f",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "dts",
+      "aliases": [
+        "dts"
+      ]
+    },
+    {
+      "path": "tecnicos/minimalista/audio/flac.svg",
+      "source": "especificaciones_tecnicas_svg.zip:03_formatos_audio/flac.svg",
+      "sha256": "243aacba89c08f7b8d418aa673703b006175fdf1b20c49761db9596f6f4616d2",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "flac",
+      "aliases": [
+        "flac"
+      ]
+    },
+    {
+      "path": "tecnicos/minimalista/audio/he-aac.svg",
+      "source": "especificaciones_tecnicas_svg.zip:03_formatos_audio/he-aac.svg",
+      "sha256": "b98288cd8764e35260b4185945d8c2cef94a2fe759e1ed34a35df17345279008",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "he-aac",
+      "aliases": [
+        "he aac"
+      ]
+    },
+    {
+      "path": "tecnicos/minimalista/audio/mpeg-h.svg",
+      "source": "especificaciones_tecnicas_svg.zip:03_formatos_audio/mpeg-h.svg",
+      "sha256": "d40196e2b68fe04e44644656c0669997e1379d960f2b473fc8b59bfa09ae5205",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "mpeg-h",
+      "aliases": [
+        "mpeg h"
+      ]
+    },
+    {
+      "path": "tecnicos/minimalista/audio/pcm.svg",
+      "source": "especificaciones_tecnicas_svg.zip:03_formatos_audio/pcm.svg",
+      "sha256": "9e0c22c6bc1140d3a48c618ed49327103f5eca4cd1fed845fe6066c563bbb19a",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "pcm",
+      "aliases": [
+        "pcm"
+      ]
+    },
+    {
+      "path": "tecnicos/minimalista/canales-sonido/2-1.svg",
+      "source": "especificaciones_tecnicas_svg.zip:04_canales_sonido/2-1.svg",
+      "sha256": "8af3476fb022a4ca7a386005e99f4f5500052374cac74826d34b7cbeacd8f52e",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "2-1",
+      "aliases": [
+        "2 1"
+      ]
+    },
+    {
+      "path": "tecnicos/minimalista/canales-sonido/5-1-2.svg",
+      "source": "especificaciones_tecnicas_svg.zip:04_canales_sonido/5-1-2.svg",
+      "sha256": "c139113b389419959185847bda1fb154f3b18dd5539eb1bf56636b6fd86f0488",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "5-1-2",
+      "aliases": [
+        "5 1 2"
+      ]
+    },
+    {
+      "path": "tecnicos/minimalista/canales-sonido/5-1.svg",
+      "source": "especificaciones_tecnicas_svg.zip:04_canales_sonido/5-1.svg",
+      "sha256": "de5fadd18d33d7f761b760bbc68052f661fd9b47efb0886bb226a76336729e3f",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "5-1",
+      "aliases": [
+        "5 1"
+      ]
+    },
+    {
+      "path": "tecnicos/minimalista/canales-sonido/7-1-4.svg",
+      "source": "especificaciones_tecnicas_svg.zip:04_canales_sonido/7-1-4.svg",
+      "sha256": "6a8273631f4feef83faadd9703d6ba6a270520a494ba953e33842e5be8d904ca",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "7-1-4",
+      "aliases": [
+        "7 1 4"
+      ]
+    },
+    {
+      "path": "tecnicos/minimalista/canales-sonido/7-1.svg",
+      "source": "especificaciones_tecnicas_svg.zip:04_canales_sonido/7-1.svg",
+      "sha256": "f6f2869154d58f725b71ddaa4723e961e2aa725d21d5fb91642cc96b8443173d",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "7-1",
+      "aliases": [
+        "7 1"
+      ]
+    },
+    {
+      "path": "tecnicos/minimalista/canales-sonido/mono.svg",
+      "source": "especificaciones_tecnicas_svg.zip:04_canales_sonido/mono.svg",
+      "sha256": "f22bf5cf64a25cedd9fcf851321a67bc20fc270772d2263f641d58da1e641392",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "mono",
+      "aliases": [
+        "mono"
+      ]
+    },
+    {
+      "path": "tecnicos/minimalista/canales-sonido/stereo.svg",
+      "source": "especificaciones_tecnicas_svg.zip:04_canales_sonido/stereo.svg",
+      "sha256": "b4e77c4528ff1de74b2df07be3a2ce72983eb0a6b811774cf4192c3e67399121",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "stereo",
+      "aliases": [
+        "stereo"
+      ]
+    },
+    {
+      "path": "tecnicos/minimalista/codecs/av1.svg",
+      "source": "especificaciones_tecnicas_svg.zip:05_codecs_video/av1.svg",
+      "sha256": "8d3783e6e26a89765697448b8378dd574ac3e838bceaf6235fbcd0ff5b6be29e",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "av1",
+      "aliases": [
+        "av1"
+      ]
+    },
+    {
+      "path": "tecnicos/minimalista/codecs/avc.svg",
+      "source": "especificaciones_tecnicas_svg.zip:05_codecs_video/avc.svg",
+      "sha256": "0e6dc1cc5ed02830956470cec50b5231fac9fd337ab87f233e306cc0da1e99b5",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "avc",
+      "aliases": [
+        "avc"
+      ]
+    },
+    {
+      "path": "tecnicos/minimalista/codecs/h-264.svg",
+      "source": "especificaciones_tecnicas_svg.zip:05_codecs_video/h-264.svg",
+      "sha256": "734fb84d2db2e1cee3ff16c41f439ff12a0ff1923af032791e4ae0975080e2a4",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "h-264",
+      "aliases": [
+        "h 264"
+      ]
+    },
+    {
+      "path": "tecnicos/minimalista/codecs/h-265.svg",
+      "source": "especificaciones_tecnicas_svg.zip:05_codecs_video/h-265.svg",
+      "sha256": "4b5f037c02dcb9d6645fd2bd7c5519bc2998128e812125544215af8f0abb34c1",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "h-265",
+      "aliases": [
+        "h 265"
+      ]
+    },
+    {
+      "path": "tecnicos/minimalista/codecs/h-266.svg",
+      "source": "especificaciones_tecnicas_svg.zip:05_codecs_video/h-266.svg",
+      "sha256": "3fa7b5715a6cd7a080436e9173dbcc3378a7abade55e71aa11066310f9e95bc8",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "h-266",
+      "aliases": [
+        "h 266"
+      ]
+    },
+    {
+      "path": "tecnicos/minimalista/codecs/hevc.svg",
+      "source": "especificaciones_tecnicas_svg.zip:05_codecs_video/hevc.svg",
+      "sha256": "c331242b63b230bf520f72f8632da7f443b73529ed6c52c77ef9c9f4c4b909e6",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "hevc",
+      "aliases": [
+        "hevc"
+      ]
+    },
+    {
+      "path": "tecnicos/minimalista/codecs/mpeg-2.svg",
+      "source": "especificaciones_tecnicas_svg.zip:05_codecs_video/mpeg-2.svg",
+      "sha256": "f7a221a26e3b57b2e953687fe76e49f6252dcbe4273791722bf72c5887ef5117",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "mpeg-2",
+      "aliases": [
+        "mpeg 2"
+      ]
+    },
+    {
+      "path": "tecnicos/minimalista/codecs/vp9.svg",
+      "source": "especificaciones_tecnicas_svg.zip:05_codecs_video/vp9.svg",
+      "sha256": "d5d1a00eae1dd6dfd6f52f141bff2662ca10e7a7e495d1e8f7e2b979d8c95624",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "vp9",
+      "aliases": [
+        "vp9"
+      ]
+    },
+    {
+      "path": "tecnicos/minimalista/codecs/vvc.svg",
+      "source": "especificaciones_tecnicas_svg.zip:05_codecs_video/vvc.svg",
+      "sha256": "ad682bbcd23b8cd4d9054b375e4dcd283ebafcf975e1ff3fc46517633ea59a0c",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "vvc",
+      "aliases": [
+        "vvc"
+      ]
+    },
+    {
+      "path": "tecnicos/originales/av1-logo.svg",
+      "source": "oficiales_tecnicos_svg.zip:AV1-logo.svg",
+      "sha256": "e94487ae70bbcfc33d7e3adc150f78b0b9fc254223cfd2854a9944826c734eed",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "av1-logo",
+      "aliases": [
+        "av1 logo"
+      ]
+    },
+    {
+      "path": "tecnicos/originales/av1-logo-2018.svg",
+      "source": "oficiales_tecnicos_svg.zip:AV1_logo_2018.svg",
+      "sha256": "212fb6cb6edf0ef225a25ef9428314ff491431696b6d5d26639c6f5814a060e0",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "av1-logo-2018",
+      "aliases": [
+        "av1 logo 2018"
+      ]
+    },
+    {
+      "path": "tecnicos/originales/dts-hd-ma.svg",
+      "source": "oficiales_tecnicos_svg.zip:DTS-HD-MA.svg",
+      "sha256": "07965a85011102d5135d4f2a193508c49e5b36465c4bfa5000dd7d94dc8c8f08",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "dts-hd-ma",
+      "aliases": [
+        "dts hd ma"
+      ]
+    },
+    {
+      "path": "tecnicos/originales/dolby-digital-logo-2009.svg",
+      "source": "oficiales_tecnicos_svg.zip:Dolby-Digital-Logo_2009.svg",
+      "sha256": "d4b63c4f20ddea9f4fac6e9d75d28b0f45f0c9a9f6d875e5b4b65dc8bde3eb41",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "dolby-digital-logo-2009",
+      "aliases": [
+        "dolby digital logo 2009"
+      ]
+    },
+    {
+      "path": "tecnicos/originales/dolby-digital-plus-logo.svg",
+      "source": "oficiales_tecnicos_svg.zip:Dolby-Digital-Plus-Logo.svg",
+      "sha256": "3e9ff00b37c7bbc1ac7d1697d5365718995bc3ac33b075352a1b551b5c9aa136",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "dolby-digital-plus-logo",
+      "aliases": [
+        "dolby digital plus logo"
+      ]
+    },
+    {
+      "path": "tecnicos/originales/dolby-digital-plus.svg",
+      "source": "oficiales_tecnicos_svg.zip:Dolby-Digital-Plus.svg",
+      "sha256": "a2f3b84070cdedd60cc4721c265fc1a423a670b72920b0faa2489ee827b431c8",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "dolby-digital-plus",
+      "aliases": [
+        "dolby digital plus"
+      ]
+    },
+    {
+      "path": "tecnicos/originales/dolbyaudio.svg",
+      "source": "oficiales_tecnicos_svg.zip:DolbyAudio.svg",
+      "sha256": "33ca7232224c4ff4d7d35e5220140cdabd369ccc5aa3bedb250833b57b3a7da6",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "dolbyaudio",
+      "aliases": [
+        "dolbyaudio"
+      ]
+    },
+    {
+      "path": "tecnicos/originales/dolby-atmos-logo.svg",
+      "source": "oficiales_tecnicos_svg.zip:Dolby_Atmos_(logo).svg",
+      "sha256": "6dd4b66b72e6cbea70660d914daa5b49542b0dd38792185d986247ee98632d93",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "dolby-atmos-logo",
+      "aliases": [
+        "dolby atmos logo"
+      ]
+    },
+    {
+      "path": "tecnicos/originales/dolby-digital-old-logo.svg",
+      "source": "oficiales_tecnicos_svg.zip:Dolby_Digital_old_logo.svg",
+      "sha256": "8700db8a293343a13ef4a8ef13b4491b6d334ed691288b708f787887d364be75",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "dolby-digital-old-logo",
+      "aliases": [
+        "dolby digital old logo"
+      ]
+    },
+    {
+      "path": "tecnicos/originales/dolby-truehd.svg",
+      "source": "oficiales_tecnicos_svg.zip:Dolby_TrueHD.svg",
+      "sha256": "41a13b3b99138d13d83262aaa3acdfa8f1e736024327e1601eabc937fdb4ca2a",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "dolby-truehd",
+      "aliases": [
+        "dolby truehd"
+      ]
+    },
+    {
+      "path": "tecnicos/originales/dolby-vision-logo.svg",
+      "source": "oficiales_tecnicos_svg.zip:Dolby_Vision_(logo).svg",
+      "sha256": "2ec59f358894fb5f58d11610817ce2acfac8137e053f25904f5146fb69fea6e7",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "dolby-vision-logo",
+      "aliases": [
+        "dolby vision logo"
+      ]
+    },
+    {
+      "path": "tecnicos/originales/dolby-vision-2021-logo.svg",
+      "source": "oficiales_tecnicos_svg.zip:Dolby_Vision_2021_logo.svg",
+      "sha256": "7cce88489ff3d8d27642cd0e7eed61d0cfb4eff1c866bc3250bbb88e143395eb",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "dolby-vision-2021-logo",
+      "aliases": [
+        "dolby vision 2021 logo"
+      ]
+    },
+    {
+      "path": "tecnicos/originales/dolby-logo-2019.svg",
+      "source": "oficiales_tecnicos_svg.zip:Dolby_logo_2019.svg",
+      "sha256": "1913700855efb3d5b572d7b2fccb9c690a454e03f68a12320fd46b88ce14e053",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "dolby-logo-2019",
+      "aliases": [
+        "dolby logo 2019"
+      ]
+    },
+    {
+      "path": "tecnicos/originales/flac-logo-inverted.svg",
+      "source": "oficiales_tecnicos_svg.zip:FLAC_logo_inverted.svg",
+      "sha256": "4a863fdf63cb3f64d649eb1016e187f93eb59280d0e72a04be7d1fbdbc09565d",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "flac-logo-inverted",
+      "aliases": [
+        "flac logo inverted"
+      ]
+    },
+    {
+      "path": "tecnicos/originales/flac-logo-transparent.svg",
+      "source": "oficiales_tecnicos_svg.zip:FLAC_logo_transparent.svg",
+      "sha256": "e1ae380a7800121da406cb1cda180f94f1bf4ba412a354fe2ecee9b1adf6c53d",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "flac-logo-transparent",
+      "aliases": [
+        "flac logo transparent"
+      ]
+    },
+    {
+      "path": "tecnicos/originales/flac-logo-vector.svg",
+      "source": "oficiales_tecnicos_svg.zip:FLAC_logo_vector.svg",
+      "sha256": "00f3e9a6f2a59c26cd7cbd062ebf5fc9f8556f3f992ce7cca97f57685fa24433",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "flac-logo-vector",
+      "aliases": [
+        "flac logo vector"
+      ]
+    },
+    {
+      "path": "tecnicos/originales/h.264-mpeg-4-avc-logo.svg",
+      "source": "oficiales_tecnicos_svg.zip:H.264,_MPEG-4_AVC_logo.svg",
+      "sha256": "e917469f4362447a3eaa4ae61e100fa399a9f3113802f39314ed7d6e98b977a2",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "h.264-mpeg-4-avc-logo",
+      "aliases": [
+        "h.264 mpeg 4 avc logo"
+      ]
+    },
+    {
+      "path": "tecnicos/originales/hdr-10-logo-black.svg",
+      "source": "oficiales_tecnicos_svg.zip:HDR_10_logo_(black).svg",
+      "sha256": "85b9fbdc469fccfc28765f4c9edaf1b07181fe6b9eb41741e7cfa2e782acf0cc",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "hdr-10-logo-black",
+      "aliases": [
+        "hdr 10 logo black"
+      ]
+    },
+    {
+      "path": "tecnicos/originales/hdr-10-plus-logo-black.svg",
+      "source": "oficiales_tecnicos_svg.zip:HDR_10_plus_logo_(black).svg",
+      "sha256": "ff953677cf85060dc49aea82015e5f8ca7c50e83f94b502ab401d34370edb446",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "hdr-10-plus-logo-black",
+      "aliases": [
+        "hdr 10 plus logo black"
+      ]
+    },
+    {
+      "path": "tecnicos/originales/logo-dolby-digital-2011.svg",
+      "source": "oficiales_tecnicos_svg.zip:Logo_Dolby-Digital_2011.svg",
+      "sha256": "8e8d73750c5dcfa7c14929c5d59b33c557167937adbbd6799cb3b3d00fc0c815",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "logo-dolby-digital-2011",
+      "aliases": [
+        "logo dolby digital 2011"
+      ]
+    },
+    {
+      "path": "tecnicos/originales/logo-dolby-atmos.svg",
+      "source": "oficiales_tecnicos_svg.zip:Logo_Dolby_Atmos.svg",
+      "sha256": "41573e5e5d9b419aeedd2a9da56f1459408beff8eed5e53bee68c5f73c07ead1",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "logo-dolby-atmos",
+      "aliases": [
+        "logo dolby atmos"
+      ]
+    },
+    {
+      "path": "tecnicos/originales/ultra-hd-blu-ray-logo.svg",
+      "source": "oficiales_tecnicos_svg.zip:Ultra_HD_Blu-ray_(logo).svg",
+      "sha256": "4c98b1c9125196da97cf6e6e1513cbfd375e69b4c2267dd759690827df28d563",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "ultra-hd-blu-ray-logo",
+      "aliases": [
+        "ultra hd blu ray logo"
+      ]
+    },
+    {
+      "path": "tecnicos/originales/blu-ray-disc.svg",
+      "source": "tecnicos_seleccionados.zip:Blu-ray_Disc.svg",
+      "sha256": "575bfcc076b9b137c71b3aa039c1ac1aa2d0fcfb667774496250b82a0dc2d7b1",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "blu-ray-disc",
+      "aliases": [
+        "blu ray disc"
+      ]
+    },
+    {
+      "path": "tecnicos/originales/blu-ray-3d-logo.svg",
+      "source": "tecnicos_seleccionados.zip:Blu_ray_3d_(logo).svg",
+      "sha256": "08cf468461394c526e60ff2406c70409acc1b5051826ec78d5b454ef12ab51a0",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "blu-ray-3d-logo",
+      "aliases": [
+        "blu ray 3d logo"
+      ]
+    },
+    {
+      "path": "tecnicos/originales/dvb-logo.svg",
+      "source": "tecnicos_seleccionados.zip:DVB-Logo.svg",
+      "sha256": "588f8793597ec8a374d98df3567373e8b660e388c169f72eb6552fc9ba42f666",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "dvb-logo",
+      "aliases": [
+        "dvb logo"
+      ]
+    },
+    {
+      "path": "tecnicos/originales/dvb-t2-hd-logo.svg",
+      "source": "tecnicos_seleccionados.zip:DVB-T2_HD_Logo.svg",
+      "sha256": "859b80d56c1f5f047695dd654c6830a7eb0eabc2f023a88f494500696d06f85c",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "dvb-t2-hd-logo",
+      "aliases": [
+        "dvb t2 hd logo"
+      ]
+    },
+    {
+      "path": "tecnicos/originales/dvb-t2-logo.svg",
+      "source": "tecnicos_seleccionados.zip:DVB-T2_logo.svg",
+      "sha256": "b03b6f081a61b0b9ec99b7327bbb1cee9730bd8123b9a59ca1d339c312e33c31",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "dvb-t2-logo",
+      "aliases": [
+        "dvb t2 logo"
+      ]
+    },
+    {
+      "path": "tecnicos/originales/dvb-t-logo.svg",
+      "source": "tecnicos_seleccionados.zip:DVB-T_Logo.svg",
+      "sha256": "907a64096cd7be85bef1c43c2298d504c8cc6d7213d0ee3928b8467f9d3e3a92",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "dvb-t-logo",
+      "aliases": [
+        "dvb t logo"
+      ]
+    },
+    {
+      "path": "tecnicos/originales/hd-tv-logo.svg",
+      "source": "tecnicos_seleccionados.zip:HD-TV_Logo.svg",
+      "sha256": "ef8d87f10fc8fc0324bb50632ea664c7bec64d9a7173baaf871cc59c68df0903",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "hd-tv-logo",
+      "aliases": [
+        "hd tv logo"
+      ]
+    },
+    {
+      "path": "tecnicos/originales/hd-ready-1080p-logo.svg",
+      "source": "tecnicos_seleccionados.zip:HD_ready_1080p_logo.svg",
+      "sha256": "7334ac63c93d177251c4de26e52c3f65ee4a2746135cc42791ef570ebcad1f2f",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "hd-ready-1080p-logo",
+      "aliases": [
+        "hd ready 1080p logo"
+      ]
+    },
+    {
+      "path": "tecnicos/originales/hd-ready-logo.svg",
+      "source": "tecnicos_seleccionados.zip:HD_ready_logo.svg",
+      "sha256": "ce9b99624ff5c8aa0a82b539cab8b0253fd5ecb8fdbf6857ae15f088cec791f3",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "hd-ready-logo",
+      "aliases": [
+        "hd ready logo"
+      ]
+    },
+    {
+      "path": "tecnicos/originales/vp9-logo-for-mediawiki.svg",
+      "source": "tecnicos_seleccionados.zip:Vp9-logo-for-mediawiki.svg",
+      "sha256": "7223948da5393b6151feb9df62a6d1b7df583737136fc4c4ebd1cf60e3154052",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "vp9-logo-for-mediawiki",
+      "aliases": [
+        "vp9 logo for mediawiki"
+      ]
+    },
+    {
+      "path": "tecnicos/originales/xvid-logo.svg",
+      "source": "tecnicos_seleccionados.zip:Xvid_logo.svg",
+      "sha256": "2e8fd3b3d962afd5e51cc49c804b65df8cce2341534a9ee2b642f8a9943166a5",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "xvid-logo",
+      "aliases": [
+        "xvid logo"
+      ]
+    },
+    {
+      "path": "tecnicos/originales/aac-original-logo.svg",
+      "source": "tecnicos_especificos_seleccionados.zip:tecnicos/AAC_original_logo.svg",
+      "sha256": "e4c4ac2d112cd9490137d2f0ac11bbde071e320d21239a212ad2b99223cc11da",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "aac-original-logo",
+      "aliases": [
+        "aac original logo"
+      ]
+    },
+    {
+      "path": "tecnicos/originales/dts-2020.svg",
+      "source": "tecnicos_especificos_seleccionados.zip:tecnicos/DTS_(2020).svg",
+      "sha256": "a1e959e6d9cd4b0313fdd445031e1a139aea91f52d7b2b09cbcc14c9036dc6d0",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "dts-2020",
+      "aliases": [
+        "dts 2020"
+      ]
+    },
+    {
+      "path": "tecnicos/originales/dts-logo.svg",
+      "source": "tecnicos_especificos_seleccionados.zip:tecnicos/DTS_logo.svg",
+      "sha256": "a8667a45142954a85dd46077ffded8c09ecdef3892d9fe20ce7a157f0a7f9ca1",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "dts-logo",
+      "aliases": [
+        "dts logo"
+      ]
+    },
+    {
+      "path": "tecnicos/originales/dts-logo-invert.svg",
+      "source": "tecnicos_especificos_seleccionados.zip:tecnicos/DTS_logo_Invert.svg",
+      "sha256": "9d473fcd77ed24f17d1c42b7f8f958a90236c6de4d5e2cac9ab4e3aae89531fc",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "dts-logo-invert",
+      "aliases": [
+        "dts logo invert"
+      ]
+    },
+    {
+      "path": "tecnicos/originales/imax.svg",
+      "source": "tecnicos_especificos_seleccionados.zip:tecnicos/IMAX.svg",
+      "sha256": "c12a4a1e6230e6f21fc423c38da1565bbc1fec95a5f634a0f51e2481da26e5f2",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "imax",
+      "aliases": [
+        "imax"
+      ]
+    },
+    {
+      "path": "tecnicos/originales/imax-blue-logo.svg",
+      "source": "tecnicos_especificos_seleccionados.zip:tecnicos/IMAX_blue_logo.svg",
+      "sha256": "2b276f66362bece821ad2f46280a3b3d273613029846b7608f31ae0b3a2907f0",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "imax-blue-logo",
+      "aliases": [
+        "imax blue logo"
+      ]
+    },
+    {
+      "path": "tecnicos/originales/xhe-aac-logo-fraunhofer.svg",
+      "source": "tecnicos_especificos_seleccionados.zip:tecnicos/XHE-AAC_Logo_Fraunhofer.svg",
+      "sha256": "e311a3af6f5785b42304df5ae51f5bc15c24884cc793acc570104e368fd9ff90",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "xhe-aac-logo-fraunhofer",
+      "aliases": [
+        "xhe aac logo fraunhofer"
+      ]
+    },
+    {
+      "path": "canales/otros/arte-uhd-logo.svg",
+      "source": "tecnicos_especificos_seleccionados.zip:canales/Arte_UHD-Logo.svg",
+      "sha256": "a66b4c07cce809721ecdd557dd5d1cedccfca1addb2bc1d6883e34ab66ceedc5",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "arte-uhd-logo",
+      "aliases": [
+        "arte uhd logo"
+      ]
+    },
+    {
+      "path": "canales/otros/rtl-uhd-logo-2021.svg",
+      "source": "tecnicos_especificos_seleccionados.zip:canales/RTL_UHD_Logo_2021.svg",
+      "sha256": "eebb760988c504e662f7952ade7fe93624b0b2e108cbdb1c7eb56b88206057c8",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "rtl-uhd-logo-2021",
+      "aliases": [
+        "rtl uhd logo 2021"
+      ]
+    },
+    {
+      "path": "tecnicos/originales/dts-x-blanco.svg",
+      "source": "logos_tecnicos_vectorizados.zip:dts-x-blanco.svg",
+      "sha256": "ee8ede83d7c967f4863674143dad357539eca9134850a87cfd719c4a9a1fff56",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "dts-x-blanco",
+      "aliases": [
+        "dts x blanco"
+      ]
+    },
+    {
+      "path": "tecnicos/originales/dts-x-negro.svg",
+      "source": "logos_tecnicos_vectorizados.zip:dts-x-negro.svg",
+      "sha256": "30b16966a8a3fa181b53c8f3b165d78693ca86a423eba3b96af776b4c2263b44",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "dts-x-negro",
+      "aliases": [
+        "dts x negro"
+      ]
+    },
+    {
+      "path": "tecnicos/originales/imax-enhanced-blanco.svg",
+      "source": "logos_tecnicos_vectorizados.zip:imax-enhanced-blanco.svg",
+      "sha256": "b0b04e44c0fd75c7fd70f99536585896bf2d9800a67dc5e467ebca5b0f74e669",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "imax-enhanced-blanco",
+      "aliases": [
+        "imax enhanced blanco"
+      ]
+    },
+    {
+      "path": "tecnicos/originales/imax-enhanced-negro.svg",
+      "source": "logos_tecnicos_vectorizados.zip:imax-enhanced-negro.svg",
+      "sha256": "8b5afcc6846c43760ce47e5d75c4b10952012d7b046ac77037764257f0565339",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "imax-enhanced-negro",
+      "aliases": [
+        "imax enhanced negro"
+      ]
+    },
+    {
+      "path": "tecnicos/originales/ultra-hd-4k.svg",
+      "source": "logos_tecnicos_vectorizados.zip:ultra-hd-4k.svg",
+      "sha256": "09d7f6c3ac384031349cb8ca13c00e56ae16a3ca0d997a499b5c4b8a3bba9047",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "ultra-hd-4k",
+      "aliases": [
+        "ultra hd 4k"
+      ]
+    },
+    {
+      "path": "tecnicos/originales/hi-res-audio.svg",
+      "source": "hlg-hi-res-ultra-hd-premium.zip:hi-res-audio.svg",
+      "sha256": "c72d6185011ce179e2ecb50ab3bebdf43b8350add7aad63cc6c61c33f7b24fa0",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "hi-res-audio",
+      "aliases": [
+        "hi res audio"
+      ]
+    },
+    {
+      "path": "tecnicos/originales/hlg.svg",
+      "source": "hlg-hi-res-ultra-hd-premium.zip:hlg.svg",
+      "sha256": "eca4fcd184653aab0224e5fcfa151cf80cd3ef71aa30f8f4ea9ccf6c9a4082f7",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "hlg",
+      "aliases": [
+        "hlg"
+      ]
+    },
+    {
+      "path": "clasificaciones/es/series-tv/alternativas/01-edades-articulo/12.svg",
+      "source": "clasificacion-contenidos-svg.zip:clasificacion-svg/01-edades-articulo/12.svg",
+      "sha256": "dc454b343ae12f03ce2a7a6fb000296820f1ba92d96a9bc23e07ad39aeef50c0",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "12",
+      "aliases": [
+        "12"
+      ]
+    },
+    {
+      "path": "clasificaciones/es/series-tv/alternativas/01-edades-articulo/16.svg",
+      "source": "clasificacion-contenidos-svg.zip:clasificacion-svg/01-edades-articulo/16.svg",
+      "sha256": "d5da35635d4250b094f2d5b3ee82d5dc5a20076f64e501f543b15c6245c9b27a",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "16",
+      "aliases": [
+        "16"
+      ]
+    },
+    {
+      "path": "clasificaciones/es/series-tv/alternativas/01-edades-articulo/18.svg",
+      "source": "clasificacion-contenidos-svg.zip:clasificacion-svg/01-edades-articulo/18.svg",
+      "sha256": "bd5f228506ed815eb61b1c9596bce6a3dadc72f502204cc259228660621bf704",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "18",
+      "aliases": [
+        "18"
+      ]
+    },
+    {
+      "path": "clasificaciones/es/series-tv/alternativas/01-edades-articulo/7.svg",
+      "source": "clasificacion-contenidos-svg.zip:clasificacion-svg/01-edades-articulo/7.svg",
+      "sha256": "af7e01b27d4bddf354ed38250002ea1c37f2f62848b2c5a3a605ea84ca15bc51",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "7",
+      "aliases": [
+        "7"
+      ]
+    },
+    {
+      "path": "clasificaciones/es/series-tv/alternativas/01-edades-articulo/tp.svg",
+      "source": "clasificacion-contenidos-svg.zip:clasificacion-svg/01-edades-articulo/tp.svg",
+      "sha256": "4caa7892c14ffc71bb697011e1e2601f4586cfe4c5b1b40f8019706b1eb46f81",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "tp",
+      "aliases": [
+        "tp"
+      ]
+    },
+    {
+      "path": "clasificaciones/es/series-tv/alternativas/02-descriptores-articulo/conductas-imitables.svg",
+      "source": "clasificacion-contenidos-svg.zip:clasificacion-svg/02-descriptores-articulo/conductas-imitables.svg",
+      "sha256": "c506a57af8905009ed238973133b3239a0d5166507e0ea44588b7f99732f60e1",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "conductas-imitables",
+      "aliases": [
+        "conductas imitables"
+      ]
+    },
+    {
+      "path": "clasificaciones/es/series-tv/alternativas/02-descriptores-articulo/discriminacion.svg",
+      "source": "clasificacion-contenidos-svg.zip:clasificacion-svg/02-descriptores-articulo/discriminacion.svg",
+      "sha256": "e689636b4709d1c42e290af1b5f87093f469dd9c159cc8aa9ce43aa3d3eda8e1",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "discriminacion",
+      "aliases": [
+        "discriminacion"
+      ]
+    },
+    {
+      "path": "clasificaciones/es/series-tv/alternativas/02-descriptores-articulo/drogas-y-sustancias-toxicas.svg",
+      "source": "clasificacion-contenidos-svg.zip:clasificacion-svg/02-descriptores-articulo/drogas-y-sustancias-toxicas.svg",
+      "sha256": "21c7eb814df708095df05fc9d2c977d2afbcf34c1ca8b5f6f7b0366e8f0fa592",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "drogas-y-sustancias-toxicas",
+      "aliases": [
+        "drogas y sustancias toxicas"
+      ]
+    },
+    {
+      "path": "clasificaciones/es/series-tv/alternativas/02-descriptores-articulo/lenguaje.svg",
+      "source": "clasificacion-contenidos-svg.zip:clasificacion-svg/02-descriptores-articulo/lenguaje.svg",
+      "sha256": "a442b285b3173dc48a7577cb24667cb917371973b06f2cad53f2e32ace0f8d51",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "lenguaje",
+      "aliases": [
+        "lenguaje"
+      ]
+    },
+    {
+      "path": "clasificaciones/es/series-tv/alternativas/02-descriptores-articulo/miedo-o-angustia.svg",
+      "source": "clasificacion-contenidos-svg.zip:clasificacion-svg/02-descriptores-articulo/miedo-o-angustia.svg",
+      "sha256": "21b3ff7af4e5c7404d572d152d024403e7751a118166a59e1c658148feb8dfe5",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "miedo-o-angustia",
+      "aliases": [
+        "miedo o angustia"
+      ]
+    },
+    {
+      "path": "clasificaciones/es/series-tv/alternativas/02-descriptores-articulo/sexo.svg",
+      "source": "clasificacion-contenidos-svg.zip:clasificacion-svg/02-descriptores-articulo/sexo.svg",
+      "sha256": "898bfb2a4770884999510f783311b3383375ef4723593e5078c2ae80547fa8e8",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "sexo",
+      "aliases": [
+        "sexo"
+      ]
+    },
+    {
+      "path": "clasificaciones/es/series-tv/alternativas/02-descriptores-articulo/violencia.svg",
+      "source": "clasificacion-contenidos-svg.zip:clasificacion-svg/02-descriptores-articulo/violencia.svg",
+      "sha256": "88403555fe9718208f7854849012976e557aab936b84adedee23648072d3be54",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "violencia",
+      "aliases": [
+        "violencia"
+      ]
+    },
+    {
+      "path": "clasificaciones/es/series-tv/alternativas/03-descriptores-transparentes/conductas-imitables.svg",
+      "source": "clasificacion-contenidos-svg.zip:clasificacion-svg/03-descriptores-transparentes/conductas-imitables.svg",
+      "sha256": "5c3b74b512133e4c751d46ecf7a0c6402c3982b58765c18bf1b58af7bb0718d5",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "conductas-imitables",
+      "aliases": [
+        "conductas imitables"
+      ]
+    },
+    {
+      "path": "clasificaciones/es/series-tv/alternativas/03-descriptores-transparentes/discriminacion.svg",
+      "source": "clasificacion-contenidos-svg.zip:clasificacion-svg/03-descriptores-transparentes/discriminacion.svg",
+      "sha256": "4a78eddf1b4f963a3af96a316d3698e7ce335de2ef6827ac05e41a6e2e08b8f1",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "discriminacion",
+      "aliases": [
+        "discriminacion"
+      ]
+    },
+    {
+      "path": "clasificaciones/es/series-tv/alternativas/03-descriptores-transparentes/drogas-y-sustancias-toxicas.svg",
+      "source": "clasificacion-contenidos-svg.zip:clasificacion-svg/03-descriptores-transparentes/drogas-y-sustancias-toxicas.svg",
+      "sha256": "abaa615ade98fdfdd8708267dd0fa15e064129a4b4dd76285973663e781688e3",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "drogas-y-sustancias-toxicas",
+      "aliases": [
+        "drogas y sustancias toxicas"
+      ]
+    },
+    {
+      "path": "clasificaciones/es/series-tv/alternativas/03-descriptores-transparentes/lenguaje.svg",
+      "source": "clasificacion-contenidos-svg.zip:clasificacion-svg/03-descriptores-transparentes/lenguaje.svg",
+      "sha256": "3c2e6a9729f9bcf8b213a22be65f490e1aaf8e808086279a0a91a57f13144b1b",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "lenguaje",
+      "aliases": [
+        "lenguaje"
+      ]
+    },
+    {
+      "path": "clasificaciones/es/series-tv/alternativas/03-descriptores-transparentes/miedo-o-angustia.svg",
+      "source": "clasificacion-contenidos-svg.zip:clasificacion-svg/03-descriptores-transparentes/miedo-o-angustia.svg",
+      "sha256": "78a61e50c43103c4f3b221955dd603641ff96e07d45aac74be1e8e21e5c42e21",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "miedo-o-angustia",
+      "aliases": [
+        "miedo o angustia"
+      ]
+    },
+    {
+      "path": "clasificaciones/es/series-tv/alternativas/03-descriptores-transparentes/sexo.svg",
+      "source": "clasificacion-contenidos-svg.zip:clasificacion-svg/03-descriptores-transparentes/sexo.svg",
+      "sha256": "643390d359f583ad1136efb678495ef4f37edb98c360b47558fa56caa06c4fb4",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "sexo",
+      "aliases": [
+        "sexo"
+      ]
+    },
+    {
+      "path": "clasificaciones/es/series-tv/alternativas/03-descriptores-transparentes/violencia.svg",
+      "source": "clasificacion-contenidos-svg.zip:clasificacion-svg/03-descriptores-transparentes/violencia.svg",
+      "sha256": "8d0970d5a4934d6a70ddd0e7db33c8bb212bf5adcd4f6d8695740e80de50a0ff",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "violencia",
+      "aliases": [
+        "violencia"
+      ]
+    },
+    {
+      "path": "clasificaciones/es/series-tv/alternativas/04-edades-colores-boe/0.svg",
+      "source": "clasificacion-contenidos-svg.zip:clasificacion-svg/04-edades-colores-boe/0.svg",
+      "sha256": "099daf99c3ac34e6a417a33785ca7bbb5ea865f1a934e9f21bb97b9fce4a8dfb",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "0",
+      "aliases": [
+        "0"
+      ]
+    },
+    {
+      "path": "clasificaciones/es/series-tv/alternativas/04-edades-colores-boe/12.svg",
+      "source": "clasificacion-contenidos-svg.zip:clasificacion-svg/04-edades-colores-boe/12.svg",
+      "sha256": "123ce8dc0bd9820df7e3b4f7a14d6c95452ac2347c735a5deee93b00da2ac264",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "12",
+      "aliases": [
+        "12"
+      ]
+    },
+    {
+      "path": "clasificaciones/es/series-tv/alternativas/04-edades-colores-boe/16.svg",
+      "source": "clasificacion-contenidos-svg.zip:clasificacion-svg/04-edades-colores-boe/16.svg",
+      "sha256": "eebde11c86989fff45ea5688e990b8877876e3b73f60510fb9f22e3d0450561a",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "16",
+      "aliases": [
+        "16"
+      ]
+    },
+    {
+      "path": "clasificaciones/es/series-tv/alternativas/04-edades-colores-boe/18.svg",
+      "source": "clasificacion-contenidos-svg.zip:clasificacion-svg/04-edades-colores-boe/18.svg",
+      "sha256": "bf0e4b363a3b79a79247ce9323d369aa23b67789315ab3a74c73193569ed403d",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "18",
+      "aliases": [
+        "18"
+      ]
+    },
+    {
+      "path": "clasificaciones/es/series-tv/alternativas/04-edades-colores-boe/7.svg",
+      "source": "clasificacion-contenidos-svg.zip:clasificacion-svg/04-edades-colores-boe/7.svg",
+      "sha256": "8247c197e5f64cdee9f391961cf270c096d8df649cffb5c398335c689444356e",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "7",
+      "aliases": [
+        "7"
+      ]
+    },
+    {
+      "path": "clasificaciones/es/series-tv/alternativas/04-edades-colores-boe/infantil.svg",
+      "source": "clasificacion-contenidos-svg.zip:clasificacion-svg/04-edades-colores-boe/infantil.svg",
+      "sha256": "2a76896bc72bef881b2b3ac71a39198c1b3296292fdaf53a000bb9dbf7e5d2b3",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "infantil",
+      "aliases": [
+        "infantil"
+      ]
+    },
+    {
+      "path": "clasificaciones/es/series-tv/alternativas/04-edades-colores-boe/tp.svg",
+      "source": "clasificacion-contenidos-svg.zip:clasificacion-svg/04-edades-colores-boe/tp.svg",
+      "sha256": "b81714697b79594791f2ab389563c142a797aec3bfda3fe4a41197d85e1795be",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "tp",
+      "aliases": [
+        "tp"
+      ]
+    },
+    {
+      "path": "clasificaciones/es/series-tv/alternativas/04-edades-colores-boe/x.svg",
+      "source": "clasificacion-contenidos-svg.zip:clasificacion-svg/04-edades-colores-boe/x.svg",
+      "sha256": "56a844eb730a37ab93ce690e1d6360ac288f749af249f125cdac4c179e915797",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "x",
+      "aliases": [
+        "x"
+      ]
+    },
+    {
+      "path": "servicios/metadatos/tvdb.svg",
+      "source": "tvdb.svg",
+      "sha256": "7021f7cc38fb79128c51d1099414bf877fba77951036b021e05f59415ef7f8ff",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "tvdb",
+      "aliases": [
+        "tvdb"
+      ]
+    },
+    {
+      "path": "accesibilidad/audio-description.svg",
+      "source": "audio-description.svg",
+      "sha256": "383c3879c70cf0211d29be2368ab7ca38d127595aa3a9ee6508da2db4810d8c4",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "audio-description",
+      "aliases": [
+        "audio description"
+      ]
+    },
+    {
+      "path": "tecnicos/originales/hevc-h265.svg",
+      "source": "hevc-h265.svg",
+      "sha256": "4e2da3f9dae019c05e47d54c8e1e0412bfd5b1a284ca4ec1305482358c570639",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "hevc-h265",
+      "aliases": [
+        "hevc h265"
+      ]
+    },
+    {
+      "path": "clasificaciones/es/peliculas/originales/icaa-igualdad.svg",
+      "source": "ICAA_Igualdad.svg",
+      "sha256": "bc256ae8512d99d529f66bca6ee244e5454e1657750203785319e80eccb52b57",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "icaa-igualdad",
+      "aliases": [
+        "icaa igualdad"
+      ]
+    },
+    {
+      "path": "servicios/valoraciones/rotten-tomatoes/rotten-tomatoes-negative-audience.svg",
+      "source": "Rotten_Tomatoes_negative_audience.svg",
+      "sha256": "b8dcf4d27eba2446380980c96d82b1f64aa6859fa2ea1cdab867f849f9fec4fd",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "rotten-tomatoes-negative-audience",
+      "aliases": [
+        "rotten tomatoes negative audience"
+      ]
+    },
+    {
+      "path": "servicios/valoraciones/rotten-tomatoes/rotten-tomatoes-rotten.svg",
+      "source": "Rotten_Tomatoes_rotten.svg",
+      "sha256": "510d0f9fb77d72190ebf03208f04215a4e86f71e165488518ac75aa49cf4a79d",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "rotten-tomatoes-rotten",
+      "aliases": [
+        "rotten tomatoes rotten"
+      ]
+    },
+    {
+      "path": "grupos-audiovisuales/es/logo-rtve.svg",
+      "source": "Logo_RTVE.svg",
+      "sha256": "a18fe8a7010d183559990770d1886267fb469c73b171897f78ec36fdf14289ba",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "logo-rtve",
+      "aliases": [
+        "logo rtve"
+      ]
+    },
+    {
+      "path": "clasificaciones/es/peliculas/originales/icaa-7.svg",
+      "source": "ICAA_7.svg",
+      "sha256": "7f695509a3ddd88712845dc003200c85b7187496ee15a3100a2951c43dfa4ae5",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "icaa-7",
+      "aliases": [
+        "icaa 7"
+      ]
+    },
+    {
+      "path": "grupos-audiovisuales/es/atresmedia.svg",
+      "source": "Atresmedia.svg",
+      "sha256": "7b35e7ef71f537a23d73157ea58106824108664e71a57b673f384626fb43f809",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "atresmedia",
+      "aliases": [
+        "atresmedia"
+      ]
+    },
+    {
+      "path": "servicios/valoraciones/rotten-tomatoes/rotten-tomatoes-certified-fresh-2018.svg",
+      "source": "Rotten_Tomatoes_Certified_Fresh_2018.svg",
+      "sha256": "ecc599eaffd4cfc60af660ed9c1864c1b20dfca640b539b3c2d36a348fa7b84c",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "rotten-tomatoes-certified-fresh-2018",
+      "aliases": [
+        "rotten tomatoes certified fresh 2018"
+      ]
+    },
+    {
+      "path": "servicios/valoraciones/rotten-tomatoes/rotten-tomatoes-verified-hot-audience-2024.svg",
+      "source": "Rotten_Tomatoes_Verified_Hot_Audience_2024.svg",
+      "sha256": "9fe5d712ffa452d9fdb5258634933111e283452a10abae74c4328fa85e90f3a2",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "rotten-tomatoes-verified-hot-audience-2024",
+      "aliases": [
+        "rotten tomatoes verified hot audience 2024"
+      ]
+    },
+    {
+      "path": "servicios/valoraciones/rotten-tomatoes/rotten-tomatoes-alternative-logo.svg",
+      "source": "Rotten_Tomatoes_alternative_logo.svg",
+      "sha256": "d4579a35b57d7c861fbf5b32bba2720d38399f4cc909622e567ead570fc892a0",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "rotten-tomatoes-alternative-logo",
+      "aliases": [
+        "rotten tomatoes alternative logo"
+      ]
+    },
+    {
+      "path": "servicios/valoraciones/filmaffinity-logo.svg",
+      "source": "FilmAffinity_logo.svg",
+      "sha256": "2bfd89747208f6bbc50022c71b625bc6150ad1534afaa6a22b85f98e4ddf03cd",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "filmaffinity-logo",
+      "aliases": [
+        "filmaffinity logo"
+      ]
+    },
+    {
+      "path": "clasificaciones/es/peliculas/originales/icaa-a.svg",
+      "source": "ICAA_A.svg",
+      "sha256": "8b4e7a608539256f8c3f6abe2b748191d75b1e70550a352b4c7dfa9f4a4330ee",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "icaa-a",
+      "aliases": [
+        "icaa a"
+      ]
+    },
+    {
+      "path": "accesibilidad/subtitles-svgrepo-com.svg",
+      "source": "subtitles-svgrepo-com.svg",
+      "sha256": "62aa93111957c9466b24e88af9111d572621acc145f8e5eed37075329da89dcd",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "subtitles-svgrepo-com",
+      "aliases": [
+        "subtitles svgrepo com"
+      ]
+    },
+    {
+      "path": "tecnicos/originales/8k-label-color-icon.svg",
+      "source": "8k-label-color-icon.svg",
+      "sha256": "3c14696eed67c85ff7a1da6b20c0b0a138324d4b8727bd7140958b8203858207",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "8k-label-color-icon",
+      "aliases": [
+        "8k label color icon"
+      ]
+    },
+    {
+      "path": "servicios/valoraciones/imdb-logo-2016.svg",
+      "source": "IMDB_Logo_2016.svg",
+      "sha256": "27f93b15a075b015e2448eca7949f7a3da03c37fbf26cecf6df3bdab45fda993",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "imdb-logo-2016",
+      "aliases": [
+        "imdb logo 2016"
+      ]
+    },
+    {
+      "path": "servicios/sincronizacion/trakt/trakt-wordmark-light.svg",
+      "source": "trakt-wordmark-light.svg",
+      "sha256": "25e6a17547cffed35e015c4a5bfdde4017ed5bdde4679bb989725f5f82b53173",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "trakt-wordmark-light",
+      "aliases": [
+        "trakt wordmark light"
+      ]
+    },
+    {
+      "path": "grupos-audiovisuales/es/mediasetespana.svg",
+      "source": "MediasetEspaña.svg",
+      "sha256": "451e01296b0cf69425c29dc9bacc5155c6fc3c7b951d64a1c97067668c25db7c",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "mediasetespana",
+      "aliases": [
+        "mediasetespana"
+      ]
+    },
+    {
+      "path": "servicios/sincronizacion/trakt/trakt.svg",
+      "source": "trakt.svg",
+      "sha256": "93cb819c58c4b8fea00fd2bd1dc2d163bca3cf7b75cd16b49945ac5dcce0b290",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "trakt",
+      "aliases": [
+        "trakt"
+      ]
+    },
+    {
+      "path": "tecnicos/originales/versatile-video-coding-logo.svg",
+      "source": "Versatile_Video_Coding_logo.svg",
+      "sha256": "b06a3fd84b48c747500e9ea937a85eb765dc6c1ec81c16293d660f9ebdbc43b4",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "versatile-video-coding-logo",
+      "aliases": [
+        "versatile video coding logo"
+      ]
+    },
+    {
+      "path": "clasificaciones/es/peliculas/originales/icaa-18.svg",
+      "source": "ICAA_18.svg",
+      "sha256": "e37031eb42e829c7469eec09cb16cc75465e6f1030834b6f77336440815ed27c",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "icaa-18",
+      "aliases": [
+        "icaa 18"
+      ]
+    },
+    {
+      "path": "servicios/valoraciones/rotten-tomatoes/rotten-tomatoes.svg",
+      "source": "Rotten_Tomatoes.svg",
+      "sha256": "01aa8a3c3e9db48f0e1c6af25056940986784315bf66f48a8120a7317bf6d75a",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "rotten-tomatoes",
+      "aliases": [
+        "rotten tomatoes"
+      ]
+    },
+    {
+      "path": "servicios/valoraciones/metacritic.svg",
+      "source": "Metacritic.svg",
+      "sha256": "3ef32dc6f3e61e49de243bee026feb61acc8923a86cf66dd174495d68c6001e7",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "metacritic",
+      "aliases": [
+        "metacritic"
+      ]
+    },
+    {
+      "path": "servicios/valoraciones/rotten-tomatoes/rotten-tomatoes-logo.svg",
+      "source": "Rotten_Tomatoes_logo.svg",
+      "sha256": "6242ca81936d708a58029814a363d12fa9f14dff78ce23ca87ba79a3a6ad31b0",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "rotten-tomatoes-logo",
+      "aliases": [
+        "rotten tomatoes logo"
+      ]
+    },
+    {
+      "path": "tecnicos/originales/hbbtvlogo.svg",
+      "source": "HbbTVLogo.svg",
+      "sha256": "912c86533ec2aa5357bde6d095ef1a49cfb1ee780d4cf31cb6177e96df171a40",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "hbbtvlogo",
+      "aliases": [
+        "hbbtvlogo"
+      ]
+    },
+    {
+      "path": "clasificaciones/es/peliculas/originales/icaa-7i.svg",
+      "source": "ICAA_7i.svg",
+      "sha256": "bee64e8008bb6daef6a7f432d35b5c5a6bf6b52cd353f58db5f66b8ad2fcbab4",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "icaa-7i",
+      "aliases": [
+        "icaa 7i"
+      ]
+    },
+    {
+      "path": "servicios/metadatos/tmdb.new.logo.svg",
+      "source": "Tmdb.new.logo.svg",
+      "sha256": "d537fb228cf3ded904ef09b136fe3fec72548ebc1fea3fbbd1ad9e36364db38b",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "tmdb.new.logo",
+      "aliases": [
+        "tmdb.new.logo"
+      ]
+    },
+    {
+      "path": "clasificaciones/es/peliculas/originales/icaa-16.svg",
+      "source": "ICAA_16.svg",
+      "sha256": "73ab7599e2c88774608ae09a8420a71df243daa7e5b701ea26c55c7a53163887",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "icaa-16",
+      "aliases": [
+        "icaa 16"
+      ]
+    },
+    {
+      "path": "servicios/valoraciones/rotten-tomatoes/rotten-tomatoes-positive-audience.svg",
+      "source": "Rotten_Tomatoes_positive_audience.svg",
+      "sha256": "02e67d91c479431bce1ef8697790e8176cfee91aa68cc8562d81df8946e654f5",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "rotten-tomatoes-positive-audience",
+      "aliases": [
+        "rotten tomatoes positive audience"
+      ]
+    },
+    {
+      "path": "servicios/disponibilidad/justwatch-logo.svg",
+      "source": "JustWatch_Logo.svg",
+      "sha256": "4f1d73958b9036a1d98099fe5edd2241c2a2dc3a6250d082618d2b842d69ed2a",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "justwatch-logo",
+      "aliases": [
+        "justwatch logo"
+      ]
+    },
+    {
+      "path": "clasificaciones/es/peliculas/originales/icaa-x.svg",
+      "source": "ICAA_X.svg",
+      "sha256": "4d63b18753e1be6659aae522897578da08fba7bd4edbae1b3cd7cd0f8f446937",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "icaa-x",
+      "aliases": [
+        "icaa x"
+      ]
+    },
+    {
+      "path": "clasificaciones/es/peliculas/originales/icaa-12.svg",
+      "source": "ICAA_12.svg",
+      "sha256": "c8131a52707eaa1eaf860649a027c75370dd3ed7238a4a6ee863f8e8e9959dda",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "icaa-12",
+      "aliases": [
+        "icaa 12"
+      ]
+    },
+    {
+      "path": "clasificaciones/es/peliculas/originales/icaa-ai.svg",
+      "source": "ICAA_Ai.svg",
+      "sha256": "f6be7bc5b14cfdce45b1e26d7b7096a824d6d89e191ad64354262ed749e43bd7",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "icaa-ai",
+      "aliases": [
+        "icaa ai"
+      ]
+    },
+    {
+      "path": "tecnicos/originales/lovestv.svg",
+      "source": "LOVEStv_-_Blanco.webp",
+      "sha256": "117e42122f0c2fb7bf43c82e2c67631dc0c70fc7de420f7a553d523024d20bf1",
+      "kind": "vectorized-approximation",
+      "license": "not-verified",
+      "name": "lovestv",
+      "aliases": [
+        "lovestv"
+      ]
+    },
+    {
+      "path": "tecnicos/originales/mpeg-h-audio.svg",
+      "source": "MPEGH-trademark-program-620.png",
+      "sha256": "22bc765e69b9278dea7830dc994f0a1d46125b14eb8cf1159512be533f8ae90f",
+      "kind": "vectorized-approximation",
+      "license": "not-verified",
+      "name": "mpeg-h-audio",
+      "aliases": [
+        "mpeg h audio"
+      ]
+    },
+    {
+      "path": "accesibilidad/lengua-de-signos.svg",
+      "source": "manos_blancas_con_ondas_curvas.png",
+      "sha256": "a6b53ffc55ac40248607b17dd3535adc31e9b34b443bdab874b51f0733e8194c",
+      "kind": "vectorized-approximation",
+      "license": "not-verified",
+      "name": "lengua-de-signos",
+      "aliases": [
+        "lengua de signos"
+      ]
+    },
+    {
+      "path": "tecnicos/personalizados/dolby-ac-4.svg",
+      "source": "logotipo_dolby_ac_4_en_dorado_y_negro.png",
+      "sha256": "0f932026c3417776ed4c6bc84b6d8b5b9d68df0766e9ab8914205630942c37ef",
+      "kind": "vectorized-approximation",
+      "license": "not-verified",
+      "name": "dolby-ac-4",
+      "aliases": [
+        "dolby ac 4"
+      ]
+    },
+    {
+      "path": "tecnicos/personalizados/he-aac.svg",
+      "source": "insignia_amarilla_he_aac_de_alta_eficiencia.png",
+      "sha256": "fa21881282d46f0e12641087b18f67f2201a6d755580f56d2e60b4528ff1cf2c",
+      "kind": "vectorized-approximation",
+      "license": "not-verified",
+      "name": "he-aac",
+      "aliases": [
+        "he aac"
+      ]
+    },
+    {
+      "path": "tecnicos/personalizados/ultra-hd-premium.svg",
+      "source": "ultra-hd-premium-vector-logo.svg",
+      "sha256": "852a49f7d4f761bdd31b55213711e0f3567ef7b82a9ece9e4b258d7958eb4657",
+      "kind": "vectorized-approximation",
+      "license": "not-verified",
+      "name": "ultra-hd-premium",
+      "aliases": [
+        "ultra hd premium"
+      ]
+    },
+    {
+      "path": "clasificaciones/es/peliculas/con-descripcion/a.svg",
+      "source": "approved-style-reconstruction",
+      "sha256": "fdeed0128ddb6f811efdd526fcab65e8801d9905c01d4a850135297a164aedb2",
+      "kind": "custom-unofficial",
+      "license": "not-verified",
+      "name": "a",
+      "aliases": [
+        "a"
+      ]
+    },
+    {
+      "path": "clasificaciones/es/peliculas/con-descripcion/ai.svg",
+      "source": "approved-style-reconstruction",
+      "sha256": "922007f0a8b8c9fe1b4b0de83f43810c17fe65b30b08b894f450e89bc9bce76b",
+      "kind": "custom-unofficial",
+      "license": "not-verified",
+      "name": "ai",
+      "aliases": [
+        "ai"
+      ]
+    },
+    {
+      "path": "clasificaciones/es/peliculas/con-descripcion/7.svg",
+      "source": "approved-style-reconstruction",
+      "sha256": "22b014fb4d89cc70186c4e851d4250c8db4faa6aebf466978a4982d871499d6a",
+      "kind": "custom-unofficial",
+      "license": "not-verified",
+      "name": "7",
+      "aliases": [
+        "7"
+      ]
+    },
+    {
+      "path": "clasificaciones/es/peliculas/con-descripcion/7i.svg",
+      "source": "approved-style-reconstruction",
+      "sha256": "ab9f6c2dd070ae3feca995dd318d9f5439f20eea78a993c9adf3688a6ccea54f",
+      "kind": "custom-unofficial",
+      "license": "not-verified",
+      "name": "7i",
+      "aliases": [
+        "7i"
+      ]
+    },
+    {
+      "path": "clasificaciones/es/peliculas/con-descripcion/12.svg",
+      "source": "approved-style-reconstruction",
+      "sha256": "5a15ab8ef6a4f0c1eade86d87adbe3a70ebcc8250dcc979a49fb233aa8fa9e51",
+      "kind": "custom-unofficial",
+      "license": "not-verified",
+      "name": "12",
+      "aliases": [
+        "12"
+      ]
+    },
+    {
+      "path": "clasificaciones/es/peliculas/con-descripcion/16.svg",
+      "source": "approved-style-reconstruction",
+      "sha256": "220760bf342fa6785c487de6c15c16d29bebff0ba311a5bff6953703bdea6320",
+      "kind": "custom-unofficial",
+      "license": "not-verified",
+      "name": "16",
+      "aliases": [
+        "16"
+      ]
+    },
+    {
+      "path": "clasificaciones/es/peliculas/con-descripcion/18.svg",
+      "source": "approved-style-reconstruction",
+      "sha256": "afb2526bda83eb382fa78fe1c09aca7c549cdaec4ba5b5414c99289d4db5c821",
+      "kind": "custom-unofficial",
+      "license": "not-verified",
+      "name": "18",
+      "aliases": [
+        "18"
+      ]
+    },
+    {
+      "path": "clasificaciones/es/peliculas/con-descripcion/x.svg",
+      "source": "approved-style-reconstruction",
+      "sha256": "de25a64af739da4093a316c39041708a87d25b17144012e51d7b2ba151fa885a",
+      "kind": "custom-unofficial",
+      "license": "not-verified",
+      "name": "x",
+      "aliases": [
+        "x"
+      ]
+    },
+    {
+      "path": "clasificaciones/es/peliculas/con-descripcion/igualdad.svg",
+      "source": "approved-style-reconstruction",
+      "sha256": "1de69fd22d0067dab04591bba0aeabcbc5f94a6efb7f7e9d0eab9a7747e39bbc",
+      "kind": "custom-unofficial",
+      "license": "not-verified",
+      "name": "igualdad",
+      "aliases": [
+        "igualdad"
+      ]
+    },
+    {
+      "path": "tecnicos/personalizados/8k-ultra-hd.svg",
+      "source": "4K/8K reference",
+      "sha256": "7e09145ac0b29b446d0d88f9c0493d235cfa0444069a7faf59ac1047b4688e0e",
+      "kind": "custom-unofficial",
+      "license": "not-verified",
+      "name": "8k-ultra-hd",
+      "aliases": [
+        "8k ultra hd"
+      ]
+    }
+  ]
+}

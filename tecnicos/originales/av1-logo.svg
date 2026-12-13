@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   width="288"
+   height="133"
+   id="svg4061"
+   version="1.1"
+   style="font-family:'PT Sans';font-weight:bold;fill:#333333;stroke:#292929;stroke-width:2">
+  <defs
+     id="defs4063">
+    <linearGradient
+       id="linearGradient3600">
+      <stop
+         style="stop-color:#8ae234"
+         offset="0"
+         id="stop3602" />
+      <stop
+         style="stop-color:#4e9a06"
+         offset="1"
+         id="stop3604" />
+    </linearGradient>
+    <linearGradient
+       xlink:href="#linearGradient3600"
+       id="linearGradient3002"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="translate(-455.62922,100.09769)"
+       x1="656.69977"
+       y1="-94.192993"
+       x2="720.69977"
+       y2="3.8070107" />
+  </defs>
+  <path
+     d="m 75.1105,102.8735 h -38.915 l -9.593,28.055 h -24.797 l 45.612,-127.605 h 18.281 l 45.612,127.605 h -26.064 z m -32.58,-19.91 h 27.15 l -9.412,-28.236 -3.801,-19.91 h -0.905 l -3.801,20.091 z"
+     id="path3019" />
+  <path
+     d="m 143.5123,78.619497 3.258,21.539 h 0.905 l 3.62,-21.72 24.254,-74.21 h 26.064 l -47.06,127.605 h -17.738 l -47.422,-127.605 h 28.779 z"
+     id="path3021" />
+  <path
+     d="m 213.8828,111.09864 h 25.159 v -71.495 l 2.715,-12.308 -8.688,10.679 -16.109,11.041 -9.955,-13.575 41.268,-33.304 h 13.213 v 108.962 h 24.616 v 19.91 h -72.219 z"
+     style="fill:url(#linearGradient3002);stroke:#366a04;stroke-linejoin:round"
+     id="path3023" />
+</svg>

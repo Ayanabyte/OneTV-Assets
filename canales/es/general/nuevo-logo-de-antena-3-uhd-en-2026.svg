@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="294.57333mm"
+   height="163.84421mm"
+   viewBox="0 0 294.57333 163.84421"
+   version="1.1"
+   id="svg1"
+   xml:space="preserve"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"><defs
+     id="defs1"><style
+       id="style1">
+      .cls-1 {
+        fill: #ff551e;
+      }
+    </style></defs><g
+     id="layer1"
+     transform="translate(410.28572,-69.956543)"><g
+       id="g3"
+       transform="matrix(0.66285382,0,0,0.66285382,-410.28572,69.956543)"><g
+         id="g2-6"><path
+           class="cls-1"
+           d="M 128.01,0 C 56.98,1.3 0,40.19 0,97.24 c 0,25.77 11.63,50.91 30.93,70.91 z"
+           id="path1-0" /><path
+           class="cls-1"
+           d="m 232.47,168.15 c 19.29,-20 30.93,-45.14 30.93,-70.91 C 263.4,40.19 206.42,1.3 135.39,0 Z"
+           id="path2-2" /></g><path
+         class="cls-1"
+         d="M 220.23,179.27 131.7,247.18 43.17,179.27 c 0,0 25.2,-58.5 88.53,-58.5 63.33,0 88.53,58.5 88.53,58.5 z"
+         id="path3-4" /></g><rect
+       style="fill:#ffffff;fill-opacity:1;stroke-width:6.36548;stroke-linejoin:round;stroke-miterlimit:5.2;paint-order:markers stroke fill"
+       id="rect1-9"
+       width="102.07958"
+       height="43.215122"
+       x="-217.79196"
+       y="122.20772"
+       ry="8.1722918" /><path
+       style="font-weight:600;font-size:44.9806px;line-height:1.25;font-family:'Neulis Sans';-inkscape-font-specification:'Neulis Sans Semi-Bold';letter-spacing:0px;stroke-width:6.71073;stroke-linejoin:round;stroke-miterlimit:5.2;paint-order:markers stroke fill"
+       d="m -149.6108,157.33022 h 11.91138 c 7.61349,0 13.33316,-5.60599 13.33316,-13.06802 0,-7.46204 -5.71967,-13.06802 -13.33316,-13.06802 h -11.91138 z m 11.79769,-21.21188 c 4.62117,0 8.06812,3.48485 8.06812,8.14386 0,4.65901 -3.44695,8.14386 -8.06812,8.14386 h -6.57048 v -16.28772 z"
+       id="path3-0" /><path
+       style="font-weight:600;font-size:44.9806px;line-height:1.25;font-family:'Neulis Sans';-inkscape-font-specification:'Neulis Sans Semi-Bold';letter-spacing:0px;stroke-width:6.71073;stroke-linejoin:round;stroke-miterlimit:5.2;paint-order:markers stroke fill"
+       d="m -178.32546,157.33022 h 5.22727 v -10.68167 h 13.27496 v 10.68167 h 5.22715 v -26.13604 h -5.22715 v 10.53021 h -13.27496 v -10.53021 h -5.22727 z"
+       id="path2-0" /><path
+       style="font-weight:600;font-size:44.9806px;line-height:1.25;font-family:'Neulis Sans';-inkscape-font-specification:'Neulis Sans Semi-Bold';letter-spacing:0px;stroke-width:6.71073;stroke-linejoin:round;stroke-miterlimit:5.2;paint-order:markers stroke fill"
+       d="m -195.97918,157.78473 c 6.17412,0 11.78908,-4.54533 11.78908,-10.56799 v -16.02256 h -5.22721 v 15.94677 c 0,3.1818 -3.34224,5.60599 -6.56187,5.60599 -3.21964,0 -6.55951,-2.42419 -6.55951,-5.60599 v -15.94677 h -5.22721 v 16.02256 c 0,6.02266 5.61254,10.56799 11.78672,10.56799 z"
+       id="text2-6" /></g></svg>

@@ -1,0 +1,183 @@
+{
+  "included": 489,
+  "excluded": [
+    {
+      "source": "radios_espana_svg.zip:CFMI-FM_Rock_101_logo.svg",
+      "reason": "excluido por alcance o duplicidad"
+    },
+    {
+      "source": "radios_espana_svg.zip:Escut_Calella.svg",
+      "reason": "excluido por alcance o duplicidad"
+    },
+    {
+      "source": "radios_espana_svg.zip:Funkhaus_Europa_logo.svg",
+      "reason": "excluido por alcance o duplicidad"
+    },
+    {
+      "source": "radios_espana_svg.zip:Kiss_FM_KOBE_logo_2022.svg",
+      "reason": "excluido por alcance o duplicidad"
+    },
+    {
+      "source": "radios_espana_svg.zip:Radio_Oxígeno_(Colombia)_logo.svg",
+      "reason": "excluido por alcance o duplicidad"
+    },
+    {
+      "source": "streaming_svg.zip:Apple_TV_4K_(logo).svg",
+      "reason": "excluido por alcance o duplicidad"
+    },
+    {
+      "source": "streaming_svg.zip:Crunchyroll_Anime_Awards_Logo.svg",
+      "reason": "excluido por alcance o duplicidad"
+    },
+    {
+      "source": "streaming_svg.zip:Disney_Treasure_logo_horizontal.svg",
+      "reason": "excluido por alcance o duplicidad"
+    },
+    {
+      "source": "streaming_svg.zip:Lente_Curta+_Logo.svg",
+      "reason": "excluido por alcance o duplicidad"
+    },
+    {
+      "source": "streaming_svg.zip:Lente_Curta_Plus_icon.svg",
+      "reason": "excluido por alcance o duplicidad"
+    },
+    {
+      "source": "streaming_svg.zip:YouTube_Rewind.svg",
+      "reason": "excluido por alcance o duplicidad"
+    },
+    {
+      "source": "streaming_svg.zip:Zwei_Music_Television_Logo_2020.svg",
+      "reason": "excluido por alcance o duplicidad"
+    },
+    {
+      "source": "oficiales_tecnicos_svg.zip:Access_Advance_logo.svg",
+      "reason": "excluido por alcance o duplicidad"
+    },
+    {
+      "source": "oficiales_tecnicos_svg.zip:Kvazaar_logo.svg",
+      "reason": "excluido por alcance o duplicidad"
+    },
+    {
+      "source": "oficiales_tecnicos_svg.zip:Logo_of_the_United_Methodist_Church.svg",
+      "reason": "excluido por alcance o duplicidad"
+    },
+    {
+      "source": "oficiales_tecnicos_svg.zip:X265_(HEVC_encoder,_logo).svg",
+      "reason": "excluido por alcance o duplicidad"
+    },
+    {
+      "source": "tecnicos_seleccionados.zip:DVB-C-Logo_blau.svg",
+      "reason": "excluido por alcance o duplicidad"
+    },
+    {
+      "source": "tecnicos_seleccionados.zip:Ultra_HD_Blu-ray_(logo).svg",
+      "reason": "duplicado exacto",
+      "kept": "tecnicos/originales/ultra-hd-blu-ray-logo.svg"
+    },
+    {
+      "source": "tecnicos_especificos_seleccionados.zip:canales/Logo_TVE-4K.svg",
+      "reason": "duplicado exacto",
+      "kept": "canales/es/general/logo-tve-4k.svg"
+    },
+    {
+      "source": "hlg-hi-res-ultra-hd-premium.zip:ultra-hd-premium-vector-logo.svg",
+      "reason": "excluido por alcance o duplicidad"
+    },
+    {
+      "source": "clasificacion-contenidos-svg.zip:clasificacion-svg/vista-previa.svg",
+      "reason": "excluido por alcance o duplicidad"
+    },
+    {
+      "source": "ultra-hd-4k-icon.svg",
+      "reason": "duplicado exacto",
+      "kept": "tecnicos/originales/ultra-hd-4k.svg"
+    },
+    {
+      "source": "DolbyAudio.svg",
+      "reason": "duplicado exacto",
+      "kept": "tecnicos/originales/dolbyaudio.svg"
+    }
+  ],
+  "pending": [
+    {
+      "source": "espana_canales_svg.zip:40_TV.svg",
+      "reason": "SVG con imagen incrustada o elemento no admitido"
+    },
+    {
+      "source": "espana_canales_svg.zip:7TVRM_HD.svg",
+      "reason": "SVG con imagen incrustada o elemento no admitido"
+    },
+    {
+      "source": "espana_canales_svg.zip:Energy_círculo.svg",
+      "reason": "SVG con imagen incrustada o elemento no admitido"
+    },
+    {
+      "source": "espana_canales_svg.zip:Logo_Canal_24_horas.svg",
+      "reason": "referencia externa o evento"
+    },
+    {
+      "source": "espana_canales_svg.zip:Logo_Non_Stop_People.svg",
+      "reason": "SVG con imagen incrustada o elemento no admitido"
+    },
+    {
+      "source": "espana_canales_svg.zip:Logo_TVE-HD.svg",
+      "reason": "SVG con imagen incrustada o elemento no admitido"
+    },
+    {
+      "source": "espana_canales_svg.zip:Logo_TVE_HD.svg",
+      "reason": "SVG con imagen incrustada o elemento no admitido"
+    },
+    {
+      "source": "espana_canales_svg.zip:Radio_Televisión_Ceuta.svg",
+      "reason": "SVG con imagen incrustada o elemento no admitido"
+    },
+    {
+      "source": "movistar_svg.zip:Movistar_CineDoc&Roll.svg",
+      "reason": "SVG con imagen incrustada o elemento no admitido"
+    },
+    {
+      "source": "movistar_svg.zip:Movistar_Disney.svg",
+      "reason": "SVG con imagen incrustada o elemento no admitido"
+    },
+    {
+      "source": "movistar_svg.zip:Movistar_Drama.svg",
+      "reason": "SVG con imagen incrustada o elemento no admitido"
+    },
+    {
+      "source": "movistar_svg.zip:Movistar_Series_Xtra.svg",
+      "reason": "SVG con imagen incrustada o elemento no admitido"
+    },
+    {
+      "source": "movistar_svg.zip:Movistar_Seriesmanía.svg",
+      "reason": "SVG con imagen incrustada o elemento no admitido"
+    },
+    {
+      "source": "movistar_svg.zip:Movistar_TV.svg",
+      "reason": "SVG con imagen incrustada o elemento no admitido"
+    },
+    {
+      "source": "radios_espana_svg.zip:Radio_3_RNE_Spain.svg",
+      "reason": "SVG con imagen incrustada o elemento no admitido"
+    },
+    {
+      "source": "radios_espana_svg.zip:Radio_5_RNE_Spain.svg",
+      "reason": "SVG con imagen incrustada o elemento no admitido"
+    },
+    {
+      "source": "radios_espana_svg.zip:Radio_Clásica_RNE_Spain.svg",
+      "reason": "SVG con imagen incrustada o elemento no admitido"
+    },
+    {
+      "source": "streaming_svg.zip:Amazon_Prime_Video_blue_logo_1.svg",
+      "reason": "SVG con imagen incrustada o elemento no admitido"
+    },
+    {
+      "source": "streaming_svg.zip:Atresplayer_icon_v3.svg",
+      "reason": "SVG con imagen incrustada o elemento no admitido"
+    },
+    {
+      "source": "oficiales_tecnicos_svg.zip:HDR10+_Logo.svg",
+      "reason": "SVG con imagen incrustada o elemento no admitido"
+    }
+  ]
+}

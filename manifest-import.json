@@ -5379,6 +5379,142 @@
       "aliases": [
         "8k ultra hd"
       ]
+    },
+    {
+      "path": "canales/es/catalunya/la-2-catalunya-2026.png",
+      "source": "Archivo aportado por el usuario",
+      "sha256": "147c363f03c50a78a5c92831a65b6fbf5f2a938f097ad61d215c35d9113cfb47",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "la-2-catalunya-2026"
+    },
+    {
+      "path": "canales/es/catalunya/lhtv-hospitalet.svg",
+      "source": "logos_canales_tv_svg_pack (1).zip:lhtv_hospitalet.svg",
+      "sha256": "8675fd09ab8e6801e64b8059b1c092551a53c2447568c47bd1bd3a700b859371",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "lhtv-hospitalet"
+    },
+    {
+      "path": "canales/es/catalunya/molahitstv.svg",
+      "source": "logos_canales_tv_svg_pack (1).zip:molahitstv.svg",
+      "sha256": "106bb5c74f7c02f1ebeb3563df6ca466f40ec64c5b6dcf3ef36c265d2ce03161",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "molahitstv"
+    },
+    {
+      "path": "canales/es/catalunya/etv-llobregat-televisio-completo.svg",
+      "source": "logos_canales_tv_svg_pack (1).zip:etv_llobregat_televisio_completo.svg",
+      "sha256": "a5fe32b9b868a227e8f8cc47688d222c24b6150c5f73aeb0e93daee827801458",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "etv-llobregat-televisio-completo"
+    },
+    {
+      "path": "canales/es/general/ib3-global.svg",
+      "source": "logos_canales_tv_svg_pack (1).zip:ib3_global.svg",
+      "sha256": "3f03f937ab0777b31e3ce762c030394ff9272008147d0e84c257f071bf524270",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "ib3-global"
+    },
+    {
+      "path": "canales/es/catalunya/tv-sabadell-valles-horizontal.svg",
+      "source": "logos_canales_tv_svg_pack (1).zip:tv_sabadell_valles_horizontal.svg",
+      "sha256": "58940387584b36d1294000812a5312211a600063b5280ee34313ebf9ceecc30b",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "tv-sabadell-valles-horizontal"
+    },
+    {
+      "path": "canales/es/catalunya/tv-sabadell-valles-circular.svg",
+      "source": "logos_canales_tv_svg_pack (1).zip:tv_sabadell_valles_circular.svg",
+      "sha256": "a95b48bfc8341d3d76f2264a1a57c04f433ba9dee90749551f4a05f823455050",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "tv-sabadell-valles-circular"
+    },
+    {
+      "path": "canales/es/general/veo7.svg",
+      "source": "logos_canales_tv_svg_pack (1).zip:veo7.svg",
+      "sha256": "726f90c339ee445e6bd897a27e577c78322fa88588796e3721107abe95eb5668",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "veo7"
+    },
+    {
+      "path": "canales/es/catalunya/tv-sant-cugat.svg",
+      "source": "logos_canales_tv_svg_pack (1).zip:tv_sant_cugat.svg",
+      "sha256": "2e952ae694d6cc4915667f7bb16cd96e0fc245b27bd13c44b80c88759abcc972",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "tv-sant-cugat"
+    },
+    {
+      "path": "canales/es/general/energy-blanco.png",
+      "source": "Archivo aportado por el usuario",
+      "sha256": "f396649290b9641ddbf297d299072c96a9697e7454b898b53e73a867ab4dcc4b",
+      "kind": "resized",
+      "license": "not-verified",
+      "name": "energy-blanco"
+    },
+    {
+      "path": "canales/es/catalunya/canal4-televisio.svg",
+      "source": "logos_canales_tv_svg_pack (1).zip:canal4_televisio.svg",
+      "sha256": "eb4f28bbff279b28ebc285f56fbdc9fb0fb2c3aee978135141896aab3dbd7a1c",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "canal4-televisio"
+    },
+    {
+      "path": "canales/es/general/realmadrid-television.svg",
+      "source": "logos_canales_tv_svg_pack (1).zip:realmadrid_television.svg",
+      "sha256": "bf1d44ca50569a5c4004b3d0c25295bbda9aca8ff873c0fd70ee56df9cf34810",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "realmadrid-television"
+    },
+    {
+      "path": "canales/es/general/fdf-circular-verde.png",
+      "source": "Archivo aportado por el usuario",
+      "sha256": "575fee4fb0b38c4a2e20b8e38fdb5487b41dbeb9d705efb0f5fb14ae852161a4",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "fdf-circular-verde"
+    },
+    {
+      "path": "canales/es/catalunya/bdn-azul.png",
+      "source": "Archivo aportado por el usuario",
+      "sha256": "991ddc548f5d4796657671107be94de560a83bfebfe6426d812ef7078924c8df",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "bdn-azul"
+    },
+    {
+      "path": "canales/es/catalunya/etv-llobregat-televisio-isotipo.svg",
+      "source": "logos_canales_tv_svg_pack (1).zip:etv_llobregat_televisio_isotipo.svg",
+      "sha256": "408ffe86dbcdbfae6de1359063d49e282da4c3275db3e95a536a9e3f3e7d3b32",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "etv-llobregat-televisio-isotipo"
+    },
+    {
+      "path": "canales/es/general/ib3-circular.png",
+      "source": "Archivo aportado por el usuario",
+      "sha256": "5128331712d9616c244866b68d4e479d79f9333caea6dfbfa163a0b5195fb979",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "ib3-circular"
+    },
+    {
+      "path": "canales/es/catalunya/canal-terrassa.svg",
+      "source": "logos_canales_tv_svg_pack (1).zip:canal_terrassa.svg",
+      "sha256": "9c9209a09e2807c3ee29173b5ccb2f7b5c8235b6ccbba26ee180989aa54a5930",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "canal-terrassa"
     }
   ]
 }

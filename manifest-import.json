@@ -5515,6 +5515,86 @@
       "kind": "original",
       "license": "not-verified",
       "name": "canal-terrassa"
+    },
+    {
+      "path": "canales/es/catalunya/lh-tv-blanco.svg",
+      "source": "logos_tv_svg.zip:01_lh_tv_blanco.svg",
+      "sha256": "4b6b972ff0ad9cefe9b72d9f1a9138d719bd01d85cc8544ecedc3000d23d5039",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "lh-tv-blanco"
+    },
+    {
+      "path": "canales/es/catalunya/lh-tv-margen-blanco.svg",
+      "source": "logos_tv_svg.zip:02_lh_tv_margen_blanco.svg",
+      "sha256": "79d063970f93787ab3f6f4dabc671ca3162f17015e59889cc4def94855fd4129",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "lh-tv-margen-blanco"
+    },
+    {
+      "path": "canales/es/general/telecinco-azul.svg",
+      "source": "logos_tv_svg.zip:03_telecinco_azul.svg",
+      "sha256": "386b760ba72f074ec28dd0378f88aba5ae43afa5ec600ed4ad603e6dbaca1b2e",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "telecinco-azul"
+    },
+    {
+      "path": "canales/es/general/telecinco-uhd-azul.svg",
+      "source": "logos_tv_svg.zip:04_telecinco_uhd_azul.svg",
+      "sha256": "183e6aaedda61e803c4aab9ea5b278be5df06137ecab5999edb69c55caf4307e",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "telecinco-uhd-azul"
+    },
+    {
+      "path": "canales/es/general/lasexta-uhd-blanco.svg",
+      "source": "logos_tv_svg.zip:05_lasexta_uhd_blanco.svg",
+      "sha256": "667a67cab0f02fdbb029c580c16a4817e02f4039e0dd06c70e3d11873a223251",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "lasexta-uhd-blanco"
+    },
+    {
+      "path": "canales/es/general/lasexta-solo.svg",
+      "source": "logos_tv_svg.zip:06_lasexta_solo.svg",
+      "sha256": "1df89546a3549d38acb7e01e0e768ed19e45aa7142fd1ac554a6d1425976b00a",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "lasexta-solo"
+    },
+    {
+      "path": "canales/es/general/a3s-fondo-negro.svg",
+      "source": "logos_tv_svg.zip:07_a3s_fondo_negro.svg",
+      "sha256": "2747f2e93044663866a78ec577c2bcd6a5fd798bfafa8ff7e46fb406fc917c25",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "a3s-fondo-negro"
+    },
+    {
+      "path": "canales/es/general/trece-margen-blanco.svg",
+      "source": "logos_tv_svg.zip:08_trece_margen_blanco.svg",
+      "sha256": "ad68bcbcf47730be2ad1f68fb727d581d954a64daa8419a81de4034716fdf6c2",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "trece-margen-blanco"
+    },
+    {
+      "path": "canales/es/catalunya/logo-z-margen-blanco.svg",
+      "source": "logos_tv_svg.zip:09_logo_z_margen_blanco.svg",
+      "sha256": "33e7c72480def72dae074560405606f9c4cc0c4b67441bdd5c7eccc80c3afd21",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "logo-z-margen-blanco"
+    },
+    {
+      "path": "canales/es/catalunya/tv3-uhd-hd-hdr.svg",
+      "source": "logos_tv_svg.zip:10_tv3_uhd_hd_hdr.svg",
+      "sha256": "230bcacfd9bfd94a381f3a4e215d2f922ddd3a476720fbbc0a3adb4ade91d767",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "tv3-uhd-hd-hdr"
     }
   ]
 }

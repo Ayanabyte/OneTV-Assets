@@ -5595,6 +5595,17 @@
       "kind": "original",
       "license": "not-verified",
       "name": "tv3-uhd-hd-hdr"
+    },
+    {
+      "path": "canales/es/general/boing.svg",
+      "source": "Boing.svg",
+      "sha256": "ff271dad14ed611508262a9a67feedfeae88ba6c08321e7991afd3f0617b7ca2",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "boing",
+      "aliases": [
+        "boing"
+      ]
     }
   ]
 }

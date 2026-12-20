@@ -10,7 +10,9 @@
       "name": "10-cbm",
       "aliases": [
         "10 cbm"
-      ]
+      ],
+      "channelId": "10cbm",
+      "variant": 1
     },
     {
       "path": "canales/es/general/13-tv.svg",
@@ -21,7 +23,9 @@
       "name": "13-tv",
       "aliases": [
         "13 tv"
-      ]
+      ],
+      "channelId": "Trece.es",
+      "variant": 2
     },
     {
       "path": "canales/es/general/1er-logo-tve.svg",
@@ -32,7 +36,9 @@
       "name": "1er-logo-tve",
       "aliases": [
         "1er logo tve"
-      ]
+      ],
+      "channelId": "La1.es",
+      "variant": 2
     },
     {
       "path": "canales/es/general/24h-2026.svg",
@@ -43,7 +49,9 @@
       "name": "24h-2026",
       "aliases": [
         "24h 2026"
-      ]
+      ],
+      "channelId": "24h.es",
+      "variant": 1
     },
     {
       "path": "canales/es/general/40-latino.svg",
@@ -54,7 +62,9 @@
       "name": "40-latino",
       "aliases": [
         "40 latino"
-      ]
+      ],
+      "channelId": "40latino",
+      "variant": 1
     },
     {
       "path": "canales/es/general/7nn-tv.svg",
@@ -65,7 +75,9 @@
       "name": "7nn-tv",
       "aliases": [
         "7nn tv"
-      ]
+      ],
+      "channelId": "7nntv",
+      "variant": 1
     },
     {
       "path": "canales/es/general/7tvrm.svg",
@@ -76,7 +88,9 @@
       "name": "7tvrm",
       "aliases": [
         "7tvrm"
-      ]
+      ],
+      "channelId": "7tvrm",
+      "variant": 1
     },
     {
       "path": "canales/es/general/9kiss-tv.svg",
@@ -87,7 +101,9 @@
       "name": "9kiss-tv",
       "aliases": [
         "9kiss tv"
-      ]
+      ],
+      "channelId": "9kisstv",
+      "variant": 1
     },
     {
       "path": "canales/es/general/amc-break.svg",
@@ -98,7 +114,9 @@
       "name": "amc-break",
       "aliases": [
         "amc break"
-      ]
+      ],
+      "channelId": "amcbreak",
+      "variant": 1
     },
     {
       "path": "canales/es/general/amc-crime.svg",
@@ -109,7 +127,9 @@
       "name": "amc-crime",
       "aliases": [
         "amc crime"
-      ]
+      ],
+      "channelId": "amccrime",
+      "variant": 1
     },
     {
       "path": "canales/es/general/amc-living.svg",
@@ -120,7 +140,9 @@
       "name": "amc-living",
       "aliases": [
         "amc living"
-      ]
+      ],
+      "channelId": "amcliving",
+      "variant": 1
     },
     {
       "path": "canales/es/general/accion-por-movistar-plus+-2022-logo.svg",
@@ -131,7 +153,9 @@
       "name": "accion-por-movistar-plus+-2022-logo",
       "aliases": [
         "accion por movistar plus+ 2022 logo"
-      ]
+      ],
+      "channelId": "AccionM.es",
+      "variant": 1
     },
     {
       "path": "canales/es/general/andalucia-television-logo.svg",
@@ -142,7 +166,9 @@
       "name": "andalucia-television-logo",
       "aliases": [
         "andalucia television logo"
-      ]
+      ],
+      "channelId": "andaluciatelevision",
+      "variant": 1
     },
     {
       "path": "canales/es/general/andalucia-television.svg",
@@ -153,7 +179,9 @@
       "name": "andalucia-television",
       "aliases": [
         "andalucia television"
-      ]
+      ],
+      "channelId": "andaluciatelevision",
+      "variant": 2
     },
     {
       "path": "canales/es/general/antena3old.svg",
@@ -164,7 +192,9 @@
       "name": "antena3old",
       "aliases": [
         "antena3old"
-      ]
+      ],
+      "channelId": "Antena3.es",
+      "variant": 6
     },
     {
       "path": "canales/es/general/antena-3.svg",
@@ -175,7 +205,9 @@
       "name": "antena-3",
       "aliases": [
         "antena 3"
-      ]
+      ],
+      "channelId": "Antena3.es",
+      "variant": 5
     },
     {
       "path": "canales/es/general/antena-3-2025-sin-wordmark.svg",
@@ -186,7 +218,9 @@
       "name": "antena-3-2025-sin-wordmark",
       "aliases": [
         "antena 3 2025 sin wordmark"
-      ]
+      ],
+      "channelId": "Antena3.es",
+      "variant": 2
     },
     {
       "path": "canales/es/general/antena-3-internacional-2025.svg",
@@ -197,7 +231,9 @@
       "name": "antena-3-internacional-2025",
       "aliases": [
         "antena 3 internacional 2025"
-      ]
+      ],
+      "channelId": "a3int",
+      "variant": 1
     },
     {
       "path": "canales/es/general/antena-3-television.svg",
@@ -208,7 +244,9 @@
       "name": "antena-3-television",
       "aliases": [
         "antena 3 television"
-      ]
+      ],
+      "channelId": "Antena3.es",
+      "variant": 4
     },
     {
       "path": "canales/es/general/antena-3-new.svg",
@@ -219,7 +257,9 @@
       "name": "antena-3-new",
       "aliases": [
         "antena 3 new"
-      ]
+      ],
+      "channelId": "Antena3.es",
+      "variant": 3
     },
     {
       "path": "canales/es/general/aragontv.svg",
@@ -230,7 +270,9 @@
       "name": "aragontv",
       "aliases": [
         "aragontv"
-      ]
+      ],
+      "channelId": "AragonTV",
+      "variant": 1
     },
     {
       "path": "canales/es/general/aragontv-2026.svg",
@@ -241,7 +283,9 @@
       "name": "aragontv-2026",
       "aliases": [
         "aragontv 2026"
-      ]
+      ],
+      "channelId": "AragonTV",
+      "variant": 3
     },
     {
       "path": "canales/es/general/aragon-tv-2026.svg",
@@ -252,7 +296,9 @@
       "name": "aragon-tv-2026",
       "aliases": [
         "aragon tv 2026"
-      ]
+      ],
+      "channelId": "AragonTV",
+      "variant": 2
     },
     {
       "path": "canales/es/general/atreserieslogo.svg",
@@ -263,7 +309,9 @@
       "name": "atreserieslogo",
       "aliases": [
         "atreserieslogo"
-      ]
+      ],
+      "channelId": "Atreseries.es",
+      "variant": 1
     },
     {
       "path": "canales/es/general/bemad-2022-logo.svg",
@@ -274,7 +322,9 @@
       "name": "bemad-2022-logo",
       "aliases": [
         "bemad 2022 logo"
-      ]
+      ],
+      "channelId": "BeMad.es",
+      "variant": 2
     },
     {
       "path": "canales/es/general/bemad-icon.svg",
@@ -285,7 +335,9 @@
       "name": "bemad-icon",
       "aliases": [
         "bemad icon"
-      ]
+      ],
+      "channelId": "BeMad.es",
+      "variant": 3
     },
     {
       "path": "canales/es/general/be-mad-tv.svg",
@@ -296,7 +348,9 @@
       "name": "be-mad-tv",
       "aliases": [
         "be mad tv"
-      ]
+      ],
+      "channelId": "BeMad.es",
+      "variant": 1
     },
     {
       "path": "canales/es/general/blip-logo-blip.tv.svg",
@@ -307,7 +361,9 @@
       "name": "blip-logo-blip.tv",
       "aliases": [
         "blip logo blip.tv"
-      ]
+      ],
+      "channelId": "bliplogoblip.tv",
+      "variant": 1
     },
     {
       "path": "canales/es/general/cacvsa-2025.svg",
@@ -318,7 +374,9 @@
       "name": "cacvsa-2025",
       "aliases": [
         "cacvsa 2025"
-      ]
+      ],
+      "channelId": "cacvsa",
+      "variant": 1
     },
     {
       "path": "canales/es/general/calle13-logo.svg",
@@ -329,7 +387,9 @@
       "name": "calle13-logo",
       "aliases": [
         "calle13 logo"
-      ]
+      ],
+      "channelId": "calle13",
+      "variant": 1
     },
     {
       "path": "canales/es/general/canal+-liga.svg",
@@ -340,7 +400,9 @@
       "name": "canal+-liga",
       "aliases": [
         "canal+ liga"
-      ]
+      ],
+      "channelId": "canalplusliga",
+      "variant": 1
     },
     {
       "path": "canales/es/general/canalsur4k.svg",
@@ -351,7 +413,9 @@
       "name": "canalsur4k",
       "aliases": [
         "canalsur4k"
-      ]
+      ],
+      "channelId": "canalsur4k",
+      "variant": 1
     },
     {
       "path": "canales/es/general/canal-10-espana.svg",
@@ -362,7 +426,9 @@
       "name": "canal-10-espana",
       "aliases": [
         "canal 10 espana"
-      ]
+      ],
+      "channelId": "canal10espana",
+      "variant": 1
     },
     {
       "path": "canales/es/general/canal-decasa-logo.svg",
@@ -373,7 +439,9 @@
       "name": "canal-decasa-logo",
       "aliases": [
         "canal decasa logo"
-      ]
+      ],
+      "channelId": "CanalDecasa",
+      "variant": 1
     },
     {
       "path": "canales/es/general/canal-hollywood-2026.svg",
@@ -384,7 +452,9 @@
       "name": "canal-hollywood-2026",
       "aliases": [
         "canal hollywood 2026"
-      ]
+      ],
+      "channelId": "canalhollywood",
+      "variant": 1
     },
     {
       "path": "canales/es/general/canal-taronja-logo.svg",
@@ -395,7 +465,9 @@
       "name": "canal-taronja-logo",
       "aliases": [
         "canal taronja logo"
-      ]
+      ],
+      "channelId": "canaltaronja",
+      "variant": 1
     },
     {
       "path": "canales/es/general/canal-vasco-spain.svg",
@@ -406,7 +478,9 @@
       "name": "canal-vasco-spain",
       "aliases": [
         "canal vasco spain"
-      ]
+      ],
+      "channelId": "canalvasco",
+      "variant": 1
     },
     {
       "path": "canales/es/general/cine-espanol-por-movistar-plus+-2022-logo.svg",
@@ -417,7 +491,9 @@
       "name": "cine-espanol-por-movistar-plus+-2022-logo",
       "aliases": [
         "cine espanol por movistar plus+ 2022 logo"
-      ]
+      ],
+      "channelId": "CineEspanolM.es",
+      "variant": 1
     },
     {
       "path": "canales/es/general/clan-2026.svg",
@@ -428,7 +504,9 @@
       "name": "clan-2026",
       "aliases": [
         "clan 2026"
-      ]
+      ],
+      "channelId": "Clan.es",
+      "variant": 1
     },
     {
       "path": "canales/es/general/cosmo-tv-logo.svg",
@@ -439,7 +517,9 @@
       "name": "cosmo-tv-logo",
       "aliases": [
         "cosmo tv logo"
-      ]
+      ],
+      "channelId": "cosmotv",
+      "variant": 1
     },
     {
       "path": "canales/es/general/cuatro.svg",
@@ -450,7 +530,9 @@
       "name": "cuatro",
       "aliases": [
         "cuatro"
-      ]
+      ],
+      "channelId": "Cuatro.es",
+      "variant": 1
     },
     {
       "path": "canales/es/general/cuatrohd.svg",
@@ -461,7 +543,9 @@
       "name": "cuatrohd",
       "aliases": [
         "cuatrohd"
-      ]
+      ],
+      "channelId": "Cuatro.es",
+      "variant": 5
     },
     {
       "path": "canales/es/general/cuatro-circulo.svg",
@@ -472,7 +556,9 @@
       "name": "cuatro-circulo",
       "aliases": [
         "cuatro circulo"
-      ]
+      ],
+      "channelId": "Cuatro.es",
+      "variant": 2
     },
     {
       "path": "canales/es/general/cuatro-icon.svg",
@@ -483,7 +569,9 @@
       "name": "cuatro-icon",
       "aliases": [
         "cuatro icon"
-      ]
+      ],
+      "channelId": "Cuatro.es",
+      "variant": 3
     },
     {
       "path": "canales/es/general/cuatro-logo.svg",
@@ -494,7 +582,9 @@
       "name": "cuatro-logo",
       "aliases": [
         "cuatro logo"
-      ]
+      ],
+      "channelId": "Cuatro.es",
+      "variant": 4
     },
     {
       "path": "canales/es/general/dkiss.svg",
@@ -505,7 +595,9 @@
       "name": "dkiss",
       "aliases": [
         "dkiss"
-      ]
+      ],
+      "channelId": "DKiss.es",
+      "variant": 1
     },
     {
       "path": "canales/es/general/dmax-black.svg",
@@ -516,7 +608,9 @@
       "name": "dmax-black",
       "aliases": [
         "dmax black"
-      ]
+      ],
+      "channelId": "DMax.es",
+      "variant": 3
     },
     {
       "path": "canales/es/general/dmax-spain-2023-logo.svg",
@@ -527,7 +621,9 @@
       "name": "dmax-spain-2023-logo",
       "aliases": [
         "dmax spain 2023 logo"
-      ]
+      ],
+      "channelId": "DMax.es",
+      "variant": 4
     },
     {
       "path": "canales/es/general/dm-logo-rgb.svg",
@@ -538,7 +634,9 @@
       "name": "dm-logo-rgb",
       "aliases": [
         "dm logo rgb"
-      ]
+      ],
+      "channelId": "dmlogorgb",
+      "variant": 1
     },
     {
       "path": "canales/es/general/dmax-espana.svg",
@@ -549,7 +647,9 @@
       "name": "dmax-espana",
       "aliases": [
         "dmax espana"
-      ]
+      ],
+      "channelId": "DMax.es",
+      "variant": 1
     },
     {
       "path": "canales/es/general/diario-red-logo.svg",
@@ -560,7 +660,9 @@
       "name": "diario-red-logo",
       "aliases": [
         "diario red logo"
-      ]
+      ],
+      "channelId": "diariored",
+      "variant": 1
     },
     {
       "path": "canales/es/general/divinity.svg",
@@ -571,7 +673,9 @@
       "name": "divinity",
       "aliases": [
         "divinity"
-      ]
+      ],
+      "channelId": "Divinity.es",
+      "variant": 1
     },
     {
       "path": "canales/es/general/divinity-circulo.svg",
@@ -582,7 +686,9 @@
       "name": "divinity-circulo",
       "aliases": [
         "divinity circulo"
-      ]
+      ],
+      "channelId": "Divinity.es",
+      "variant": 2
     },
     {
       "path": "canales/es/general/eitb-musika-spain.svg",
@@ -593,7 +699,9 @@
       "name": "eitb-musika-spain",
       "aliases": [
         "eitb musika spain"
-      ]
+      ],
+      "channelId": "eitbmusika",
+      "variant": 1
     },
     {
       "path": "canales/es/general/etb1-2022-logo.svg",
@@ -604,7 +712,9 @@
       "name": "etb1-2022-logo",
       "aliases": [
         "etb1 2022 logo"
-      ]
+      ],
+      "channelId": "etb1",
+      "variant": 1
     },
     {
       "path": "canales/es/general/etb1-spain.svg",
@@ -615,7 +725,9 @@
       "name": "etb1-spain",
       "aliases": [
         "etb1 spain"
-      ]
+      ],
+      "channelId": "etb1spain",
+      "variant": 1
     },
     {
       "path": "canales/es/general/etb2-2022-logo.svg",
@@ -626,7 +738,9 @@
       "name": "etb2-2022-logo",
       "aliases": [
         "etb2 2022 logo"
-      ]
+      ],
+      "channelId": "etb2",
+      "variant": 1
     },
     {
       "path": "canales/es/general/etb2-spain.svg",
@@ -637,7 +751,9 @@
       "name": "etb2-spain",
       "aliases": [
         "etb2 spain"
-      ]
+      ],
+      "channelId": "etb2spain",
+      "variant": 1
     },
     {
       "path": "canales/es/general/etb3-2022-logo.svg",
@@ -648,7 +764,9 @@
       "name": "etb3-2022-logo",
       "aliases": [
         "etb3 2022 logo"
-      ]
+      ],
+      "channelId": "etb3",
+      "variant": 1
     },
     {
       "path": "canales/es/general/etb3-spain.svg",
@@ -659,7 +777,9 @@
       "name": "etb3-spain",
       "aliases": [
         "etb3 spain"
-      ]
+      ],
+      "channelId": "etb3spain",
+      "variant": 1
     },
     {
       "path": "canales/es/general/etb4-2022-logo.svg",
@@ -670,7 +790,9 @@
       "name": "etb4-2022-logo",
       "aliases": [
         "etb4 2022 logo"
-      ]
+      ],
+      "channelId": "etb4",
+      "variant": 1
     },
     {
       "path": "canales/es/general/etb4-spain.svg",
@@ -681,7 +803,9 @@
       "name": "etb4-spain",
       "aliases": [
         "etb4 spain"
-      ]
+      ],
+      "channelId": "etb4spain",
+      "variant": 1
     },
     {
       "path": "canales/es/general/etbsat-spain.svg",
@@ -692,7 +816,9 @@
       "name": "etbsat-spain",
       "aliases": [
         "etbsat spain"
-      ]
+      ],
+      "channelId": "etbsat",
+      "variant": 1
     },
     {
       "path": "canales/es/general/etb-basque-2022-logo.svg",
@@ -703,7 +829,9 @@
       "name": "etb-basque-2022-logo",
       "aliases": [
         "etb basque 2022 logo"
-      ]
+      ],
+      "channelId": "etbbasque",
+      "variant": 1
     },
     {
       "path": "canales/es/general/energy.svg",
@@ -714,7 +842,9 @@
       "name": "energy",
       "aliases": [
         "energy"
-      ]
+      ],
+      "channelId": "Energy.es",
+      "variant": 2
     },
     {
       "path": "canales/es/general/euskadi-irratia-spain.svg",
@@ -725,7 +855,9 @@
       "name": "euskadi-irratia-spain",
       "aliases": [
         "euskadi irratia spain"
-      ]
+      ],
+      "channelId": "euskadiirratia",
+      "variant": 1
     },
     {
       "path": "canales/es/general/factoria-de-ficcion.svg",
@@ -736,7 +868,9 @@
       "name": "factoria-de-ficcion",
       "aliases": [
         "factoria de ficcion"
-      ]
+      ],
+      "channelId": "FDF.es",
+      "variant": 3
     },
     {
       "path": "canales/es/general/factoria-de-ficcion-5eec423b.svg",
@@ -747,7 +881,9 @@
       "name": "factoria-de-ficcion-5eec423b",
       "aliases": [
         "factoria de ficcion 5eec423b"
-      ]
+      ],
+      "channelId": "FDF.es",
+      "variant": 2
     },
     {
       "path": "canales/es/general/flooxer-logo.svg",
@@ -758,7 +894,9 @@
       "name": "flooxer-logo",
       "aliases": [
         "flooxer logo"
-      ]
+      ],
+      "channelId": "flooxer",
+      "variant": 1
     },
     {
       "path": "canales/es/general/futbolreplay.svg",
@@ -769,7 +907,9 @@
       "name": "futbolreplay",
       "aliases": [
         "futbolreplay"
-      ]
+      ],
+      "channelId": "futbolreplay",
+      "variant": 1
     },
     {
       "path": "canales/es/general/gol-play.svg",
@@ -780,7 +920,9 @@
       "name": "gol-play",
       "aliases": [
         "gol play"
-      ]
+      ],
+      "channelId": "GolPlay.es",
+      "variant": 1
     },
     {
       "path": "canales/es/general/hit-tv-logo.svg",
@@ -791,7 +933,9 @@
       "name": "hit-tv-logo",
       "aliases": [
         "hit tv logo"
-      ]
+      ],
+      "channelId": "HitTV",
+      "variant": 1
     },
     {
       "path": "canales/es/general/hwd-hd-logo.svg",
@@ -802,7 +946,9 @@
       "name": "hwd-hd-logo",
       "aliases": [
         "hwd hd logo"
-      ]
+      ],
+      "channelId": "hwdhd",
+      "variant": 1
     },
     {
       "path": "canales/es/general/hwd-logo.svg",
@@ -813,7 +959,9 @@
       "name": "hwd-logo",
       "aliases": [
         "hwd logo"
-      ]
+      ],
+      "channelId": "hwd",
+      "variant": 1
     },
     {
       "path": "canales/es/general/herqles-logo.svg",
@@ -824,7 +972,9 @@
       "name": "herqles-logo",
       "aliases": [
         "herqles logo"
-      ]
+      ],
+      "channelId": "herqles",
+      "variant": 1
     },
     {
       "path": "canales/es/general/ib3.svg",
@@ -835,7 +985,9 @@
       "name": "ib3",
       "aliases": [
         "ib3"
-      ]
+      ],
+      "channelId": "IB3.cat",
+      "variant": 3
     },
     {
       "path": "canales/es/general/kiss.svg",
@@ -846,7 +998,9 @@
       "name": "kiss",
       "aliases": [
         "kiss"
-      ]
+      ],
+      "channelId": "kiss",
+      "variant": 1
     },
     {
       "path": "canales/es/general/lasexta3.svg",
@@ -857,7 +1011,9 @@
       "name": "lasexta3",
       "aliases": [
         "lasexta3"
-      ]
+      ],
+      "channelId": "lasexta3",
+      "variant": 1
     },
     {
       "path": "canales/es/general/lasexta-8-m.svg",
@@ -868,7 +1024,9 @@
       "name": "lasexta-8-m",
       "aliases": [
         "lasexta 8 m"
-      ]
+      ],
+      "channelId": "LaSexta.es",
+      "variant": 3
     },
     {
       "path": "canales/es/general/lasexta-orgullo.svg",
@@ -879,7 +1037,9 @@
       "name": "lasexta-orgullo",
       "aliases": [
         "lasexta orgullo"
-      ]
+      ],
+      "channelId": "LaSexta.es",
+      "variant": 4
     },
     {
       "path": "canales/es/general/la-1-2026.svg",
@@ -890,7 +1050,9 @@
       "name": "la-1-2026",
       "aliases": [
         "la 1 2026"
-      ]
+      ],
+      "channelId": "La1.es",
+      "variant": 1
     },
     {
       "path": "canales/es/general/la-1-uhd-logo-2026.svg",
@@ -901,7 +1063,9 @@
       "name": "la-1-uhd-logo-2026",
       "aliases": [
         "la 1 uhd logo 2026"
-      ]
+      ],
+      "channelId": "la14k",
+      "variant": 1
     },
     {
       "path": "canales/es/general/la-2-2026.svg",
@@ -912,7 +1076,9 @@
       "name": "la-2-2026",
       "aliases": [
         "la 2 2026"
-      ]
+      ],
+      "channelId": "La2.es",
+      "variant": 1
     },
     {
       "path": "canales/es/general/la-sexta.svg",
@@ -923,7 +1089,9 @@
       "name": "la-sexta",
       "aliases": [
         "la sexta"
-      ]
+      ],
+      "channelId": "LaSexta.es",
+      "variant": 1
     },
     {
       "path": "canales/es/general/la-sexta-a3m.svg",
@@ -934,7 +1102,9 @@
       "name": "la-sexta-a3m",
       "aliases": [
         "la sexta a3m"
-      ]
+      ],
+      "channelId": "LaSexta.es",
+      "variant": 2
     },
     {
       "path": "canales/es/general/la-septima.svg",
@@ -945,7 +1115,9 @@
       "name": "la-septima",
       "aliases": [
         "la septima"
-      ]
+      ],
+      "channelId": "laseptima",
+      "variant": 1
     },
     {
       "path": "canales/es/general/log-7rm-tv.svg",
@@ -956,7 +1128,9 @@
       "name": "log-7rm-tv",
       "aliases": [
         "log 7rm tv"
-      ]
+      ],
+      "channelId": "log7rmtv",
+      "variant": 1
     },
     {
       "path": "canales/es/general/logo+tvg.svg",
@@ -967,7 +1141,9 @@
       "name": "logo+tvg",
       "aliases": [
         "logo+tvg"
-      ]
+      ],
+      "channelId": "logoplustvg",
+      "variant": 1
     },
     {
       "path": "canales/es/general/logo-bom.svg",
@@ -978,7 +1154,9 @@
       "name": "logo-bom",
       "aliases": [
         "logo bom"
-      ]
+      ],
+      "channelId": "bom",
+      "variant": 1
     },
     {
       "path": "canales/es/general/logo-canal-red.svg",
@@ -989,7 +1167,9 @@
       "name": "logo-canal-red",
       "aliases": [
         "logo canal red"
-      ]
+      ],
+      "channelId": "CanalRed",
+      "variant": 1
     },
     {
       "path": "canales/es/general/logo-squirreltv.svg",
@@ -1000,7 +1180,9 @@
       "name": "logo-squirreltv",
       "aliases": [
         "logo squirreltv"
-      ]
+      ],
+      "channelId": "Squirrel.es",
+      "variant": 2
     },
     {
       "path": "canales/es/general/logo-antena-3-2025-blanco.svg",
@@ -1011,7 +1193,9 @@
       "name": "logo-antena-3-2025-blanco",
       "aliases": [
         "logo antena 3 2025 blanco"
-      ]
+      ],
+      "channelId": "Antena3.es",
+      "variant": 8
     },
     {
       "path": "canales/es/general/logo-antena-3-2025-naranja.svg",
@@ -1022,7 +1206,9 @@
       "name": "logo-antena-3-2025-naranja",
       "aliases": [
         "logo antena 3 2025 naranja"
-      ]
+      ],
+      "channelId": "Antena3.es",
+      "variant": 1
     },
     {
       "path": "canales/es/general/logo-antena-3-2025-blanco-sin-wordmark.svg",
@@ -1033,7 +1219,9 @@
       "name": "logo-antena-3-2025-blanco-sin-wordmark",
       "aliases": [
         "logo antena 3 2025 blanco sin wordmark"
-      ]
+      ],
+      "channelId": "Antena3.es",
+      "variant": 7
     },
     {
       "path": "canales/es/general/logo-boomerangtv.svg",
@@ -1044,7 +1232,9 @@
       "name": "logo-boomerangtv",
       "aliases": [
         "logo boomerangtv"
-      ]
+      ],
+      "channelId": "boomerangtv",
+      "variant": 1
     },
     {
       "path": "canales/es/general/logo-cyl7.svg",
@@ -1055,7 +1245,9 @@
       "name": "logo-cyl7",
       "aliases": [
         "logo cyl7"
-      ]
+      ],
+      "channelId": "cyl7",
+      "variant": 1
     },
     {
       "path": "canales/es/general/logo-cyl8.svg",
@@ -1066,7 +1258,9 @@
       "name": "logo-cyl8",
       "aliases": [
         "logo cyl8"
-      ]
+      ],
+      "channelId": "cyl8",
+      "variant": 1
     },
     {
       "path": "canales/es/general/logo-cyltv.svg",
@@ -1077,7 +1271,9 @@
       "name": "logo-cyltv",
       "aliases": [
         "logo cyltv"
-      ]
+      ],
+      "channelId": "cyltv",
+      "variant": 1
     },
     {
       "path": "canales/es/general/logo-canal-extremadura-2026-completo.svg",
@@ -1088,7 +1284,9 @@
       "name": "logo-canal-extremadura-2026-completo",
       "aliases": [
         "logo canal extremadura 2026 completo"
-      ]
+      ],
+      "channelId": "canalextremadura2026completo",
+      "variant": 1
     },
     {
       "path": "canales/es/general/logo-canal-red-3606247b.svg",
@@ -1099,7 +1297,9 @@
       "name": "logo-canal-red-3606247b",
       "aliases": [
         "logo canal red 3606247b"
-      ]
+      ],
+      "channelId": "CanalRed",
+      "variant": 2
     },
     {
       "path": "canales/es/general/logo-circuit-catala-tve.svg",
@@ -1110,7 +1310,9 @@
       "name": "logo-circuit-catala-tve",
       "aliases": [
         "logo circuit catala tve"
-      ]
+      ],
+      "channelId": "circuitcatalatve",
+      "variant": 1
     },
     {
       "path": "canales/es/general/logo-grupo-castilla-y-leon-television.svg",
@@ -1121,7 +1323,9 @@
       "name": "logo-grupo-castilla-y-leon-television",
       "aliases": [
         "logo grupo castilla y leon television"
-      ]
+      ],
+      "channelId": "grupocastillayleontelevision",
+      "variant": 1
     },
     {
       "path": "canales/es/general/logo-la-1.svg",
@@ -1132,7 +1336,9 @@
       "name": "logo-la-1",
       "aliases": [
         "logo la 1"
-      ]
+      ],
+      "channelId": "La1.es",
+      "variant": 3
     },
     {
       "path": "canales/es/general/logo-la-2.svg",
@@ -1143,7 +1349,9 @@
       "name": "logo-la-2",
       "aliases": [
         "logo la 2"
-      ]
+      ],
+      "channelId": "La2.es",
+      "variant": 2
     },
     {
       "path": "canales/es/general/logo-la-8.svg",
@@ -1154,7 +1362,9 @@
       "name": "logo-la-8",
       "aliases": [
         "logo la 8"
-      ]
+      ],
+      "channelId": "la8",
+      "variant": 1
     },
     {
       "path": "canales/es/general/logo-rtvcyl.svg",
@@ -1165,7 +1375,9 @@
       "name": "logo-rtvcyl",
       "aliases": [
         "logo rtvcyl"
-      ]
+      ],
+      "channelId": "rtvcyl",
+      "variant": 1
     },
     {
       "path": "canales/es/general/logo-rtve.svg",
@@ -1176,7 +1388,9 @@
       "name": "logo-rtve",
       "aliases": [
         "logo rtve"
-      ]
+      ],
+      "channelId": "rtve",
+      "variant": 1
     },
     {
       "path": "canales/es/general/logo-tve-4k.svg",
@@ -1187,7 +1401,9 @@
       "name": "logo-tve-4k",
       "aliases": [
         "logo tve 4k"
-      ]
+      ],
+      "channelId": "tve4k",
+      "variant": 1
     },
     {
       "path": "canales/es/general/logo-tve-internacional.svg",
@@ -1198,7 +1414,9 @@
       "name": "logo-tve-internacional",
       "aliases": [
         "logo tve internacional"
-      ]
+      ],
+      "channelId": "tveinternacional",
+      "variant": 1
     },
     {
       "path": "canales/es/general/logo-telecinco.svg",
@@ -1209,7 +1427,9 @@
       "name": "logo-telecinco",
       "aliases": [
         "logo telecinco"
-      ]
+      ],
+      "channelId": "Telecinco.es",
+      "variant": 2
     },
     {
       "path": "canales/es/general/logo-de-television-canaria.svg",
@@ -1220,7 +1440,9 @@
       "name": "logo-de-television-canaria",
       "aliases": [
         "logo de television canaria"
-      ]
+      ],
+      "channelId": "detelevisioncanaria",
+      "variant": 1
     },
     {
       "path": "canales/es/general/logo-del-ente-publico-radio-television-canaria.svg",
@@ -1231,7 +1453,9 @@
       "name": "logo-del-ente-publico-radio-television-canaria",
       "aliases": [
         "logo del ente publico radio television canaria"
-      ]
+      ],
+      "channelId": "delentepublicoradiotelevisioncanaria",
+      "variant": 1
     },
     {
       "path": "canales/es/general/logotipo-etb1.svg",
@@ -1242,7 +1466,9 @@
       "name": "logotipo-etb1",
       "aliases": [
         "logotipo etb1"
-      ]
+      ],
+      "channelId": "logotipoetb1",
+      "variant": 1
     },
     {
       "path": "canales/es/general/logotipo-etb2.svg",
@@ -1253,7 +1479,9 @@
       "name": "logotipo-etb2",
       "aliases": [
         "logotipo etb2"
-      ]
+      ],
+      "channelId": "logotipoetb2",
+      "variant": 1
     },
     {
       "path": "canales/es/general/logotipo-etb3.svg",
@@ -1264,7 +1492,9 @@
       "name": "logotipo-etb3",
       "aliases": [
         "logotipo etb3"
-      ]
+      ],
+      "channelId": "logotipoetb3",
+      "variant": 1
     },
     {
       "path": "canales/es/general/logotipo-de-canal-4-navarra.svg",
@@ -1275,7 +1505,9 @@
       "name": "logotipo-de-canal-4-navarra",
       "aliases": [
         "logotipo de canal 4 navarra"
-      ]
+      ],
+      "channelId": "canal4navarra",
+      "variant": 1
     },
     {
       "path": "canales/es/general/logotipo-de-cuatro.svg",
@@ -1286,7 +1518,9 @@
       "name": "logotipo-de-cuatro",
       "aliases": [
         "logotipo de cuatro"
-      ]
+      ],
+      "channelId": "Cuatro.es",
+      "variant": 6
     },
     {
       "path": "canales/es/general/mega.svg",
@@ -1297,7 +1531,9 @@
       "name": "mega",
       "aliases": [
         "mega"
-      ]
+      ],
+      "channelId": "Mega.es",
+      "variant": 1
     },
     {
       "path": "canales/es/general/marca-tv.svg",
@@ -1308,7 +1544,9 @@
       "name": "marca-tv",
       "aliases": [
         "marca tv"
-      ]
+      ],
+      "channelId": "marcatv",
+      "variant": 1
     },
     {
       "path": "canales/es/general/navarra-television-logo.svg",
@@ -1319,7 +1557,9 @@
       "name": "navarra-television-logo",
       "aliases": [
         "navarra television logo"
-      ]
+      ],
+      "channelId": "navarratelevision",
+      "variant": 1
     },
     {
       "path": "canales/es/general/neox.svg",
@@ -1330,7 +1570,9 @@
       "name": "neox",
       "aliases": [
         "neox"
-      ]
+      ],
+      "channelId": "Neox.es",
+      "variant": 1
     },
     {
       "path": "canales/es/general/neox-2023-logo.svg",
@@ -1341,7 +1583,9 @@
       "name": "neox-2023-logo",
       "aliases": [
         "neox 2023 logo"
-      ]
+      ],
+      "channelId": "Neox.es",
+      "variant": 2
     },
     {
       "path": "canales/es/general/nou-24.svg",
@@ -1352,7 +1596,9 @@
       "name": "nou-24",
       "aliases": [
         "nou 24"
-      ]
+      ],
+      "channelId": "nou24",
+      "variant": 1
     },
     {
       "path": "canales/es/general/nou-hd.svg",
@@ -1363,7 +1609,9 @@
       "name": "nou-hd",
       "aliases": [
         "nou hd"
-      ]
+      ],
+      "channelId": "nouhd",
+      "variant": 1
     },
     {
       "path": "canales/es/general/nou-televisio.svg",
@@ -1374,7 +1622,9 @@
       "name": "nou-televisio",
       "aliases": [
         "nou televisio"
-      ]
+      ],
+      "channelId": "noutelevisio",
+      "variant": 1
     },
     {
       "path": "canales/es/general/nova.svg",
@@ -1385,7 +1635,9 @@
       "name": "nova",
       "aliases": [
         "nova"
-      ]
+      ],
+      "channelId": "Nova.es",
+      "variant": 1
     },
     {
       "path": "canales/es/general/nuevo-logo-de-antena-3-internacional-en-2025.svg",
@@ -1396,7 +1648,9 @@
       "name": "nuevo-logo-de-antena-3-internacional-en-2025",
       "aliases": [
         "nuevo logo de antena 3 internacional en 2025"
-      ]
+      ],
+      "channelId": "nuevologodeantena3internacionalen2025",
+      "variant": 1
     },
     {
       "path": "canales/es/general/nuevo-logo-de-antena-3-uhd-en-2026.svg",
@@ -1407,7 +1661,9 @@
       "name": "nuevo-logo-de-antena-3-uhd-en-2026",
       "aliases": [
         "nuevo logo de antena 3 uhd en 2026"
-      ]
+      ],
+      "channelId": "Antena3.es",
+      "variant": 9
     },
     {
       "path": "canales/es/general/nuevo-logo-de-la-sexta-uhd-en-2026.svg",
@@ -1418,7 +1674,9 @@
       "name": "nuevo-logo-de-la-sexta-uhd-en-2026",
       "aliases": [
         "nuevo logo de la sexta uhd en 2026"
-      ]
+      ],
+      "channelId": "LaSexta.es",
+      "variant": 7
     },
     {
       "path": "canales/es/general/nuevo-logo-de-squirrel-2-en-2026.svg",
@@ -1429,7 +1687,9 @@
       "name": "nuevo-logo-de-squirrel-2-en-2026",
       "aliases": [
         "nuevo logo de squirrel 2 en 2026"
-      ]
+      ],
+      "channelId": "Squirrel2.es",
+      "variant": 1
     },
     {
       "path": "canales/es/general/nuevo-logo-de-tdp-tve-uhd-en-2026.svg",
@@ -1440,7 +1700,9 @@
       "name": "nuevo-logo-de-tdp-tve-uhd-en-2026",
       "aliases": [
         "nuevo logo de tdp tve uhd en 2026"
-      ]
+      ],
+      "channelId": "Tdp.es",
+      "variant": 2
     },
     {
       "path": "canales/es/general/nuevo-logo-de-telecinco-uhd-en-2026.svg",
@@ -1451,7 +1713,9 @@
       "name": "nuevo-logo-de-telecinco-uhd-en-2026",
       "aliases": [
         "nuevo logo de telecinco uhd en 2026"
-      ]
+      ],
+      "channelId": "Telecinco.es",
+      "variant": 3
     },
     {
       "path": "canales/es/general/punt2.svg",
@@ -1462,7 +1726,9 @@
       "name": "punt2",
       "aliases": [
         "punt2"
-      ]
+      ],
+      "channelId": "punt2",
+      "variant": 1
     },
     {
       "path": "canales/es/general/radio-television-madrid.svg",
@@ -1473,7 +1739,9 @@
       "name": "radio-television-madrid",
       "aliases": [
         "radio television madrid"
-      ]
+      ],
+      "channelId": "radiotelevisionmadrid",
+      "variant": 1
     },
     {
       "path": "canales/es/general/rtvceuta.svg",
@@ -1484,7 +1752,9 @@
       "name": "rtvceuta",
       "aliases": [
         "rtvceuta"
-      ]
+      ],
+      "channelId": "rtvceuta",
+      "variant": 1
     },
     {
       "path": "canales/es/general/siete.svg",
@@ -1495,7 +1765,9 @@
       "name": "siete",
       "aliases": [
         "siete"
-      ]
+      ],
+      "channelId": "siete",
+      "variant": 1
     },
     {
       "path": "canales/es/general/sociedad-gestora-de-television-net-tv.svg",
@@ -1506,7 +1778,9 @@
       "name": "sociedad-gestora-de-television-net-tv",
       "aliases": [
         "sociedad gestora de television net tv"
-      ]
+      ],
+      "channelId": "sociedadgestoradetelevisionnettv",
+      "variant": 1
     },
     {
       "path": "canales/es/general/squirel-media-logo.svg",
@@ -1517,7 +1791,9 @@
       "name": "squirel-media-logo",
       "aliases": [
         "squirel media logo"
-      ]
+      ],
+      "channelId": "squirelmedia",
+      "variant": 1
     },
     {
       "path": "canales/es/general/squirrel-capital-logo.svg",
@@ -1528,7 +1804,9 @@
       "name": "squirrel-capital-logo",
       "aliases": [
         "squirrel capital logo"
-      ]
+      ],
+      "channelId": "squirrelcapital",
+      "variant": 1
     },
     {
       "path": "canales/es/general/squirrel-tv-logo.svg",
@@ -1539,7 +1817,9 @@
       "name": "squirrel-tv-logo",
       "aliases": [
         "squirrel tv logo"
-      ]
+      ],
+      "channelId": "Squirrel.es",
+      "variant": 1
     },
     {
       "path": "canales/es/general/tdp-2026.svg",
@@ -1550,7 +1830,9 @@
       "name": "tdp-2026",
       "aliases": [
         "tdp 2026"
-      ]
+      ],
+      "channelId": "Tdp.es",
+      "variant": 1
     },
     {
       "path": "canales/es/general/ten-2024-logo.svg",
@@ -1561,7 +1843,9 @@
       "name": "ten-2024-logo",
       "aliases": [
         "ten 2024 logo"
-      ]
+      ],
+      "channelId": "Ten.es",
+      "variant": 1
     },
     {
       "path": "canales/es/general/tve.svg",
@@ -1572,7 +1856,9 @@
       "name": "tve",
       "aliases": [
         "tve"
-      ]
+      ],
+      "channelId": "tve",
+      "variant": 1
     },
     {
       "path": "canales/es/general/tve1-logo.svg",
@@ -1583,7 +1869,9 @@
       "name": "tve1-logo",
       "aliases": [
         "tve1 logo"
-      ]
+      ],
+      "channelId": "La1.es",
+      "variant": 6
     },
     {
       "path": "canales/es/general/tve-hd-logo.svg",
@@ -1594,7 +1882,9 @@
       "name": "tve-hd-logo",
       "aliases": [
         "tve hd logo"
-      ]
+      ],
+      "channelId": "La1.es",
+      "variant": 5
     },
     {
       "path": "canales/es/general/tve-hd-alt-logo.svg",
@@ -1605,7 +1895,9 @@
       "name": "tve-hd-alt-logo",
       "aliases": [
         "tve hd alt logo"
-      ]
+      ],
+      "channelId": "La1.es",
+      "variant": 4
     },
     {
       "path": "canales/es/general/tve-internacional-2026.svg",
@@ -1616,7 +1908,9 @@
       "name": "tve-internacional-2026",
       "aliases": [
         "tve internacional 2026"
-      ]
+      ],
+      "channelId": "tveinternacional2026",
+      "variant": 1
     },
     {
       "path": "canales/es/general/tv-ripolles-logo.svg",
@@ -1627,7 +1921,9 @@
       "name": "tv-ripolles-logo",
       "aliases": [
         "tv ripolles logo"
-      ]
+      ],
+      "channelId": "tvripolles",
+      "variant": 1
     },
     {
       "path": "canales/es/general/tac-12-logo.svg",
@@ -1638,7 +1934,9 @@
       "name": "tac-12-logo",
       "aliases": [
         "tac 12 logo"
-      ]
+      ],
+      "channelId": "tac12",
+      "variant": 1
     },
     {
       "path": "canales/es/general/telemadrid.svg",
@@ -1649,7 +1947,9 @@
       "name": "telemadrid",
       "aliases": [
         "telemadrid"
-      ]
+      ],
+      "channelId": "Telemadrid",
+      "variant": 1
     },
     {
       "path": "canales/es/general/telecinco.svg",
@@ -1660,7 +1960,9 @@
       "name": "telecinco",
       "aliases": [
         "telecinco"
-      ]
+      ],
+      "channelId": "Telecinco.es",
+      "variant": 6
     },
     {
       "path": "canales/es/general/telecinco2.svg",
@@ -1671,7 +1973,9 @@
       "name": "telecinco2",
       "aliases": [
         "telecinco2"
-      ]
+      ],
+      "channelId": "telecinco2",
+      "variant": 1
     },
     {
       "path": "canales/es/general/telecinco-2.svg",
@@ -1682,7 +1986,9 @@
       "name": "telecinco-2",
       "aliases": [
         "telecinco 2"
-      ]
+      ],
+      "channelId": "telecinco2",
+      "variant": 2
     },
     {
       "path": "canales/es/general/telecinco-2024-logo.svg",
@@ -1693,7 +1999,9 @@
       "name": "telecinco-2024-logo",
       "aliases": [
         "telecinco 2024 logo"
-      ]
+      ],
+      "channelId": "Telecinco.es",
+      "variant": 1
     },
     {
       "path": "canales/es/general/telemadrid-logo.svg",
@@ -1704,7 +2012,9 @@
       "name": "telemadrid-logo",
       "aliases": [
         "telemadrid logo"
-      ]
+      ],
+      "channelId": "Telemadrid",
+      "variant": 2
     },
     {
       "path": "canales/es/general/television-melilla.svg",
@@ -1715,7 +2025,9 @@
       "name": "television-melilla",
       "aliases": [
         "television melilla"
-      ]
+      ],
+      "channelId": "televisionmelilla",
+      "variant": 1
     },
     {
       "path": "canales/es/general/television-de-galicia-logo.svg",
@@ -1726,7 +2038,9 @@
       "name": "television-de-galicia-logo",
       "aliases": [
         "television de galicia logo"
-      ]
+      ],
+      "channelId": "televisiondegalicia",
+      "variant": 1
     },
     {
       "path": "canales/es/general/ten.svg",
@@ -1737,7 +2051,9 @@
       "name": "ten",
       "aliases": [
         "ten"
-      ]
+      ],
+      "channelId": "Ten.es",
+      "variant": 2
     },
     {
       "path": "canales/es/general/trece.svg",
@@ -1748,7 +2064,9 @@
       "name": "trece",
       "aliases": [
         "trece"
-      ]
+      ],
+      "channelId": "Trece.es",
+      "variant": 1
     },
     {
       "path": "canales/es/general/veo7-2025.svg",
@@ -1759,7 +2077,9 @@
       "name": "veo7-2025",
       "aliases": [
         "veo7 2025"
-      ]
+      ],
+      "channelId": "Veo7.es",
+      "variant": 2
     },
     {
       "path": "canales/es/general/veo-television.svg",
@@ -1770,7 +2090,9 @@
       "name": "veo-television",
       "aliases": [
         "veo television"
-      ]
+      ],
+      "channelId": "veotelevision",
+      "variant": 1
     },
     {
       "path": "canales/es/general/vintv-logo.svg",
@@ -1781,7 +2103,9 @@
       "name": "vintv-logo",
       "aliases": [
         "vintv logo"
-      ]
+      ],
+      "channelId": "vintv",
+      "variant": 1
     },
     {
       "path": "canales/es/general/vertice-360-logo.svg",
@@ -1792,7 +2116,9 @@
       "name": "vertice-360-logo",
       "aliases": [
         "vertice 360 logo"
-      ]
+      ],
+      "channelId": "vertice360",
+      "variant": 1
     },
     {
       "path": "canales/es/movistar/0-movistar+.svg",
@@ -1803,7 +2129,9 @@
       "name": "0-movistar+",
       "aliases": [
         "0 movistar+"
-      ]
+      ],
+      "channelId": "0movistarplus",
+      "variant": 1
     },
     {
       "path": "canales/es/movistar/0-por-movistar-plus+-2022-logo.svg",
@@ -1814,7 +2142,9 @@
       "name": "0-por-movistar-plus+-2022-logo",
       "aliases": [
         "0 por movistar plus+ 2022 logo"
-      ]
+      ],
+      "channelId": "0pormovistarplusplus",
+      "variant": 1
     },
     {
       "path": "canales/es/movistar/accion-por-movistar-plus+-2022-logo.svg",
@@ -1825,7 +2155,9 @@
       "name": "accion-por-movistar-plus+-2022-logo",
       "aliases": [
         "accion por movistar plus+ 2022 logo"
-      ]
+      ],
+      "channelId": "AccionM.es",
+      "variant": 2
     },
     {
       "path": "canales/es/movistar/accion-por-movistar-plus+-2023-logo.svg",
@@ -1836,7 +2168,9 @@
       "name": "accion-por-movistar-plus+-2023-logo",
       "aliases": [
         "accion por movistar plus+ 2023 logo"
-      ]
+      ],
+      "channelId": "AccionM.es",
+      "variant": 3
     },
     {
       "path": "canales/es/movistar/cine-espanol-por-movistar-plus+-2022-logo.svg",
@@ -1847,7 +2181,9 @@
       "name": "cine-espanol-por-movistar-plus+-2022-logo",
       "aliases": [
         "cine espanol por movistar plus+ 2022 logo"
-      ]
+      ],
+      "channelId": "CineEspanolM.es",
+      "variant": 2
     },
     {
       "path": "canales/es/movistar/cine-espanol-por-movistar-plus+-2023-logo.svg",
@@ -1858,7 +2194,9 @@
       "name": "cine-espanol-por-movistar-plus+-2023-logo",
       "aliases": [
         "cine espanol por movistar plus+ 2023 logo"
-      ]
+      ],
+      "channelId": "CineEspanolM.es",
+      "variant": 3
     },
     {
       "path": "canales/es/movistar/cine-por-movistar-plus+-2023-logo.svg",
@@ -1869,7 +2207,9 @@
       "name": "cine-por-movistar-plus+-2023-logo",
       "aliases": [
         "cine por movistar plus+ 2023 logo"
-      ]
+      ],
+      "channelId": "cinepormovistarplusplus",
+      "variant": 1
     },
     {
       "path": "canales/es/movistar/clasicos-por-movistar-plus+-2022-logo.svg",
@@ -1880,7 +2220,9 @@
       "name": "clasicos-por-movistar-plus+-2022-logo",
       "aliases": [
         "clasicos por movistar plus+ 2022 logo"
-      ]
+      ],
+      "channelId": "ClasicosM.es",
+      "variant": 1
     },
     {
       "path": "canales/es/movistar/clasicos-por-movistar-plus+-2023-logo.svg",
@@ -1891,7 +2233,9 @@
       "name": "clasicos-por-movistar-plus+-2023-logo",
       "aliases": [
         "clasicos por movistar plus+ 2023 logo"
-      ]
+      ],
+      "channelId": "ClasicosM.es",
+      "variant": 2
     },
     {
       "path": "canales/es/movistar/comedia-por-movistar-plus+-2022-logo.svg",
@@ -1902,7 +2246,9 @@
       "name": "comedia-por-movistar-plus+-2022-logo",
       "aliases": [
         "comedia por movistar plus+ 2022 logo"
-      ]
+      ],
+      "channelId": "ComediaM.es",
+      "variant": 1
     },
     {
       "path": "canales/es/movistar/comedia-por-movistar-plus+-2023-logo.svg",
@@ -1913,7 +2259,9 @@
       "name": "comedia-por-movistar-plus+-2023-logo",
       "aliases": [
         "comedia por movistar plus+ 2023 logo"
-      ]
+      ],
+      "channelId": "ComediaM.es",
+      "variant": 2
     },
     {
       "path": "canales/es/movistar/documentales-por-movistar-plus+-2023-logo.svg",
@@ -1924,7 +2272,9 @@
       "name": "documentales-por-movistar-plus+-2023-logo",
       "aliases": [
         "documentales por movistar plus+ 2023 logo"
-      ]
+      ],
+      "channelId": "DocumentalesM.es",
+      "variant": 1
     },
     {
       "path": "canales/es/movistar/drama-por-movistar-plus+-2022-logo.svg",
@@ -1935,7 +2285,9 @@
       "name": "drama-por-movistar-plus+-2022-logo",
       "aliases": [
         "drama por movistar plus+ 2022 logo"
-      ]
+      ],
+      "channelId": "DramaM.es",
+      "variant": 1
     },
     {
       "path": "canales/es/movistar/drama-por-movistar-plus+-2023-logo.svg",
@@ -1946,7 +2298,9 @@
       "name": "drama-por-movistar-plus+-2023-logo",
       "aliases": [
         "drama por movistar plus+ 2023 logo"
-      ]
+      ],
+      "channelId": "DramaM.es",
+      "variant": 2
     },
     {
       "path": "canales/es/movistar/ellas-v-por-movistar-plus+.svg",
@@ -1957,7 +2311,9 @@
       "name": "ellas-v-por-movistar-plus+",
       "aliases": [
         "ellas v por movistar plus+"
-      ]
+      ],
+      "channelId": "ellasvpormovistarplusplus",
+      "variant": 1
     },
     {
       "path": "canales/es/movistar/estrenos-2-por-movistar-plus+-2022-logo.svg",
@@ -1968,7 +2324,9 @@
       "name": "estrenos-2-por-movistar-plus+-2022-logo",
       "aliases": [
         "estrenos 2 por movistar plus+ 2022 logo"
-      ]
+      ],
+      "channelId": "estrenos2pormovistarplusplus",
+      "variant": 1
     },
     {
       "path": "canales/es/movistar/estrenos-por-movistar-plus+-2022-logo.svg",
@@ -1979,7 +2337,9 @@
       "name": "estrenos-por-movistar-plus+-2022-logo",
       "aliases": [
         "estrenos por movistar plus+ 2022 logo"
-      ]
+      ],
+      "channelId": "EstrenosM.es",
+      "variant": 1
     },
     {
       "path": "canales/es/movistar/estrenos-por-movistar-plus+-2025-logo.svg",
@@ -1990,7 +2350,9 @@
       "name": "estrenos-por-movistar-plus+-2025-logo",
       "aliases": [
         "estrenos por movistar plus+ 2025 logo"
-      ]
+      ],
+      "channelId": "EstrenosM.es",
+      "variant": 2
     },
     {
       "path": "canales/es/movistar/fest-por-movistar-plus+-2022-logo.svg",
@@ -2001,7 +2363,9 @@
       "name": "fest-por-movistar-plus+-2022-logo",
       "aliases": [
         "fest por movistar plus+ 2022 logo"
-      ]
+      ],
+      "channelId": "festpormovistarplusplus",
+      "variant": 1
     },
     {
       "path": "canales/es/movistar/hits-por-movistar-plus+-2025-logo.svg",
@@ -2012,7 +2376,9 @@
       "name": "hits-por-movistar-plus+-2025-logo",
       "aliases": [
         "hits por movistar plus+ 2025 logo"
-      ]
+      ],
+      "channelId": "hitspormovistarplusplus",
+      "variant": 1
     },
     {
       "path": "canales/es/movistar/indie-por-movistar-plus+-2023-logo.svg",
@@ -2023,7 +2389,9 @@
       "name": "indie-por-movistar-plus+-2023-logo",
       "aliases": [
         "indie por movistar plus+ 2023 logo"
-      ]
+      ],
+      "channelId": "indiepormovistarplusplus",
+      "variant": 1
     },
     {
       "path": "canales/es/movistar/movistar+.svg",
@@ -2034,7 +2402,9 @@
       "name": "movistar+",
       "aliases": [
         "movistar+"
-      ]
+      ],
+      "channelId": "MPlus.es",
+      "variant": 6
     },
     {
       "path": "canales/es/movistar/movistar+-2.svg",
@@ -2045,7 +2415,9 @@
       "name": "movistar+-2",
       "aliases": [
         "movistar+ 2"
-      ]
+      ],
+      "channelId": "MPlus.es",
+      "variant": 3
     },
     {
       "path": "canales/es/movistar/movistar+-3.svg",
@@ -2056,7 +2428,9 @@
       "name": "movistar+-3",
       "aliases": [
         "movistar+ 3"
-      ]
+      ],
+      "channelId": "MPlus.es",
+      "variant": 4
     },
     {
       "path": "canales/es/movistar/movistar+-4.svg",
@@ -2067,7 +2441,9 @@
       "name": "movistar+-4",
       "aliases": [
         "movistar+ 4"
-      ]
+      ],
+      "channelId": "MPlus.es",
+      "variant": 5
     },
     {
       "path": "canales/es/movistar/movistar-accion.svg",
@@ -2078,7 +2454,9 @@
       "name": "movistar-accion",
       "aliases": [
         "movistar accion"
-      ]
+      ],
+      "channelId": "AccionM.es",
+      "variant": 4
     },
     {
       "path": "canales/es/movistar/movistar-clasicos.svg",
@@ -2089,7 +2467,9 @@
       "name": "movistar-clasicos",
       "aliases": [
         "movistar clasicos"
-      ]
+      ],
+      "channelId": "ClasicosM.es",
+      "variant": 3
     },
     {
       "path": "canales/es/movistar/movistar-comedia.svg",
@@ -2100,7 +2480,9 @@
       "name": "movistar-comedia",
       "aliases": [
         "movistar comedia"
-      ]
+      ],
+      "channelId": "ComediaM.es",
+      "variant": 3
     },
     {
       "path": "canales/es/movistar/movistar-dcine.svg",
@@ -2111,7 +2493,9 @@
       "name": "movistar-dcine",
       "aliases": [
         "movistar dcine"
-      ]
+      ],
+      "channelId": "movistardcine",
+      "variant": 1
     },
     {
       "path": "canales/es/movistar/movistar-estrenos.svg",
@@ -2122,7 +2506,9 @@
       "name": "movistar-estrenos",
       "aliases": [
         "movistar estrenos"
-      ]
+      ],
+      "channelId": "EstrenosM.es",
+      "variant": 3
     },
     {
       "path": "canales/es/movistar/movistar-estrenos-2.svg",
@@ -2133,7 +2519,9 @@
       "name": "movistar-estrenos-2",
       "aliases": [
         "movistar estrenos 2"
-      ]
+      ],
+      "channelId": "movistarestrenos2",
+      "variant": 1
     },
     {
       "path": "canales/es/movistar/movistar-plus+-2022-logo.svg",
@@ -2144,7 +2532,9 @@
       "name": "movistar-plus+-2022-logo",
       "aliases": [
         "movistar plus+ 2022 logo"
-      ]
+      ],
+      "channelId": "MPlus.es",
+      "variant": 2
     },
     {
       "path": "canales/es/movistar/movistar-series.svg",
@@ -2155,7 +2545,9 @@
       "name": "movistar-series",
       "aliases": [
         "movistar series"
-      ]
+      ],
+      "channelId": "movistarseries",
+      "variant": 1
     },
     {
       "path": "canales/es/movistar/movistar-series-2.svg",
@@ -2166,7 +2558,9 @@
       "name": "movistar-series-2",
       "aliases": [
         "movistar series 2"
-      ]
+      ],
+      "channelId": "movistarseries2",
+      "variant": 1
     },
     {
       "path": "canales/es/movistar/movistar-xtra.svg",
@@ -2177,7 +2571,9 @@
       "name": "movistar-xtra",
       "aliases": [
         "movistar xtra"
-      ]
+      ],
+      "channelId": "movistarxtra",
+      "variant": 1
     },
     {
       "path": "canales/es/movistar/musica-por-movistar-plus+-2023-logo.svg",
@@ -2188,7 +2584,9 @@
       "name": "musica-por-movistar-plus+-2023-logo",
       "aliases": [
         "musica por movistar plus+ 2023 logo"
-      ]
+      ],
+      "channelId": "musicapormovistarplusplus",
+      "variant": 1
     },
     {
       "path": "canales/es/movistar/originales-por-movistar-plus+-2023-logo.svg",
@@ -2199,7 +2597,9 @@
       "name": "originales-por-movistar-plus+-2023-logo",
       "aliases": [
         "originales por movistar plus+ 2023 logo"
-      ]
+      ],
+      "channelId": "OriginalesM.es",
+      "variant": 1
     },
     {
       "path": "canales/es/movistar/series-2-por-movistar-plus+-2022-logo.svg",
@@ -2210,7 +2610,9 @@
       "name": "series-2-por-movistar-plus+-2022-logo",
       "aliases": [
         "series 2 por movistar plus+ 2022 logo"
-      ]
+      ],
+      "channelId": "series2pormovistarplusplus",
+      "variant": 1
     },
     {
       "path": "canales/es/movistar/series-por-movistar-plus+-2022-logo.svg",
@@ -2221,7 +2623,9 @@
       "name": "series-por-movistar-plus+-2022-logo",
       "aliases": [
         "series por movistar plus+ 2022 logo"
-      ]
+      ],
+      "channelId": "seriespormovistarplusplus",
+      "variant": 1
     },
     {
       "path": "canales/es/movistar/series-por-movistar-plus+-2023-logo.svg",
@@ -2232,7 +2636,9 @@
       "name": "series-por-movistar-plus+-2023-logo",
       "aliases": [
         "series por movistar plus+ 2023 logo"
-      ]
+      ],
+      "channelId": "seriespormovistarplusplus2023logo",
+      "variant": 1
     },
     {
       "path": "canales/es/movistar/suspense-por-movistar-plus+-2023-logo.svg",
@@ -2243,7 +2649,9 @@
       "name": "suspense-por-movistar-plus+-2023-logo",
       "aliases": [
         "suspense por movistar plus+ 2023 logo"
-      ]
+      ],
+      "channelId": "suspensepormovistarplusplus",
+      "variant": 1
     },
     {
       "path": "canales/es/movistar/vamos.svg",
@@ -2254,7 +2662,9 @@
       "name": "vamos",
       "aliases": [
         "vamos"
-      ]
+      ],
+      "channelId": "vamos",
+      "variant": 1
     },
     {
       "path": "canales/es/movistar/vamos-por-movistar-plus+-2022-logo.svg",
@@ -2265,7 +2675,9 @@
       "name": "vamos-por-movistar-plus+-2022-logo",
       "aliases": [
         "vamos por movistar plus+ 2022 logo"
-      ]
+      ],
+      "channelId": "vamospormovistarplusplus",
+      "variant": 1
     },
     {
       "path": "canales/es/movistar/vamos-por-movistar-plus+-2023-logo.svg",
@@ -2276,7 +2688,9 @@
       "name": "vamos-por-movistar-plus+-2023-logo",
       "aliases": [
         "vamos por movistar plus+ 2023 logo"
-      ]
+      ],
+      "channelId": "vamospormovistarplusplus2023logo",
+      "variant": 1
     },
     {
       "path": "canales/es/catalunya/324-ccma-logo.svg",
@@ -2287,7 +2701,9 @@
       "name": "324-ccma-logo",
       "aliases": [
         "324 ccma logo"
-      ]
+      ],
+      "channelId": "3CatInfo.cat",
+      "variant": 2
     },
     {
       "path": "canales/es/catalunya/33-ccma.svg",
@@ -2298,7 +2714,9 @@
       "name": "33-ccma",
       "aliases": [
         "33 ccma"
-      ]
+      ],
+      "channelId": "El33.cat",
+      "variant": 1
     },
     {
       "path": "canales/es/catalunya/3catinfo-logo.svg",
@@ -2309,7 +2727,9 @@
       "name": "3catinfo-logo",
       "aliases": [
         "3catinfo logo"
-      ]
+      ],
+      "channelId": "3CatInfo.cat",
+      "variant": 1
     },
     {
       "path": "canales/es/catalunya/3xl-logo.svg",
@@ -2320,7 +2740,9 @@
       "name": "3xl-logo",
       "aliases": [
         "3xl logo"
-      ]
+      ],
+      "channelId": "3xl",
+      "variant": 1
     },
     {
       "path": "canales/es/catalunya/3cat24.cat-logo.svg",
@@ -2331,7 +2753,9 @@
       "name": "3cat24.cat-logo",
       "aliases": [
         "3cat24.cat logo"
-      ]
+      ],
+      "channelId": "3CatInfo.cat",
+      "variant": 3
     },
     {
       "path": "canales/es/catalunya/8tv-logo-2021.svg",
@@ -2342,7 +2766,9 @@
       "name": "8tv-logo-2021",
       "aliases": [
         "8tv logo 2021"
-      ]
+      ],
+      "channelId": "8tv",
+      "variant": 1
     },
     {
       "path": "canales/es/catalunya/canal-reus-logo.svg",
@@ -2353,7 +2779,9 @@
       "name": "canal-reus-logo",
       "aliases": [
         "canal reus logo"
-      ]
+      ],
+      "channelId": "canalreus",
+      "variant": 1
     },
     {
       "path": "canales/es/catalunya/canal-terrassa-logo.svg",
@@ -2364,7 +2792,9 @@
       "name": "canal-terrassa-logo",
       "aliases": [
         "canal terrassa logo"
-      ]
+      ],
+      "channelId": "CanalTerrassa",
+      "variant": 2
     },
     {
       "path": "canales/es/catalunya/esport3.svg",
@@ -2375,7 +2805,9 @@
       "name": "esport3",
       "aliases": [
         "esport3"
-      ]
+      ],
+      "channelId": "Esport3.cat",
+      "variant": 1
     },
     {
       "path": "canales/es/catalunya/k3-logo.svg",
@@ -2386,7 +2818,9 @@
       "name": "k3-logo",
       "aliases": [
         "k3 logo"
-      ]
+      ],
+      "channelId": "k3",
+      "variant": 1
     },
     {
       "path": "canales/es/catalunya/logotip-tv-l-h.svg",
@@ -2397,7 +2831,9 @@
       "name": "logotip-tv-l-h",
       "aliases": [
         "logotip tv l h"
-      ]
+      ],
+      "channelId": "LHTV",
+      "variant": 4
     },
     {
       "path": "canales/es/catalunya/beteve.svg",
@@ -2409,7 +2845,9 @@
       "aliases": [
         "beteve",
         "betevé"
-      ]
+      ],
+      "channelId": "beteve.cat",
+      "variant": 1
     },
     {
       "path": "canales/es/catalunya/rac105.svg",
@@ -2420,7 +2858,9 @@
       "name": "rac105",
       "aliases": [
         "rac105"
-      ]
+      ],
+      "channelId": "rac105",
+      "variant": 1
     },
     {
       "path": "canales/es/catalunya/sx3-s3-logo-blanc.svg",
@@ -2431,7 +2871,9 @@
       "name": "sx3-s3-logo-blanc",
       "aliases": [
         "sx3 s3 logo blanc"
-      ]
+      ],
+      "channelId": "SX3.cat",
+      "variant": 2
     },
     {
       "path": "canales/es/catalunya/sx3-logo.svg",
@@ -2442,7 +2884,9 @@
       "name": "sx3-logo",
       "aliases": [
         "sx3 logo"
-      ]
+      ],
+      "channelId": "SX3.cat",
+      "variant": 1
     },
     {
       "path": "canales/es/catalunya/tv3.svg",
@@ -2453,7 +2897,9 @@
       "name": "tv3",
       "aliases": [
         "tv3"
-      ]
+      ],
+      "channelId": "TV3.cat",
+      "variant": 1
     },
     {
       "path": "canales/es/catalunya/tv3cat.svg",
@@ -2464,7 +2910,9 @@
       "name": "tv3cat",
       "aliases": [
         "tv3cat"
-      ]
+      ],
+      "channelId": "TV3.cat",
+      "variant": 4
     },
     {
       "path": "canales/es/catalunya/tv3hd.svg",
@@ -2475,7 +2923,9 @@
       "name": "tv3hd",
       "aliases": [
         "tv3hd"
-      ]
+      ],
+      "channelId": "TV3.cat",
+      "variant": 5
     },
     {
       "path": "canales/es/catalunya/tv3-logo.svg",
@@ -2486,7 +2936,9 @@
       "name": "tv3-logo",
       "aliases": [
         "tv3 logo"
-      ]
+      ],
+      "channelId": "TV3.cat",
+      "variant": 2
     },
     {
       "path": "canales/es/catalunya/tvc.svg",
@@ -2497,7 +2949,9 @@
       "name": "tvc",
       "aliases": [
         "tvc"
-      ]
+      ],
+      "channelId": "tvc",
+      "variant": 1
     },
     {
       "path": "clasificaciones/us/peliculas/bloque/mpaa-x-rating-block.svg",
@@ -3135,7 +3589,9 @@
       "name": "2024-disney-jr.-logo-second-version",
       "aliases": [
         "2024 disney jr. logo second version"
-      ]
+      ],
+      "channelId": "2024disneyjr.logosecondversion",
+      "variant": 1
     },
     {
       "path": "plataformas/amazon-prime-video-logo-2022.svg",
@@ -3454,7 +3910,9 @@
       "name": "tve-cat-color",
       "aliases": [
         "tve cat color"
-      ]
+      ],
+      "channelId": "tvecatcolor",
+      "variant": 1
     },
     {
       "path": "productoras/walt-disney-wordmark.svg",
@@ -4444,7 +4902,9 @@
       "name": "arte-uhd-logo",
       "aliases": [
         "arte uhd logo"
-      ]
+      ],
+      "channelId": "arteuhd",
+      "variant": 1
     },
     {
       "path": "canales/otros/rtl-uhd-logo-2021.svg",
@@ -4455,7 +4915,9 @@
       "name": "rtl-uhd-logo-2021",
       "aliases": [
         "rtl uhd logo 2021"
-      ]
+      ],
+      "channelId": "rtluhd",
+      "variant": 1
     },
     {
       "path": "tecnicos/originales/dts-x-blanco.svg",
@@ -5387,7 +5849,9 @@
       "sha256": "147c363f03c50a78a5c92831a65b6fbf5f2a938f097ad61d215c35d9113cfb47",
       "kind": "original",
       "license": "not-verified",
-      "name": "la-2-catalunya-2026"
+      "name": "la-2-catalunya-2026",
+      "channelId": "2cat",
+      "variant": 1
     },
     {
       "path": "canales/es/catalunya/lhtv-hospitalet.svg",
@@ -5395,7 +5859,9 @@
       "sha256": "8675fd09ab8e6801e64b8059b1c092551a53c2447568c47bd1bd3a700b859371",
       "kind": "original",
       "license": "not-verified",
-      "name": "lhtv-hospitalet"
+      "name": "lhtv-hospitalet",
+      "channelId": "LHTV",
+      "variant": 1
     },
     {
       "path": "canales/es/catalunya/molahitstv.svg",
@@ -5403,7 +5869,9 @@
       "sha256": "106bb5c74f7c02f1ebeb3563df6ca466f40ec64c5b6dcf3ef36c265d2ce03161",
       "kind": "original",
       "license": "not-verified",
-      "name": "molahitstv"
+      "name": "molahitstv",
+      "channelId": "MolaHitsTV",
+      "variant": 1
     },
     {
       "path": "canales/es/catalunya/etv-llobregat-televisio-completo.svg",
@@ -5411,7 +5879,9 @@
       "sha256": "a5fe32b9b868a227e8f8cc47688d222c24b6150c5f73aeb0e93daee827801458",
       "kind": "original",
       "license": "not-verified",
-      "name": "etv-llobregat-televisio-completo"
+      "name": "etv-llobregat-televisio-completo",
+      "channelId": "ETVLlobregat",
+      "variant": 2
     },
     {
       "path": "canales/es/general/ib3-global.svg",
@@ -5419,7 +5889,9 @@
       "sha256": "3f03f937ab0777b31e3ce762c030394ff9272008147d0e84c257f071bf524270",
       "kind": "original",
       "license": "not-verified",
-      "name": "ib3-global"
+      "name": "ib3-global",
+      "channelId": "IB3.cat",
+      "variant": 2
     },
     {
       "path": "canales/es/catalunya/tv-sabadell-valles-horizontal.svg",
@@ -5427,7 +5899,9 @@
       "sha256": "58940387584b36d1294000812a5312211a600063b5280ee34313ebf9ceecc30b",
       "kind": "original",
       "license": "not-verified",
-      "name": "tv-sabadell-valles-horizontal"
+      "name": "tv-sabadell-valles-horizontal",
+      "channelId": "TVSabadellValles",
+      "variant": 2
     },
     {
       "path": "canales/es/catalunya/tv-sabadell-valles-circular.svg",
@@ -5435,7 +5909,9 @@
       "sha256": "a95b48bfc8341d3d76f2264a1a57c04f433ba9dee90749551f4a05f823455050",
       "kind": "original",
       "license": "not-verified",
-      "name": "tv-sabadell-valles-circular"
+      "name": "tv-sabadell-valles-circular",
+      "channelId": "TVSabadellValles",
+      "variant": 1
     },
     {
       "path": "canales/es/general/veo7.svg",
@@ -5443,7 +5919,9 @@
       "sha256": "726f90c339ee445e6bd897a27e577c78322fa88588796e3721107abe95eb5668",
       "kind": "original",
       "license": "not-verified",
-      "name": "veo7"
+      "name": "veo7",
+      "channelId": "Veo7.es",
+      "variant": 1
     },
     {
       "path": "canales/es/catalunya/tv-sant-cugat.svg",
@@ -5451,7 +5929,9 @@
       "sha256": "2e952ae694d6cc4915667f7bb16cd96e0fc245b27bd13c44b80c88759abcc972",
       "kind": "original",
       "license": "not-verified",
-      "name": "tv-sant-cugat"
+      "name": "tv-sant-cugat",
+      "channelId": "TVSantCugat",
+      "variant": 1
     },
     {
       "path": "canales/es/general/energy-blanco.png",
@@ -5459,7 +5939,9 @@
       "sha256": "f396649290b9641ddbf297d299072c96a9697e7454b898b53e73a867ab4dcc4b",
       "kind": "resized",
       "license": "not-verified",
-      "name": "energy-blanco"
+      "name": "energy-blanco",
+      "channelId": "Energy.es",
+      "variant": 1
     },
     {
       "path": "canales/es/catalunya/canal4-televisio.svg",
@@ -5467,7 +5949,9 @@
       "sha256": "eb4f28bbff279b28ebc285f56fbdc9fb0fb2c3aee978135141896aab3dbd7a1c",
       "kind": "original",
       "license": "not-verified",
-      "name": "canal4-televisio"
+      "name": "canal4-televisio",
+      "channelId": "canal4balears",
+      "variant": 1
     },
     {
       "path": "canales/es/general/realmadrid-television.svg",
@@ -5475,7 +5959,9 @@
       "sha256": "bf1d44ca50569a5c4004b3d0c25295bbda9aca8ff873c0fd70ee56df9cf34810",
       "kind": "original",
       "license": "not-verified",
-      "name": "realmadrid-television"
+      "name": "realmadrid-television",
+      "channelId": "RMTV.es",
+      "variant": 1
     },
     {
       "path": "canales/es/general/fdf-circular-verde.png",
@@ -5483,7 +5969,9 @@
       "sha256": "575fee4fb0b38c4a2e20b8e38fdb5487b41dbeb9d705efb0f5fb14ae852161a4",
       "kind": "original",
       "license": "not-verified",
-      "name": "fdf-circular-verde"
+      "name": "fdf-circular-verde",
+      "channelId": "FDF.es",
+      "variant": 1
     },
     {
       "path": "canales/es/catalunya/bdn-azul.png",
@@ -5491,7 +5979,9 @@
       "sha256": "991ddc548f5d4796657671107be94de560a83bfebfe6426d812ef7078924c8df",
       "kind": "original",
       "license": "not-verified",
-      "name": "bdn-azul"
+      "name": "bdn-azul",
+      "channelId": "bdn",
+      "variant": 1
     },
     {
       "path": "canales/es/catalunya/etv-llobregat-televisio-isotipo.svg",
@@ -5499,7 +5989,9 @@
       "sha256": "408ffe86dbcdbfae6de1359063d49e282da4c3275db3e95a536a9e3f3e7d3b32",
       "kind": "original",
       "license": "not-verified",
-      "name": "etv-llobregat-televisio-isotipo"
+      "name": "etv-llobregat-televisio-isotipo",
+      "channelId": "ETVLlobregat",
+      "variant": 1
     },
     {
       "path": "canales/es/general/ib3-circular.png",
@@ -5507,7 +5999,9 @@
       "sha256": "5128331712d9616c244866b68d4e479d79f9333caea6dfbfa163a0b5195fb979",
       "kind": "original",
       "license": "not-verified",
-      "name": "ib3-circular"
+      "name": "ib3-circular",
+      "channelId": "IB3.cat",
+      "variant": 1
     },
     {
       "path": "canales/es/catalunya/canal-terrassa.svg",
@@ -5515,7 +6009,9 @@
       "sha256": "9c9209a09e2807c3ee29173b5ccb2f7b5c8235b6ccbba26ee180989aa54a5930",
       "kind": "original",
       "license": "not-verified",
-      "name": "canal-terrassa"
+      "name": "canal-terrassa",
+      "channelId": "CanalTerrassa",
+      "variant": 1
     },
     {
       "path": "canales/es/catalunya/lh-tv-blanco.svg",
@@ -5523,7 +6019,9 @@
       "sha256": "4b6b972ff0ad9cefe9b72d9f1a9138d719bd01d85cc8544ecedc3000d23d5039",
       "kind": "original",
       "license": "not-verified",
-      "name": "lh-tv-blanco"
+      "name": "lh-tv-blanco",
+      "channelId": "LHTV",
+      "variant": 2
     },
     {
       "path": "canales/es/catalunya/lh-tv-margen-blanco.svg",
@@ -5531,7 +6029,9 @@
       "sha256": "79d063970f93787ab3f6f4dabc671ca3162f17015e59889cc4def94855fd4129",
       "kind": "original",
       "license": "not-verified",
-      "name": "lh-tv-margen-blanco"
+      "name": "lh-tv-margen-blanco",
+      "channelId": "LHTV",
+      "variant": 3
     },
     {
       "path": "canales/es/general/telecinco-azul.svg",
@@ -5539,7 +6039,9 @@
       "sha256": "386b760ba72f074ec28dd0378f88aba5ae43afa5ec600ed4ad603e6dbaca1b2e",
       "kind": "original",
       "license": "not-verified",
-      "name": "telecinco-azul"
+      "name": "telecinco-azul",
+      "channelId": "Telecinco.es",
+      "variant": 4
     },
     {
       "path": "canales/es/general/telecinco-uhd-azul.svg",
@@ -5547,7 +6049,9 @@
       "sha256": "c42a8c043fdb74becc7b32a1b79518dfe9c46246e7e4087121410de966828455",
       "kind": "original",
       "license": "not-verified",
-      "name": "telecinco-uhd-azul"
+      "name": "telecinco-uhd-azul",
+      "channelId": "Telecinco.es",
+      "variant": 5
     },
     {
       "path": "canales/es/general/lasexta-uhd-blanco.svg",
@@ -5555,7 +6059,9 @@
       "sha256": "667a67cab0f02fdbb029c580c16a4817e02f4039e0dd06c70e3d11873a223251",
       "kind": "original",
       "license": "not-verified",
-      "name": "lasexta-uhd-blanco"
+      "name": "lasexta-uhd-blanco",
+      "channelId": "LaSexta.es",
+      "variant": 6
     },
     {
       "path": "canales/es/general/lasexta-solo.svg",
@@ -5563,7 +6069,9 @@
       "sha256": "1df89546a3549d38acb7e01e0e768ed19e45aa7142fd1ac554a6d1425976b00a",
       "kind": "original",
       "license": "not-verified",
-      "name": "lasexta-solo"
+      "name": "lasexta-solo",
+      "channelId": "LaSexta.es",
+      "variant": 5
     },
     {
       "path": "canales/es/general/a3s-fondo-negro.svg",
@@ -5571,7 +6079,9 @@
       "sha256": "2747f2e93044663866a78ec577c2bcd6a5fd798bfafa8ff7e46fb406fc917c25",
       "kind": "original",
       "license": "not-verified",
-      "name": "a3s-fondo-negro"
+      "name": "a3s-fondo-negro",
+      "channelId": "Atreseries.es",
+      "variant": 3
     },
     {
       "path": "canales/es/general/trece-margen-blanco.svg",
@@ -5579,7 +6089,9 @@
       "sha256": "ad68bcbcf47730be2ad1f68fb727d581d954a64daa8419a81de4034716fdf6c2",
       "kind": "original",
       "license": "not-verified",
-      "name": "trece-margen-blanco"
+      "name": "trece-margen-blanco",
+      "channelId": "Trece.es",
+      "variant": 3
     },
     {
       "path": "canales/es/catalunya/logo-z-margen-blanco.svg",
@@ -5587,7 +6099,9 @@
       "sha256": "799c56a05cd52bbb87b8c078ff2620788d3e479ad8969cda854c4ca7f23872e9",
       "kind": "original",
       "license": "not-verified",
-      "name": "logo-z-margen-blanco"
+      "name": "logo-z-margen-blanco",
+      "channelId": "logozmargenblanco",
+      "variant": 1
     },
     {
       "path": "canales/es/catalunya/tv3-uhd-hd-hdr.svg",
@@ -5595,7 +6109,9 @@
       "sha256": "230bcacfd9bfd94a381f3a4e215d2f922ddd3a476720fbbc0a3adb4ade91d767",
       "kind": "original",
       "license": "not-verified",
-      "name": "tv3-uhd-hd-hdr"
+      "name": "tv3-uhd-hd-hdr",
+      "channelId": "TV3.cat",
+      "variant": 3
     },
     {
       "path": "canales/es/general/boing.svg",
@@ -5606,7 +6122,24 @@
       "name": "boing",
       "aliases": [
         "boing"
-      ]
+      ],
+      "channelId": "Boing.es",
+      "variant": 1
+    },
+    {
+      "path": "canales/es/general/Atreseries.es-2.svg",
+      "source": "atreseries-blanco.zip:atreseries-2020-blanco.svg",
+      "sha256": "b29e429eda30f4081cc02bf45b72618a1b7ddd1d743a5dfdd2b3c19c0cb8c17f",
+      "kind": "original",
+      "license": "not-verified",
+      "name": "Atreseries blanco",
+      "aliases": [
+        "atreseries",
+        "a3series",
+        "Atreseries.es"
+      ],
+      "channelId": "Atreseries.es",
+      "variant": 2
     }
   ]
 }

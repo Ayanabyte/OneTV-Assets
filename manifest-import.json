@@ -2401,13 +2401,14 @@
     },
     {
       "path": "canales/es/catalunya/beteve.svg",
-      "source": "catalunya_svg.zip:Logotip_betevé.svg",
+      "source": "Logotip_betevé.svg",
       "sha256": "e616584acdc4fb7034686df94a4389ea6cb1d4f0f64dfeae43de327ae1ebbfa7",
       "kind": "original",
       "license": "not-verified",
       "name": "beteve",
       "aliases": [
-        "beteve"
+        "beteve",
+        "betevé"
       ]
     },
     {

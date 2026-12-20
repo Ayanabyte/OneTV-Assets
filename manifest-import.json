@@ -5542,8 +5542,8 @@
     },
     {
       "path": "canales/es/general/telecinco-uhd-azul.svg",
-      "source": "logos_tv_svg.zip:04_telecinco_uhd_azul.svg",
-      "sha256": "183e6aaedda61e803c4aab9ea5b278be5df06137ecab5999edb69c55caf4307e",
+      "source": "logos_tv_svg_v2.zip:04_telecinco_uhd_azul.svg",
+      "sha256": "c42a8c043fdb74becc7b32a1b79518dfe9c46246e7e4087121410de966828455",
       "kind": "original",
       "license": "not-verified",
       "name": "telecinco-uhd-azul"
@@ -5582,8 +5582,8 @@
     },
     {
       "path": "canales/es/catalunya/logo-z-margen-blanco.svg",
-      "source": "logos_tv_svg.zip:09_logo_z_margen_blanco.svg",
-      "sha256": "33e7c72480def72dae074560405606f9c4cc0c4b67441bdd5c7eccc80c3afd21",
+      "source": "logos_tv_svg_v2.zip:09_logo_z_margen_blanco.svg",
+      "sha256": "799c56a05cd52bbb87b8c078ff2620788d3e479ad8969cda854c4ca7f23872e9",
       "kind": "original",
       "license": "not-verified",
       "name": "logo-z-margen-blanco"

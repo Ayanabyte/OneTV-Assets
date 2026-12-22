@@ -1,0 +1,1 @@
+Distintivos de ONE.tv, no oficiales. 8 edades y 12 descriptores a color. Los textos y las barras de intensidad se dibujan en Compose. Archivos con fondo transparente para superficies oscuras.\n
